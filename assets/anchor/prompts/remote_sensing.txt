@@ -1,0 +1,10 @@
+# id: remote_sensing
+# label: remote-sensing
+# family: legacy_flux
+# used_count: 1
+
+aerial cluster of houses in a valley
+
+# --- variants ---
+# variant 1 (used 1x)
+small town, buildings, roads

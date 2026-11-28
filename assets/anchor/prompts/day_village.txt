@@ -1,0 +1,5 @@
+# id: day_village
+# label: day_village
+# family: aerial_settlement
+
+A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map

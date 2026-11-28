@@ -1,0 +1,73 @@
+{
+  "name": "aw_otflat_salt_meadow_ot_seed2025",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "salt_flat",
+      "position": [
+        0,
+        0
+      ],
+      "label": "salt_flat",
+      "prompt": "A perfectly flat and level white dry salt flat ground plane viewed straight down from above, smooth pale salt crust hugging the ground like a table, sparse salt-crust texture only, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures"
+    },
+    {
+      "id": "spring_meadow",
+      "position": [
+        4,
+        4
+      ],
+      "label": "spring_meadow",
+      "prompt": "A perfectly flat and level spring meadow ground plane viewed straight down from above, flat grassy green fields with a thin winding blue river, scattered tiny low bushes, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 2025,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "ot",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian",
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "max_tries": 8,
+      "max_thick_frac": 0.15,
+      "screen_steps": 12,
+      "thick_thresh": 24.0
+    },
+    "drop_underside": true,
+    "ground_align": {
+      "percentile": 15,
+      "smooth": 1
+    }
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

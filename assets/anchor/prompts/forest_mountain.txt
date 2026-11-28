@@ -1,0 +1,6 @@
+# id: forest_mountain
+# label: forest_mountain
+# family: terrain
+# used_count: 12
+
+A natural forest mountain landscape with lush green pine forest covering rolling mountain slopes, rocky grey peaks, misty green valleys, distant mountain ranges, soft daylight, wide outdoor terrain

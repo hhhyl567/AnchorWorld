@@ -1,0 +1,6 @@
+# id: desert
+# label: desert
+# family: terrain
+# used_count: 2
+
+A sandy desert landscape with orange dunes, rocky mesas, scattered cacti, dry cracked earth, warm arid atmosphere, natural desert terrain

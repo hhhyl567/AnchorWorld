@@ -1,0 +1,58 @@
+{
+  "name": "anchorworld_5x5_diagonal_neon_forest_global",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "neon_city",
+      "position": [
+        0,
+        0
+      ],
+      "prompt": "A futuristic neon cyberpunk city at night viewed from high above, glowing purple and cyan neon skyscrapers, holographic billboards, wet reflective dark streets, dense towering buildings, vibrant night atmosphere, wide aerial urban terrain map",
+      "label": "neon_city"
+    },
+    {
+      "id": "forest",
+      "position": [
+        4,
+        4
+      ],
+      "prompt": "A lush green forest landscape viewed straight down from above, dense green pine trees, mossy ground, ferns and undergrowth, soft dappled sunlight, natural woodland terrain, wide aerial terrain map",
+      "label": "forest"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "ot",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian",
+    "decode_mode": "global"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

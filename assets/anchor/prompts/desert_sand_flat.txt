@@ -1,0 +1,4 @@
+# Flat-aerial skeleton shared across biomes (texture only differs).
+# Avoid dunes/peaks/crater/sphere-trigger words; no negations (CLIP ignores "no").
+
+A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface, flat as a table, warm orange and tan aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map

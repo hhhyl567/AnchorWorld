@@ -1,0 +1,7 @@
+# id: snow_flat
+# label: snow_flat
+# family: flat_aerial
+# used_count: 0
+# shared flat-ground skeleton (geometry identical across biomes; only texture differs)
+
+A perfectly flat and level thin ground plane viewed straight down from above, a single smooth horizontal ground sheet with an even top surface, aerial satellite terrain texture map of smooth even white snow with faint wind ripples, uniform flat height everywhere, no objects, no buildings, no trees, no rocks, no dunes, no mounds, no hills, no domes, no craters, no vertical structures

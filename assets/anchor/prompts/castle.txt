@@ -1,0 +1,6 @@
+# id: castle
+# label: castle
+# family: diorama
+# used_count: 2
+
+Grand medieval stone castle, thick stone walls, towers and battlements, grey masonry, fortified keep diorama

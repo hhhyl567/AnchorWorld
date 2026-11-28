@@ -1,0 +1,6 @@
+# id: skyscrapers
+# label: skyscrapers
+# family: diorama
+# used_count: 2
+
+Futuristic skyscrapers, sleek glass and steel towers, neon lights, cyberpunk city block diorama

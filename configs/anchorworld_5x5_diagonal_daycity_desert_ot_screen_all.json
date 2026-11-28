@@ -1,0 +1,80 @@
+{
+  "name": "anchorworld_5x5_diagonal_daycity_desert_ot_screen_all",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "day_city",
+      "position": [
+        0,
+        0
+      ],
+      "prompt": "A modern city downtown in bright daytime viewed from high above, dense clusters of tall skyscrapers and high-rise towers, glass and concrete buildings, city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "label": "day_city"
+    },
+    {
+      "id": "desert_sand",
+      "position": [
+        4,
+        4
+      ],
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "label": "desert_sand_flat"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "scope": "all",
+      "max_tries": 4,
+      "max_thick_frac": 0.25,
+      "screen_steps": 12,
+      "thick_thresh": 24.0,
+      "min_occ": 400,
+      "min_cols": 64
+    },
+    "cond_fusion": "ot",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian",
+    "thin_ground": {
+      "anchor_ids": [
+        "desert_sand",
+        "snow_winter"
+      ],
+      "min_weight": 0.4,
+      "max_span": 16,
+      "keep_band": 10
+    }
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "anchorworld_1x6_volcano_snow_text",
+  "grid": {"w": 6, "h": 1},
+  "anchors": [
+    {
+      "id": "volcano",
+      "position": [0, 0],
+      "prompt": "A natural volcanic landscape with a steaming crater, dark basalt rock, ash-covered slopes, sparse dry vegetation at the foothills, warm sunset light, wide outdoor terrain",
+      "label": "volcano"
+    },
+    {
+      "id": "snow",
+      "position": [5, 0],
+      "prompt": "A natural snow-covered alpine mountain landscape with icy peaks, glacier ridges, white powder slopes, exposed grey rock, cold crisp winter atmosphere, wide outdoor terrain",
+      "label": "snow"
+    }
+  ],
+  "anchor_generator": {
+    "raw_prompt": true,
+    "model_id": "/root/gpufree-data/models/FLUX.1-dev",
+    "width": 512,
+    "height": 512,
+    "num_steps": 28,
+    "guidance_scale": 3.5
+  },
+  "anchorworld": {
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 64.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 1e-4,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 12,
+    "slat_steps": 12,
+    "cfg_strength": 3.5,
+    "cfg_interval": [0.5, 1.0],
+    "rescale_t": 3.0,
+    "seed": 43
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

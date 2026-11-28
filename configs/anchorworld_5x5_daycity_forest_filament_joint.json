@@ -1,0 +1,69 @@
+{
+  "name": "anchorworld_5x5_daycity_forest_filament_joint",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "day_city",
+      "position": [0, 0],
+      "prompt": "A modern city downtown in bright daytime viewed from high above, dense clusters of tall skyscrapers and high-rise towers, glass and concrete buildings, city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "label": "day_city"
+    },
+    {
+      "id": "forest_green",
+      "position": [4, 4],
+      "prompt": "A lush green forest and park landscape viewed straight down from above, dense green trees, grassy green lawns, bushes and undergrowth, soft bright daylight, natural green woodland terrain, wide aerial terrain map",
+      "label": "forest_green"
+    }
+  ],
+  "filaments": {
+    "image": "assets/topology_maps/random_road_map_rot180.png",
+    "mode": "joint",
+    "flip_y": true,
+    "feather_frac": 0.02,
+    "color_tol": 0.25,
+    "classes": [
+      {
+        "name": "road",
+        "color": "black",
+        "appearance": [0.46, 0.46, 0.47],
+        "by_anchor": {
+          "day_city": "A modern city downtown in bright daytime viewed from high above, city streets and a paved road running through the urban district, tall glass and concrete buildings lining the road, wide aerial city terrain map",
+          "forest_green": "A lush green forest viewed straight down from above with a single paved road winding through the trees, dense green forest on both sides of the road, a forest road path, wide aerial woodland terrain map"
+        }
+      }
+    ]
+  },
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [0.5, 1.0],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "blend",
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.10
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "anchorworld_1x6_forest_desert",
+  "grid": {"w": 6, "h": 1},
+  "anchors": [
+    {
+      "id": "anchor_01",
+      "position": [0, 0],
+      "image": "assets/anchor/forest_rgba.png",
+      "label": "forest"
+    },
+    {
+      "id": "anchor_02",
+      "position": [5, 0],
+      "image": "assets/anchor/desert_rgba.png",
+      "label": "desert"
+    }
+  ],
+  "anchorworld": {
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 64.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 1e-4,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "cfg_interval": [0.5, 1.0],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

@@ -1,0 +1,6 @@
+# id: desert_world
+# label: desert_world
+# family: terrain
+# used_count: 3
+
+A vast sandy desert world with rolling orange sand dunes, rocky mesas and buttes, scattered cacti, dry cracked earth, hot hazy arid atmosphere, wide open desert terrain

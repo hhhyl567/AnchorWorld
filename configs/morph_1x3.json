@@ -1,0 +1,33 @@
+{
+  "name": "morph_1x3_kcond",
+  "grid": {"w": 3, "h": 1},
+  "anchors": [
+    {"id": "left",  "position": [0, 0], "image": "assets/elephant.png",  "label": "elephant"},
+    {"id": "right", "position": [2, 0], "image": "assets/excavator.png", "label": "excavator"}
+  ],
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.85,
+    "flags": {
+      "oc_flag": false,
+      "init_morphing_flag": false,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": false,
+    "port": 8000
+  }
+}

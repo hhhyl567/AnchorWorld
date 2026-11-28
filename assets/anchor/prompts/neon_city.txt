@@ -1,0 +1,6 @@
+# id: neon_city
+# label: neon_city
+# family: terrain
+# used_count: 12
+
+A futuristic neon cyberpunk city at night, glowing skyscrapers with purple and cyan neon lights, holographic billboards, wet reflective streets, dense towering buildings, vibrant night atmosphere, wide urban terrain

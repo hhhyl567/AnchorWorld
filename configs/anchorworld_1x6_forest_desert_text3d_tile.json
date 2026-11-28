@@ -1,0 +1,44 @@
+{
+  "name": "anchorworld_1x6_forest_desert_text3d_tile",
+  "grid": {"w": 6, "h": 1},
+  "anchors": [
+    {
+      "id": "forest",
+      "position": [0, 0],
+      "prompt": "A lush green forest landscape with dense pine trees, mossy rocks, ferns and undergrowth, soft dappled sunlight, natural woodland terrain",
+      "label": "forest"
+    },
+    {
+      "id": "desert",
+      "position": [5, 0],
+      "prompt": "A sandy desert landscape with orange dunes, rocky mesas, scattered cacti, dry cracked earth, warm arid atmosphere, natural desert terrain",
+      "label": "desert"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 1e-4,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [0.5, 1.0],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "blend",
+    "decode_mode": "tile"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

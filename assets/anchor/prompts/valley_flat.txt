@@ -1,0 +1,10 @@
+# id: valley_flat
+# label: valley_flat
+# family: flat_aerial
+# used_count: 13
+
+A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, wide horizontal ground sheet, aerial satellite terrain map, no mountains, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures
+
+# --- variants ---
+# variant 1 (used 1x)
+A flat low-lying green valley terrain viewed from directly above, a winding blue river through grassy meadows and scattered low trees, gentle low-relief ground, wide flat ground plane, aerial satellite terrain view, no tall mountains, no large objects, no buildings, no vertical structures

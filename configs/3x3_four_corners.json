@@ -1,0 +1,60 @@
+{
+  "name": "3x3_four_corners",
+  "grid": {"w": 3, "h": 3},
+  "control_reference": "assets/elephant.png",
+  "control_type": "depth",
+  "anchors": [
+    {
+      "id": "nw",
+      "position": [0, 0],
+      "image": "assets/elephant.png",
+      "label": "electronic"
+    },
+    {
+      "id": "ne",
+      "position": [2, 0],
+      "prompt": "small town, buildings, roads",
+      "label": "anime"
+    },
+    {
+      "id": "sw",
+      "position": [0, 2],
+      "prompt": "small town, buildings, roads",
+      "label": "remote-sensing"
+    },
+    {
+      "id": "se",
+      "position": [2, 2],
+      "image": "assets/wukong.png",
+      "label": "medieval"
+    }
+  ],
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.85,
+    "flags": {
+      "oc_flag": true,
+      "init_morphing_flag": true,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false,
+    "edge_fade": true,
+    "edge_fade_frac": 0.08,
+    "edge_fade_logit": 2.5
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": true,
+    "port": 8000
+  }
+}

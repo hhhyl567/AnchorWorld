@@ -1,0 +1,6 @@
+# id: forest
+# label: forest
+# family: terrain
+# used_count: 2
+
+A lush green forest landscape with dense pine trees, mossy rocks, ferns and undergrowth, soft dappled sunlight, natural woodland terrain

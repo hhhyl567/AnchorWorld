@@ -1,0 +1,69 @@
+{
+  "name": "anchorworld_5x5_L_three_corners_shareflat_overlap",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "forest_flat",
+      "position": [
+        0,
+        0
+      ],
+      "prompt": "A perfectly flat and level thin ground plane viewed straight down from above, a single smooth horizontal ground sheet with an even top surface, aerial satellite terrain texture map of short green grass and tiny low green vegetation speckles, uniform flat height everywhere, no objects, no buildings, no trees, no rocks, no dunes, no mounds, no hills, no domes, no craters, no vertical structures",
+      "label": "forest_flat"
+    },
+    {
+      "id": "desert_flat2",
+      "position": [
+        4,
+        0
+      ],
+      "prompt": "A perfectly flat and level thin ground plane viewed straight down from above, a single smooth horizontal ground sheet with an even top surface, aerial satellite terrain texture map of smooth rippled yellow sand, uniform flat height everywhere, no objects, no buildings, no trees, no rocks, no dunes, no mounds, no hills, no domes, no craters, no vertical structures",
+      "label": "desert_flat2"
+    },
+    {
+      "id": "snow_flat",
+      "position": [
+        0,
+        4
+      ],
+      "prompt": "A perfectly flat and level thin ground plane viewed straight down from above, a single smooth horizontal ground sheet with an even top surface, aerial satellite terrain texture map of smooth even white snow with faint wind ripples, uniform flat height everywhere, no objects, no buildings, no trees, no rocks, no dunes, no mounds, no hills, no domes, no craters, no vertical structures",
+      "label": "snow_flat"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "ot",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian",
+    "decode_mode": "overlap",
+    "overlap_kernel_sigma": 0.03,
+    "overlap_min_opacity": 0.01
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

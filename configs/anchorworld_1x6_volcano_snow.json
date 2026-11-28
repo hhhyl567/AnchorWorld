@@ -1,0 +1,40 @@
+{
+  "name": "anchorworld_1x6_volcano_snow",
+  "grid": {"w": 6, "h": 1},
+  "anchors": [
+    {
+      "id": "volcano",
+      "position": [0, 0],
+      "image": "assets/anchor/volcano_rgba.png",
+      "label": "volcano"
+    },
+    {
+      "id": "snow",
+      "position": [5, 0],
+      "image": "assets/anchor/snow_mountain_rgba.png",
+      "label": "snow"
+    }
+  ],
+  "anchorworld": {
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 64.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 1e-4,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 12,
+    "slat_steps": 12,
+    "cfg_strength": 3.5,
+    "cfg_interval": [0.5, 1.0],
+    "rescale_t": 3.0,
+    "seed": 42
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

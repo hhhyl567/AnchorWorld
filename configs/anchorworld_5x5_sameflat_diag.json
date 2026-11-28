@@ -1,0 +1,60 @@
+{
+  "name": "anchorworld_5x5_sameflat_diag",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "d0",
+      "position": [
+        0,
+        0
+      ],
+      "prompt": "# id: desert_flat\n# label: desert_flat\n# family: flat_aerial\n# used_count: 13\n\nA perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface, flat as a table, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures\n\n# --- variants ---\n# variant 1 (used 3x)\nA flat low-lying sandy desert terrain seen from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, a wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures\n\n# variant 2 (used 1x)\nA flat low-lying sandy desert terrain viewed from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures",
+      "label": "d0"
+    },
+    {
+      "id": "d1",
+      "position": [
+        4,
+        4
+      ],
+      "prompt": "# id: desert_flat\n# label: desert_flat\n# family: flat_aerial\n# used_count: 13\n\nA perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface, flat as a table, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures\n\n# --- variants ---\n# variant 1 (used 3x)\nA flat low-lying sandy desert terrain seen from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, a wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures\n\n# variant 2 (used 1x)\nA flat low-lying sandy desert terrain viewed from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures",
+      "label": "d1"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "blend",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian",
+    "decode_mode": "overlap",
+    "overlap_kernel_sigma": 0.03,
+    "overlap_min_opacity": 0.01
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

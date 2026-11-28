@@ -1,0 +1,36 @@
+{
+  "name": "5x5_images_only",
+  "grid": {"w": 5, "h": 5},
+  "anchors": [
+    {"id": "nw", "position": [0, 0], "image": "assets/elephant.png",  "label": "elephant"},
+    {"id": "ne", "position": [4, 0], "image": "assets/excavator.png", "label": "excavator"},
+    {"id": "sw", "position": [0, 4], "image": "assets/tree.png",      "label": "tree"},
+    {"id": "se", "position": [4, 4], "image": "assets/wukong.png",    "label": "wukong"}
+  ],
+  "weight_mode": "barycentric",
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.85,
+    "flags": {
+      "oc_flag": false,
+      "init_morphing_flag": false,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": false,
+    "port": 8000
+  }
+}

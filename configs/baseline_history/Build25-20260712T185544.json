@@ -1,0 +1,127 @@
+{
+  "_doc": "Build25 snapshot of eval_report metrics for every scene. Regression checker (scripts/check_quality_gates.py --baseline) diffs future runs against these; gates in configs/quality_gates.json remain the absolute pass/fail.",
+  "snapshot_build": "Build25",
+  "scenes": {
+    "2x2_morph": {
+      "total_points": 1883904,
+      "morph_summary.num_morph_tiles": 0,
+      "seam_signals.seam_delta_median": -1.288034200668335,
+      "seam_signals.num_seam_points": 59148,
+      "grid": [
+        2,
+        2
+      ],
+      "gate_status": "pass"
+    },
+    "3x3_five_anchors": {
+      "total_points": 3662784,
+      "morph_summary.centroid_drift_mean": 0.03337000025998667,
+      "morph_summary.centroid_drift_max": 0.03921871847047856,
+      "morph_summary.pointcount_ratio_min": 0.8615501648212324,
+      "morph_summary.pointcount_ratio_mean": 0.9246682444425662,
+      "morph_summary.num_morph_tiles": 4,
+      "seam_signals.seam_delta_median": -1.1074292659759521,
+      "seam_signals.num_seam_points": 111663,
+      "grid": [
+        3,
+        3
+      ],
+      "gate_status": "pass"
+    },
+    "3x3_four_corners": {
+      "total_points": 3080384,
+      "morph_summary.centroid_drift_mean": 0.030745064985619464,
+      "morph_summary.centroid_drift_max": 0.06806757427422144,
+      "morph_summary.pointcount_ratio_min": 0.6763605760239386,
+      "morph_summary.pointcount_ratio_mean": 0.9153800310023389,
+      "morph_summary.num_morph_tiles": 5,
+      "seam_signals.seam_delta_median": -2.208473801612854,
+      "seam_signals.num_seam_points": 34292,
+      "grid": [
+        3,
+        3
+      ],
+      "gate_status": "pass"
+    },
+    "3x3_images": {
+      "total_points": 4108224,
+      "morph_summary.centroid_drift_mean": 0.023516291268615173,
+      "morph_summary.centroid_drift_max": 0.04110426460984787,
+      "morph_summary.pointcount_ratio_min": 0.6566646944467923,
+      "morph_summary.pointcount_ratio_mean": 1.140800202169034,
+      "morph_summary.num_morph_tiles": 5,
+      "seam_signals.seam_delta_median": -4.504058122634888,
+      "seam_signals.num_seam_points": 180420,
+      "grid": [
+        3,
+        3
+      ],
+      "gate_status": "pass"
+    },
+    "3x3_prompt_heavy": {
+      "total_points": 2772832,
+      "morph_summary.centroid_drift_mean": 0.024221282207582052,
+      "morph_summary.centroid_drift_max": 0.03452989968117625,
+      "morph_summary.pointcount_ratio_min": 0.6183807845683019,
+      "morph_summary.pointcount_ratio_mean": 1.007672177992899,
+      "morph_summary.num_morph_tiles": 5,
+      "seam_signals.seam_delta_median": -1.9538618326187134,
+      "seam_signals.num_seam_points": 36325,
+      "grid": [
+        3,
+        3
+      ],
+      "gate_status": "pass"
+    },
+    "5x5_images": {
+      "total_points": 10429664,
+      "morph_summary.centroid_drift_mean": 0.03669940780276665,
+      "morph_summary.centroid_drift_max": 0.06228968354833766,
+      "morph_summary.pointcount_ratio_min": 0.6920801284760375,
+      "morph_summary.pointcount_ratio_mean": 1.0520147759419263,
+      "morph_summary.num_morph_tiles": 21,
+      "seam_signals.seam_delta_median": -1.3303396701812744,
+      "seam_signals.num_seam_points": 599059,
+      "grid": [
+        5,
+        5
+      ],
+      "gate_status": "pass"
+    },
+    "morph_1x3": {
+      "total_points": 1442912,
+      "morph_summary.centroid_drift_mean": 0.04109827671529115,
+      "morph_summary.centroid_drift_max": 0.04109827671529115,
+      "morph_summary.pointcount_ratio_min": 1.3435043529710085,
+      "morph_summary.pointcount_ratio_mean": 1.3435043529710085,
+      "morph_summary.num_morph_tiles": 1,
+      "seam_signals.num_seam_points": 0,
+      "grid": [
+        3,
+        1
+      ],
+      "gate_status": "pass"
+    },
+    "one_tile": {
+      "total_points": 378592,
+      "morph_summary.num_morph_tiles": 0,
+      "seam_signals.num_seam_points": 0,
+      "grid": [
+        1,
+        1
+      ],
+      "gate_status": "skip"
+    },
+    "ui_smoke": {
+      "total_points": 0,
+      "morph_summary.num_morph_tiles": 0,
+      "seam_signals.seam_delta_median": -4.504058122634888,
+      "seam_signals.num_seam_points": 180420,
+      "grid": [
+        3,
+        3
+      ],
+      "gate_status": "skip"
+    }
+  }
+}

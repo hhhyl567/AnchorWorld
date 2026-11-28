@@ -1,0 +1,13 @@
+# id: desert_flat
+# label: desert_flat
+# family: flat_aerial
+# used_count: 13
+
+A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface, flat as a table, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures
+
+# --- variants ---
+# variant 1 (used 3x)
+A flat low-lying sandy desert terrain seen from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, a wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures
+
+# variant 2 (used 1x)
+A flat low-lying sandy desert terrain viewed from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures

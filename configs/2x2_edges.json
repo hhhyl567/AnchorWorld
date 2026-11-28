@@ -1,0 +1,35 @@
+{
+  "name": "2x2_edges",
+  "grid": {"w": 2, "h": 2},
+  "anchors": [
+    {"id": "tl", "position": [0, 0], "image": "assets/electronic.png", "label": "electronic"},
+    {"id": "tr", "position": [1, 0], "image": "assets/anime.png",      "label": "anime"},
+    {"id": "bl", "position": [0, 1], "image": "assets/remote.png",     "label": "remote-sensing"},
+    {"id": "br", "position": [1, 1], "image": "assets/medieval.png",   "label": "medieval"}
+  ],
+  "morphing": {
+    "sparse_structure_steps": 20,
+    "slat_steps": 20,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.95,
+    "flags": {
+      "oc_flag": true,
+      "init_morphing_flag": true,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": true,
+    "port": 8000
+  }
+}

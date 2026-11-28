@@ -1,0 +1,57 @@
+{
+  "name": "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot",
+  "grid": {
+    "w": 6,
+    "h": 6
+  },
+  "anchors": [
+    {
+      "id": "neon_city",
+      "position": [
+        0,
+        0
+      ],
+      "prompt": "A futuristic neon cyberpunk city at night, glowing skyscrapers with purple and cyan neon lights, holographic billboards, wet reflective streets, dense towering buildings, vibrant night atmosphere, wide urban terrain",
+      "label": "neon_city"
+    },
+    {
+      "id": "forest_mountain",
+      "position": [
+        5,
+        5
+      ],
+      "prompt": "A natural forest mountain landscape with lush green pine forest covering rolling mountain slopes, rocky grey peaks, misty green valleys, distant mountain ranges, soft daylight, wide outdoor terrain",
+      "label": "forest_mountain"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 123,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "ot",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

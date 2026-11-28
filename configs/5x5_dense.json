@@ -1,0 +1,38 @@
+{
+  "name": "5x5_dense",
+  "grid": {"w": 5, "h": 5},
+  "control_reference": "assets/structure_ref.png",
+  "control_type": "depth",
+  "anchors": [
+    {"id": "nw", "position": [0, 0], "image": "assets/electronic.png", "label": "electronic"},
+    {"id": "ne", "position": [4, 0], "image": "assets/anime.png",      "label": "anime"},
+    {"id": "sw", "position": [0, 4], "image": "assets/remote.png",     "label": "remote-sensing"},
+    {"id": "se", "position": [4, 4], "image": "assets/medieval.png",   "label": "medieval"}
+  ],
+  "weight_mode": "barycentric",
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.85,
+    "flags": {
+      "oc_flag": true,
+      "init_morphing_flag": true,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": true,
+    "port": 8000
+  }
+}

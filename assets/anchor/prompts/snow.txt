@@ -1,0 +1,6 @@
+# id: snow
+# label: snow
+# family: terrain
+# used_count: 5
+
+A natural snow-covered alpine mountain landscape with icy peaks, glacier ridges, white powder slopes, exposed grey rock, cold crisp winter atmosphere, wide outdoor terrain

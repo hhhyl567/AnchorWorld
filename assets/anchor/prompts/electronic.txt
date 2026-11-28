@@ -1,0 +1,6 @@
+# id: electronic
+# label: electronic
+# family: legacy_flux
+# used_count: 1
+
+small industrial town, factories, chimneys

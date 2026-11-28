@@ -1,0 +1,360 @@
+{
+  "title": "AnchorWorld text-condition prompts",
+  "updated": "2026-09-07",
+  "source": "configs/*.json (deduplicated by label)",
+  "count": 18,
+  "anchors": [
+    {
+      "id": "anime",
+      "label": "anime",
+      "family": "legacy_flux",
+      "prompt": "small town, buildings, roads",
+      "used_count": 2,
+      "anchor_ids": [
+        "ne"
+      ],
+      "configs": [
+        "3x3_four_corners.json",
+        "3x3_prompt_heavy.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "castle",
+      "label": "castle",
+      "family": "diorama",
+      "prompt": "Grand medieval stone castle, thick stone walls, towers and battlements, grey masonry, fortified keep diorama",
+      "used_count": 2,
+      "anchor_ids": [
+        "anchor_02"
+      ],
+      "configs": [
+        "anchorworld_1x6_skyscraper_castle_text3d.json",
+        "anchorworld_1x6_skyscraper_castle_text3d_ot.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "desert",
+      "label": "desert",
+      "family": "terrain",
+      "prompt": "A sandy desert landscape with orange dunes, rocky mesas, scattered cacti, dry cracked earth, warm arid atmosphere, natural desert terrain",
+      "used_count": 2,
+      "anchor_ids": [
+        "anchor_02"
+      ],
+      "configs": [
+        "anchorworld_1x6_forest_desert_text3d.json",
+        "anchorworld_1x6_forest_desert_text3d_ot.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "desert_flat",
+      "label": "desert_flat",
+      "family": "flat_aerial",
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface, flat as a table, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures",
+      "used_count": 13,
+      "anchor_ids": [
+        "desert_flat",
+        "desert_world"
+      ],
+      "configs": [
+        "ab_6x6_desert_core_halo_seed2025.json",
+        "ab_6x6_desert_overlap_seed2025.json",
+        "anchorworld_1x6_desert_valley_text3d_blend_seed2025.json",
+        "anchorworld_1x6_desert_valley_text3d_blend_seed888.json",
+        "anchorworld_1x6_desert_valley_text3d_ot.json",
+        "anchorworld_1x6_desert_valley_text3d_ot_seed2025.json",
+        "anchorworld_1x6_desert_valley_text3d_ot_seed888.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_blend_seed2025.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_blend_seed888.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_ot.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_ot_seed2025.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_ot_seed888.json",
+        "fix2_6x6_desert_valley_diag_flat.json"
+      ],
+      "variants": [
+        {
+          "prompt": "A flat low-lying sandy desert terrain seen from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, a wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures",
+          "used_count": 3,
+          "configs": [
+            "diagflat_h_1x6_seed314.json",
+            "diagflat_v_6x1_seed314.json",
+            "solo_desert_flat_seed314.json"
+          ]
+        },
+        {
+          "prompt": "A flat low-lying sandy desert terrain viewed from directly above, smooth rippled sand surface hugging the ground, gentle low-relief dunes, wide flat ground plane, aerial satellite terrain view, no large objects, no buildings, no vertical structures",
+          "used_count": 1,
+          "configs": [
+            "fix_6x6_desert_valley_diag_flat.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desert_world",
+      "label": "desert_world",
+      "family": "terrain",
+      "prompt": "A vast sandy desert world with rolling orange sand dunes, rocky mesas and buttes, scattered cacti, dry cracked earth, hot hazy arid atmosphere, wide open desert terrain",
+      "used_count": 3,
+      "anchor_ids": [
+        "desert_world"
+      ],
+      "configs": [
+        "diag_h_1x6_desert_valley_ot_seed314.json",
+        "diag_v_6x1_desert_valley_ot_seed314.json",
+        "solo_desert_object_seed314.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "electronic",
+      "label": "electronic",
+      "family": "legacy_flux",
+      "prompt": "small industrial town, factories, chimneys",
+      "used_count": 1,
+      "anchor_ids": [
+        "nw"
+      ],
+      "configs": [
+        "3x3_prompt_heavy.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "forest",
+      "label": "forest",
+      "family": "terrain",
+      "prompt": "A lush green forest landscape with dense pine trees, mossy rocks, ferns and undergrowth, soft dappled sunlight, natural woodland terrain",
+      "used_count": 2,
+      "anchor_ids": [
+        "anchor_01"
+      ],
+      "configs": [
+        "anchorworld_1x6_forest_desert_text3d.json",
+        "anchorworld_1x6_forest_desert_text3d_ot.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "forest_mountain",
+      "label": "forest_mountain",
+      "family": "terrain",
+      "prompt": "A natural forest mountain landscape with lush green pine forest covering rolling mountain slopes, rocky grey peaks, misty green valleys, distant mountain ranges, soft daylight, wide outdoor terrain",
+      "used_count": 12,
+      "anchor_ids": [
+        "forest_mountain"
+      ],
+      "configs": [
+        "ab_6x6_neon_otglobal_nosem_seed2025.json",
+        "ab_6x6_neon_otglobal_seed2025.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_blend_seed2025.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_blend_seed888.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_ot.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_ot_seed2025.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_ot_seed888.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_blend_seed2025.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_blend_seed888.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot_seed2025.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot_seed888.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "mountain_valley",
+      "label": "mountain_valley",
+      "family": "terrain",
+      "prompt": "A deep mountain valley landscape with steep rocky valley walls, a winding river through the green valley floor, forests and alpine meadows, towering peaks on both sides, soft morning light, wide outdoor terrain",
+      "used_count": 2,
+      "anchor_ids": [
+        "mountain_valley"
+      ],
+      "configs": [
+        "diag_h_1x6_desert_valley_ot_seed314.json",
+        "diag_v_6x1_desert_valley_ot_seed314.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "neon_city",
+      "label": "neon_city",
+      "family": "terrain",
+      "prompt": "A futuristic neon cyberpunk city at night, glowing skyscrapers with purple and cyan neon lights, holographic billboards, wet reflective streets, dense towering buildings, vibrant night atmosphere, wide urban terrain",
+      "used_count": 12,
+      "anchor_ids": [
+        "neon_city"
+      ],
+      "configs": [
+        "ab_6x6_neon_otglobal_nosem_seed2025.json",
+        "ab_6x6_neon_otglobal_seed2025.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_blend_seed2025.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_blend_seed888.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_ot.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_ot_seed2025.json",
+        "anchorworld_1x6_neoncity_forestmtn_text3d_ot_seed888.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_blend_seed2025.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_blend_seed888.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot_seed2025.json",
+        "anchorworld_6x6_neoncity_forestmtn_diag_text3d_ot_seed888.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "remote_sensing",
+      "label": "remote-sensing",
+      "family": "legacy_flux",
+      "prompt": "aerial cluster of houses in a valley",
+      "used_count": 1,
+      "anchor_ids": [
+        "sw"
+      ],
+      "configs": [
+        "3x3_prompt_heavy.json"
+      ],
+      "variants": [
+        {
+          "prompt": "small town, buildings, roads",
+          "used_count": 1,
+          "configs": [
+            "3x3_four_corners.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skyscrapers",
+      "label": "skyscrapers",
+      "family": "diorama",
+      "prompt": "Futuristic skyscrapers, sleek glass and steel towers, neon lights, cyberpunk city block diorama",
+      "used_count": 2,
+      "anchor_ids": [
+        "anchor_01"
+      ],
+      "configs": [
+        "anchorworld_1x6_skyscraper_castle_text3d.json",
+        "anchorworld_1x6_skyscraper_castle_text3d_ot.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "snow",
+      "label": "snow",
+      "family": "terrain",
+      "prompt": "A natural snow-covered alpine mountain landscape with icy peaks, glacier ridges, white powder slopes, exposed grey rock, cold crisp winter atmosphere, wide outdoor terrain",
+      "used_count": 5,
+      "anchor_ids": [
+        "snow"
+      ],
+      "configs": [
+        "anchorworld_1x6_volcano_snow_text.json",
+        "anchorworld_1x6_volcano_snow_text3d.json",
+        "anchorworld_1x6_volcano_snow_text3d_ot.json",
+        "anchorworld_1x6_volcano_snow_text3d_pure.json",
+        "anchorworld_1x6_volcano_snow_text3d_tile.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "spring_forest",
+      "label": "spring_forest",
+      "family": "terrain",
+      "prompt": "A spring forest tile with lush green trees, mossy ground, blooming wildflowers, soft morning light, natural woodland diorama",
+      "used_count": 2,
+      "anchor_ids": [
+        "anchor_01"
+      ],
+      "configs": [
+        "anchorworld_1x6_spring_winter_text3d.json",
+        "anchorworld_1x6_spring_winter_text3d_ot.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "valley",
+      "label": "valley",
+      "family": "terrain",
+      "prompt": "A deep mountain valley landscape with steep rocky valley walls, a winding river through the green valley floor, forests and alpine meadows, towering peaks on both sides, soft morning light, wide outdoor terrain",
+      "used_count": 2,
+      "anchor_ids": [
+        "valley"
+      ],
+      "configs": [
+        "diagflat_h_1x6_seed314.json",
+        "diagflat_v_6x1_seed314.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "valley_flat",
+      "label": "valley_flat",
+      "family": "flat_aerial",
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, wide horizontal ground sheet, aerial satellite terrain map, no mountains, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures",
+      "used_count": 13,
+      "anchor_ids": [
+        "mountain_valley",
+        "valley_flat"
+      ],
+      "configs": [
+        "ab_6x6_desert_core_halo_seed2025.json",
+        "ab_6x6_desert_overlap_seed2025.json",
+        "anchorworld_1x6_desert_valley_text3d_blend_seed2025.json",
+        "anchorworld_1x6_desert_valley_text3d_blend_seed888.json",
+        "anchorworld_1x6_desert_valley_text3d_ot.json",
+        "anchorworld_1x6_desert_valley_text3d_ot_seed2025.json",
+        "anchorworld_1x6_desert_valley_text3d_ot_seed888.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_blend_seed2025.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_blend_seed888.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_ot.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_ot_seed2025.json",
+        "anchorworld_6x6_desert_valley_diag_text3d_ot_seed888.json",
+        "fix2_6x6_desert_valley_diag_flat.json"
+      ],
+      "variants": [
+        {
+          "prompt": "A flat low-lying green valley terrain viewed from directly above, a winding blue river through grassy meadows and scattered low trees, gentle low-relief ground, wide flat ground plane, aerial satellite terrain view, no tall mountains, no large objects, no buildings, no vertical structures",
+          "used_count": 1,
+          "configs": [
+            "fix_6x6_desert_valley_diag_flat.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volcano",
+      "label": "volcano",
+      "family": "terrain",
+      "prompt": "A natural volcanic landscape with a steaming crater, dark basalt rock, ash-covered slopes, sparse dry vegetation at the foothills, warm sunset light, wide outdoor terrain",
+      "used_count": 5,
+      "anchor_ids": [
+        "volcano"
+      ],
+      "configs": [
+        "anchorworld_1x6_volcano_snow_text.json",
+        "anchorworld_1x6_volcano_snow_text3d.json",
+        "anchorworld_1x6_volcano_snow_text3d_ot.json",
+        "anchorworld_1x6_volcano_snow_text3d_pure.json",
+        "anchorworld_1x6_volcano_snow_text3d_tile.json"
+      ],
+      "variants": []
+    },
+    {
+      "id": "winter_ice_lake",
+      "label": "winter_ice_lake",
+      "family": "terrain",
+      "prompt": "A winter ice lake tile with frozen blue ice surface, skating marks and skate trails, snow banks, cold winter atmosphere, natural icy diorama",
+      "used_count": 2,
+      "anchor_ids": [
+        "anchor_02"
+      ],
+      "configs": [
+        "anchorworld_1x6_spring_winter_text3d.json",
+        "anchorworld_1x6_spring_winter_text3d_ot.json"
+      ],
+      "variants": []
+    }
+  ]
+}

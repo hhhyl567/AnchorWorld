@@ -1,0 +1,36 @@
+{
+  "_doc": [
+    "Build20: pass/warn/fail thresholds for eval_tile_quality metrics.",
+    "'default' applies to every scene; 'per_scene' overrides by scene folder name.",
+    "For a metric to gate: warn/fail = 'above' | 'below' + numeric value.",
+    "A metric absent from the report is silently skipped (never fails).",
+    "Baseline reference: Build19 metric snapshot (see configs/quality_baselines.json).",
+    "Build21: 'baseline_tolerance' controls delta-vs-baseline regression detection.",
+    "tol = max(abs_tol, rel_tol * |baseline|); |Δ| > tol → warn; |Δ| > regress_mult*tol → regress.",
+    "Build22: 'baseline_tolerance.per_metric' overrides any of abs_tol/rel_tol/regress_mult for a metric.",
+    "per_scene[scene][metric]._baseline_tol = {...} further overrides for one scene+metric.",
+    "Build23: each scored BaselineDelta now carries `tol_source={abs_tol,rel_tol,regress_mult}` naming which layer (kwarg|scene|per_metric|default|fallback) supplied each knob; surfaced in the gallery Δbase tooltip when non-default.",
+    "Build24: history archive — `python scripts/update_baseline.py --archive` copies configs/quality_baselines.json into configs/baseline_history/ before overwriting; `python scripts/baseline_trend.py --scene <name>` prints per-metric history across snapshots. This file is unchanged."
+  ],
+  "baseline_tolerance": {
+    "abs_tol": 0.01,
+    "rel_tol": 0.20,
+    "regress_mult": 2.5,
+    "per_metric": {
+      "seam_signals.seam_delta_median": {"abs_tol": 0.20, "rel_tol": 0.50}
+    }
+  },
+  "default": {
+    "morph_summary.centroid_drift_mean":  {"warn_above": 0.05,  "fail_above": 0.08},
+    "morph_summary.centroid_drift_max":   {"warn_above": 0.09,  "fail_above": 0.15},
+    "morph_summary.pointcount_ratio_min": {"warn_below": 0.55,  "fail_below": 0.35},
+    "morph_summary.pointcount_ratio_mean":{"warn_below": 0.70,  "fail_below": 0.50,
+                                           "warn_above": 1.60,  "fail_above": 2.20},
+    "seam_signals.seam_delta_median":     {"warn_above": 0.50,  "fail_above": 2.00}
+  },
+  "per_scene": {
+    "one_tile":  {"_skip_all": true, "_reason": "single-tile scene, no morph/seam meaningful"},
+    "ui_smoke":  {"_skip_all": true, "_reason": "synthetic UI-only fixture"},
+    "morph_1x3": {"seam_signals.seam_delta_median": {"_skip": true, "_reason": "1x3 has no interior seams"}}
+  }
+}

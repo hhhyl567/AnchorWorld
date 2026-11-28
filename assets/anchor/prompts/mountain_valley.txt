@@ -1,0 +1,6 @@
+# id: mountain_valley
+# label: mountain_valley
+# family: terrain
+# used_count: 2
+
+A deep mountain valley landscape with steep rocky valley walls, a winding river through the green valley floor, forests and alpine meadows, towering peaks on both sides, soft morning light, wide outdoor terrain

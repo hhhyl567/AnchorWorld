@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>StyleMorphWorld Viewer</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #000; color: #eee;
+               font-family: monospace; overflow: hidden; }
+  #hint { position: fixed; top: 8px; left: 8px; z-index: 10; background: rgba(0,0,0,0.6);
+          padding: 6px 10px; border-radius: 4px; font-size: 12px; }
+  #hint a { color: #6cf; }
+  #loader { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            z-index: 10; font-size: 14px; }
+  #picker { margin-top: 6px; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+  <div id="hint">
+    <div><b>StyleMorphWorld</b> — WASD 移动，Shift/Space 上下，鼠标拖拽转视角</div>
+    <div id="hud" style="margin-top:4px;color:#9cf;"></div>
+    <div id="picker">
+      Load asset: <input type="file" id="filepick" accept=".splat,.ply">
+      <span> or pass <code>?asset=/path/to/scene.splat</code> in URL</span>
+    </div>
+  </div>
+  <div id="loader"></div>
+  <canvas id="canvas"></canvas>
+
+<script type="module">
+// ------------------------------------------------------------
+// Minimal Gaussian Splatting viewer, inspired by antimatter15/splat.
+// Supports .splat (32B/point packed) and .ply (uncompressed 3DGS).
+// The math is intentionally simplified: point sprites with depth sort.
+// For higher quality, swap in a full WebGL2 splat renderer later.
+// ------------------------------------------------------------
+
+const loader = document.getElementById('loader');
+const hud = document.getElementById('hud');
+const canvas = document.getElementById('canvas');
+
+const gl = canvas.getContext('webgl2', { antialias: false });
+if (!gl) { loader.textContent = 'WebGL2 required'; throw 'no webgl2'; }
+
+function resizeCanvas() {
+  const w = window.innerWidth || document.documentElement.clientWidth || 800;
+  const h = window.innerHeight || document.documentElement.clientHeight || 600;
+  if (w > 0 && h > 0) {
+    canvas.width = w;
+    canvas.height = h;
+    gl.viewport(0, 0, w, h);
+  }
+}
+window.addEventListener('resize', resizeCanvas);
+window.addEventListener('load', resizeCanvas);
+resizeCanvas();
+
+const vs = `#version 300 es
+layout(location=0) in vec3 aPos;
+layout(location=1) in vec4 aColor;
+layout(location=2) in float aScale;
+uniform mat4 uVP;
+uniform float uPointBoost;
+out vec4 vColor;
+void main() {
+  gl_Position = uVP * vec4(aPos, 1.0);
+  float w = max(abs(gl_Position.w), 0.05);
+  gl_PointSize = clamp(uPointBoost * aScale / w, 3.0, 96.0);
+  vColor = aColor;
+}`;
+const fs = `#version 300 es
+precision highp float;
+in vec4 vColor;
+out vec4 outColor;
+void main() {
+  vec2 c = gl_PointCoord * 2.0 - 1.0;
+  float d = dot(c, c);
+  if (d > 1.0) discard;
+  float a = vColor.a * (1.0 - d);
+  outColor = vec4(vColor.rgb, a);
+}`;
+
+function compile(type, src) {
+  const s = gl.createShader(type);
+  gl.shaderSource(s, src); gl.compileShader(s);
+  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(s);
+  return s;
+}
+const prog = gl.createProgram();
+gl.attachShader(prog, compile(gl.VERTEX_SHADER, vs));
+gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, fs));
+gl.linkProgram(prog);
+if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw gl.getProgramInfoLog(prog);
+gl.useProgram(prog);
+
+const uVP = gl.getUniformLocation(prog, 'uVP');
+const uPointBoost = gl.getUniformLocation(prog, 'uPointBoost');
+let scenePointBoost = 8000.0;
+
+let vao = gl.createVertexArray();
+gl.bindVertexArray(vao);
+
+let numPoints = 0;
+
+function uploadBuffers(pos, color, scale) {
+  numPoints = pos.length / 3;
+  const posBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, posBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, pos, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 0, 0);
+  const colBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, colBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, color, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(1);
+  gl.vertexAttribPointer(1, 4, gl.FLOAT, false, 0, 0);
+  const scaleBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, scaleBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, scale, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(2);
+  gl.vertexAttribPointer(2, 1, gl.FLOAT, false, 0, 0);
+}
+
+// -------- Parsers --------
+function _queryInt(name, fallback) {
+  const v = new URLSearchParams(window.location.search).get(name);
+  if (v == null || v === '') return fallback;
+  const n = parseInt(v, 10);
+  return Number.isFinite(n) && n > 0 ? n : fallback;
+}
+
+function parseSplatBuffer(buf, maxPoints) {
+  const rowBytes = 32;
+  if (buf.length < rowBytes || buf.length % rowBytes !== 0) {
+    throw new Error(`bad .splat size ${buf.length} (need multiple of ${rowBytes})`);
+  }
+  const total = buf.length / rowBytes;
+  const stride = total > maxPoints ? Math.ceil(total / maxPoints) : 1;
+  const n = Math.ceil(total / stride);
+  const pos = new Float32Array(n * 3);
+  const col = new Float32Array(n * 4);
+  const sca = new Float32Array(n);
+  const dv = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
+  let minX=Infinity,minY=Infinity,minZ=Infinity,maxX=-Infinity,maxY=-Infinity,maxZ=-Infinity;
+  let out = 0;
+  for (let i = 0; i < total; i += stride) {
+    const off = i * rowBytes;
+    const x = dv.getFloat32(off + 0, true);
+    const y = dv.getFloat32(off + 4, true);
+    const z = dv.getFloat32(off + 8, true);
+    pos[out*3+0] = x; pos[out*3+1] = y; pos[out*3+2] = z;
+    if (x<minX) minX=x; if (y<minY) minY=y; if (z<minZ) minZ=z;
+    if (x>maxX) maxX=x; if (y>maxY) maxY=y; if (z>maxZ) maxZ=z;
+    const sx = dv.getFloat32(off + 12, true);
+    const sy = dv.getFloat32(off + 16, true);
+    const sz = dv.getFloat32(off + 20, true);
+    sca[out] = (sx + sy + sz) / 3.0;
+    col[out*4+0] = buf[off + 24] / 255;
+    col[out*4+1] = buf[off + 25] / 255;
+    col[out*4+2] = buf[off + 26] / 255;
+    col[out*4+3] = buf[off + 27] / 255;
+    out++;
+  }
+  return { pos, col, sca, n: out, minX, minY, minZ, maxX, maxY, maxZ, total, stride };
+}
+
+async function loadSplat(url, maxPoints) {
+  loader.textContent = 'Fetching .splat …';
+  try {
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status} for ${url}`);
+    const totalBytes = +(resp.headers.get('content-length') || 0);
+    let ab;
+    if (totalBytes > 0 && resp.body && resp.body.getReader) {
+      const reader = resp.body.getReader();
+      const chunks = [];
+      let got = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        chunks.push(value);
+        got += value.length;
+        loader.textContent = `Downloading ${(got / 1048576).toFixed(1)} / ${(totalBytes / 1048576).toFixed(1)} MB …`;
+      }
+      ab = new Uint8Array(got);
+      let off = 0;
+      for (const c of chunks) { ab.set(c, off); off += c.length; }
+      ab = ab.buffer;
+    } else {
+      ab = await resp.arrayBuffer();
+    }
+    const buf = new Uint8Array(ab);
+    loader.textContent = 'Parsing splat …';
+    await new Promise(r => requestAnimationFrame(r));
+    const parsed = parseSplatBuffer(buf, maxPoints);
+    uploadBuffers(parsed.pos, parsed.col, parsed.sca);
+    fitCameraToBBox(parsed.minX, parsed.minY, parsed.minZ, parsed.maxX, parsed.maxY, parsed.maxZ);
+    const note = parsed.stride > 1
+      ? ` (preview ${parsed.n.toLocaleString()} / ${parsed.total.toLocaleString()})`
+      : '';
+    loader.textContent = `${parsed.n.toLocaleString()} points loaded${note}`;
+    setTimeout(() => loader.textContent = '', 3000);
+  } catch (err) {
+    console.error(err);
+    loader.textContent = '加载失败: ' + (err && err.message ? err.message : err);
+  }
+}
+
+function fitCameraToBBox(minX, minY, minZ, maxX, maxY, maxZ) {
+  const cx = (minX + maxX) * 0.5;
+  const cy = (minY + maxY) * 0.5;
+  const cz = (minZ + maxZ) * 0.5;
+  const dx = Math.max(maxX - minX, 0.1);
+  const dy = Math.max(maxY - minY, 0.1);
+  const dz = Math.max(maxZ - minZ, 0.1);
+  const radius = Math.max(dx, dy, dz) * 0.75;
+  // Pitch > 0 looks downward in this camera convention.
+  cam.pos = [cx, cy + Math.max(radius * 0.55, dy * 2.5 + 0.5), cz + radius * 1.25];
+  cam.yaw = 0;
+  cam.pitch = 0.42;
+  moveSpeed = Math.max(0.05, radius * 0.02);
+  scenePointBoost = Math.max(8000.0, radius * 5000.0);
+  if (hud) {
+    hud.textContent = `${numPoints.toLocaleString()} pts · bbox ${dx.toFixed(1)}×${dy.toFixed(1)}×${dz.toFixed(1)}`;
+  }
+}
+
+async function loadFile(file) {
+  const ab = await file.arrayBuffer();
+  const buf = new Uint8Array(ab);
+  if (file.name.endsWith('.splat')) {
+    const parsed = parseSplatBuffer(buf, _queryInt('max_points', 500000));
+    uploadBuffers(parsed.pos, parsed.col, parsed.sca);
+    fitCameraToBBox(parsed.minX, parsed.minY, parsed.minZ, parsed.maxX, parsed.maxY, parsed.maxZ);
+    loader.textContent = `${parsed.n} points loaded`;
+    setTimeout(() => loader.textContent = '', 1500);
+    return;
+  }
+  loader.textContent = 'PLY loading not supported in-browser yet — convert to .splat first';
+}
+
+function loadSplatFromBuffer(buf) {
+  const parsed = parseSplatBuffer(buf, _queryInt('max_points', 500000));
+  uploadBuffers(parsed.pos, parsed.col, parsed.sca);
+  fitCameraToBBox(parsed.minX, parsed.minY, parsed.minZ, parsed.maxX, parsed.maxY, parsed.maxZ);
+  loader.textContent = `${parsed.n} points loaded`;
+  setTimeout(() => loader.textContent = '', 1500);
+}
+
+// -------- Camera --------
+const cam = { pos: [0, 1, 3], yaw: 0, pitch: 0 };
+let moveSpeed = 2.0;
+const keys = {};
+window.addEventListener('keydown', e => keys[e.code] = true);
+window.addEventListener('keyup', e => keys[e.code] = false);
+
+// -------- Parent-frame camera sync (compare.html uses this) --------
+// We publish our own camera state on every animation frame (rate-limited),
+// and accept `smw:setCamera` messages to snap to a state pushed by the
+// parent frame. Origin is intentionally `*` — the viewer is designed to
+// be embedded in a same-origin parent (compare.html) served by
+// viewer/serve.py, but we don't hard-fail if it isn't.
+let _lastCamPost = 0;
+function _postCamera(now) {
+  if (window.parent === window) return;                // top-level, nothing to do
+  if (now - _lastCamPost < 40) return;                 // ~25 Hz max
+  _lastCamPost = now;
+  window.parent.postMessage({
+    type: 'smw:camera',
+    pos: [cam.pos[0], cam.pos[1], cam.pos[2]],
+    yaw: cam.yaw,
+    pitch: cam.pitch,
+  }, '*');
+}
+window.addEventListener('message', (e) => {
+  const d = e.data;
+  if (!d || d.type !== 'smw:setCamera') return;
+  if (Array.isArray(d.pos) && d.pos.length === 3) {
+    cam.pos[0] = +d.pos[0]; cam.pos[1] = +d.pos[1]; cam.pos[2] = +d.pos[2];
+  }
+  if (Number.isFinite(d.yaw)) cam.yaw = +d.yaw;
+  if (Number.isFinite(d.pitch)) cam.pitch = +d.pitch;
+});
+
+let dragging = false, lastX = 0, lastY = 0;
+canvas.addEventListener('mousedown', e => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+window.addEventListener('mouseup', () => dragging = false);
+window.addEventListener('mousemove', e => {
+  if (!dragging) return;
+  cam.yaw -= (e.clientX - lastX) * 0.005;
+  cam.pitch -= (e.clientY - lastY) * 0.005;
+  cam.pitch = Math.max(-1.5, Math.min(1.5, cam.pitch));
+  lastX = e.clientX; lastY = e.clientY;
+});
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  const fx = Math.cos(cam.pitch) * Math.sin(cam.yaw);
+  const fy = Math.sin(cam.pitch);
+  const fz = Math.cos(cam.pitch) * Math.cos(cam.yaw);
+  const dist = Math.sign(e.deltaY) * Math.min(Math.abs(e.deltaY), 80) * 0.01 * Math.max(moveSpeed, 0.5);
+  cam.pos[0] += fx * dist;
+  cam.pos[1] += fy * dist;
+  cam.pos[2] += fz * dist;
+}, { passive: false });
+
+function mul4(a, b) {
+  const r = new Float32Array(16);
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) {
+    r[i*4+j] = 0;
+    for (let k = 0; k < 4; k++) r[i*4+j] += a[i*4+k] * b[k*4+j];
+  }
+  return r;
+}
+function perspective(fov, ar, n, f) {
+  const t = 1 / Math.tan(fov/2);
+  return new Float32Array([
+    t/ar, 0, 0, 0,
+    0, t, 0, 0,
+    0, 0, (f+n)/(n-f), -1,
+    0, 0, 2*f*n/(n-f), 0,
+  ]);
+}
+function lookAt(eye, target, up) {
+  const f = norm3(sub3(target, eye));
+  const s = norm3(cross3(f, up));
+  const u = cross3(s, f);
+  return new Float32Array([
+    s[0], u[0], -f[0], 0,
+    s[1], u[1], -f[1], 0,
+    s[2], u[2], -f[2], 0,
+    -dot3(s, eye), -dot3(u, eye), dot3(f, eye), 1,
+  ]);
+}
+function sub3(a,b){return[a[0]-b[0],a[1]-b[1],a[2]-b[2]];}
+function cross3(a,b){return[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];}
+function dot3(a,b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2];}
+function norm3(a){const l=Math.hypot(...a)||1;return[a[0]/l,a[1]/l,a[2]/l];}
+
+function step(dt) {
+  const boost = keys['ShiftLeft'] || keys['ShiftRight'] ? 3 : 1;
+  const speed = moveSpeed * boost;
+  const fx = Math.cos(cam.pitch) * Math.sin(cam.yaw);
+  const fy = Math.sin(cam.pitch);
+  const fz = Math.cos(cam.pitch) * Math.cos(cam.yaw);
+  const sx = Math.cos(cam.yaw), sz = -Math.sin(cam.yaw);
+  const dv = [0, 0, 0];
+  if (keys['KeyW']) { dv[0] -= fx; dv[1] -= fy; dv[2] -= fz; }
+  if (keys['KeyS']) { dv[0] += fx; dv[1] += fy; dv[2] += fz; }
+  if (keys['KeyA']) { dv[0] -= sx; dv[2] -= sz; }
+  if (keys['KeyD']) { dv[0] += sx; dv[2] += sz; }
+  if (keys['Space']) { dv[1] += 1; }
+  if (keys['ControlLeft']) { dv[1] -= 1; }
+  cam.pos[0] += dv[0] * speed * dt;
+  cam.pos[1] += dv[1] * speed * dt;
+  cam.pos[2] += dv[2] * speed * dt;
+}
+
+let lastT = performance.now();
+gl.enable(gl.BLEND);
+gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+gl.disable(gl.DEPTH_TEST);
+gl.clearColor(0.05, 0.05, 0.08, 1);
+
+function frame() {
+  const now = performance.now();
+  const dt = (now - lastT) / 1000; lastT = now;
+  step(dt);
+  _postCamera(now);
+  gl.clear(gl.COLOR_BUFFER_BIT);
+  if (numPoints > 0) {
+    const ar = canvas.width / canvas.height;
+    const P = perspective(Math.PI / 3, ar, 0.05, 500);
+    const target = [
+      cam.pos[0] - Math.cos(cam.pitch) * Math.sin(cam.yaw),
+      cam.pos[1] - Math.sin(cam.pitch),
+      cam.pos[2] - Math.cos(cam.pitch) * Math.cos(cam.yaw),
+    ];
+    const V = lookAt(cam.pos, target, [0, 1, 0]);
+    gl.uniformMatrix4fv(uVP, false, mul4(P, V));
+    gl.uniform1f(uPointBoost, scenePointBoost);
+    gl.bindVertexArray(vao);
+    gl.drawArrays(gl.POINTS, 0, numPoints);
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+// -------- Load asset from ?asset= or file picker --------
+document.getElementById('filepick').addEventListener('change', e => {
+  if (e.target.files[0]) loadFile(e.target.files[0]);
+});
+const q = new URLSearchParams(window.location.search).get('asset');
+const maxPts = _queryInt('max_points', 400000);
+if (q) {
+  if (q.endsWith('.splat')) {
+    // Ask the server to decimate so we only download ~maxPoints rows instead
+    // of the full (hundreds of MB) splat. Servers that ignore the query just
+    // return the full file and the client decimates as before.
+    const fetchUrl = q + (q.includes('?') ? '&' : '?') + 'max_points=' + maxPts;
+    loadSplat(fetchUrl, maxPts);
+  }
+  else loader.textContent = '?asset= 目前只支持 .splat（先跑 ply_to_splat 转换）';
+} else {
+  loader.textContent = '未指定 ?asset= ，请用文件选择器加载 .splat';
+}
+</script>
+</body>
+</html>

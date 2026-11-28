@@ -1,0 +1,6 @@
+# id: anime
+# label: anime
+# family: legacy_flux
+# used_count: 2
+
+small town, buildings, roads

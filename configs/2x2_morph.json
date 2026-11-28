@@ -1,0 +1,35 @@
+{
+  "name": "2x2_morph_gpu",
+  "grid": {"w": 2, "h": 2},
+  "anchors": [
+    {"id": "tl", "position": [0, 0], "image": "assets/elephant.png",  "label": "elephant"},
+    {"id": "tr", "position": [1, 0], "image": "assets/excavator.png", "label": "excavator"},
+    {"id": "bl", "position": [0, 1], "image": "assets/tree.png",      "label": "tree"},
+    {"id": "br", "position": [1, 1], "image": "assets/wukong.png",    "label": "wukong"}
+  ],
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.85,
+    "flags": {
+      "oc_flag": false,
+      "init_morphing_flag": false,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": false,
+    "port": 8000
+  }
+}

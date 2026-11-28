@@ -1,0 +1,7 @@
+# id: desert_flat2
+# label: desert_flat2
+# family: flat_aerial
+# used_count: 0
+# shared flat-ground skeleton (geometry identical across biomes; only texture differs)
+
+A perfectly flat and level thin ground plane viewed straight down from above, a single smooth horizontal ground sheet with an even top surface, aerial satellite terrain texture map of smooth rippled yellow sand, uniform flat height everywhere, no objects, no buildings, no trees, no rocks, no dunes, no mounds, no hills, no domes, no craters, no vertical structures

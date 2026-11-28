@@ -1,0 +1,41 @@
+{
+  "name": "3x3_syncity_cuts",
+  "grid": {"w": 3, "h": 3},
+  "anchors": [
+    {"id": "nw", "position": [0, 0], "image": "assets/elephant.png",  "label": "elephant"},
+    {"id": "ne", "position": [2, 0], "image": "assets/excavator.png", "label": "excavator"},
+    {"id": "sw", "position": [0, 2], "image": "assets/tree.png",      "label": "tree"},
+    {"id": "se", "position": [2, 2], "image": "assets/wukong.png",    "label": "wukong"}
+  ],
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 3.5,
+    "seed": 42,
+    "single_cond_threshold": 0.85,
+    "flags": {
+      "oc_flag": false,
+      "init_morphing_flag": false,
+      "ss_mca_flag": false,
+      "slat_mca_flag": false,
+      "ss_tfsa_flag": false,
+      "slat_tfsa_flag": false
+    }
+  },
+  "blend": {
+    "compute_rescaled": true,
+    "stitch_images": false,
+    "stitch_slats": false,
+    "use_syncity_cuts": true,
+    "cuts_num_bins": 128,
+    "cuts_rgb_threshold": 0.5,
+    "cuts_z_threshold": 0.05,
+    "edge_fade": false
+  },
+  "viewer": {
+    "engine": "splat",
+    "auto_open": false,
+    "port": 8000
+  },
+  "_notes": "Build28 演示 config: 复用 3x3_images_only 的四张锚点图, 只在 blend 段打开 use_syncity_cuts. 与 3x3_images_only 对比可看出 SynCity 边界裁剪的效果 —— seam 处不再有半透明色带 (edge_fade 关), 但 tile 顶部结构完整."
+}

@@ -1,0 +1,6 @@
+# id: volcano
+# label: volcano
+# family: terrain
+# used_count: 5
+
+A natural volcanic landscape with a steaming crater, dark basalt rock, ash-covered slopes, sparse dry vegetation at the foothills, warm sunset light, wide outdoor terrain

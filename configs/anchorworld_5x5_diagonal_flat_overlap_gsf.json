@@ -1,0 +1,61 @@
+{
+  "name": "anchorworld_5x5_diagonal_flat_overlap_gsf",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "forest_flat",
+      "position": [
+        0,
+        0
+      ],
+      "prompt": "A perfectly flat and level forested ground plane viewed straight down from above, a smooth flat carpet of low green tree canopy, moss and low ferns hugging the ground, even-height woodland texture, wide horizontal ground sheet, aerial satellite terrain map, no tall trees, no mountains, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures",
+      "label": "forest_flat"
+    },
+    {
+      "id": "desert_flat",
+      "position": [
+        4,
+        4
+      ],
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface, flat as a table, wide horizontal ground sheet, aerial satellite terrain map, no dunes, no hills, no mounds, no domes, no rocks, no objects, no buildings, no vertical structures",
+      "label": "desert_flat"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 42,
+    "one_hot_at_anchors": true,
+    "cond_fusion": "ot",
+    "ot_max_iter": 20,
+    "ot_method": "hungarian",
+    "decode_mode": "overlap",
+    "overlap_kernel_sigma": 0.03,
+    "overlap_min_opacity": 0.01,
+    "window_update": "gs_forward"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}

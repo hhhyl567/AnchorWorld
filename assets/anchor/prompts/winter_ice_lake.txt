@@ -1,0 +1,6 @@
+# id: winter_ice_lake
+# label: winter_ice_lake
+# family: terrain
+# used_count: 2
+
+A winter ice lake tile with frozen blue ice surface, skating marks and skate trails, snow banks, cold winter atmosphere, natural icy diorama

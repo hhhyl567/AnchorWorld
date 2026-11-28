@@ -1,0 +1,107 @@
+{
+  "name": "aw_otdiverse_oldtown_basalt_fields_alpine_ob_seed2025",
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchors": [
+    {
+      "id": "oldtown_tile",
+      "position": [
+        0,
+        0
+      ],
+      "label": "oldtown_tile",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "basalt_waste",
+      "position": [
+        4,
+        0
+      ],
+      "label": "basalt_waste",
+      "prompt": "A black basalt wasteland viewed straight down from above, dark volcanic rock ground and barren stone, sparse scrub only, bright clear daylight, wide aerial rocky terrain map"
+    },
+    {
+      "id": "terrace_fields",
+      "position": [
+        0,
+        4
+      ],
+      "label": "terrace_fields",
+      "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "alpine_snowrock",
+      "position": [
+        4,
+        4
+      ],
+      "label": "alpine_snowrock",
+      "prompt": "A snow-covered rocky highland viewed straight down from above, white snow over exposed rock, moderate local relief, bright clear daylight, alpine terrain, wide aerial terrain map"
+    }
+  ],
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "seed": 2025,
+    "one_hot_at_anchors": false,
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "max_tries": 8,
+      "max_thick_frac": 0.25,
+      "screen_steps": 12,
+      "thick_thresh": 24.0
+    },
+    "cond_fusion": "ot",
+    "thin_ground": {
+      "anchor_ids": [],
+      "min_weight": 0.4,
+      "max_span": 16,
+      "keep_band": 10
+    },
+    "ground_align": {
+      "percentile": 15,
+      "smooth": 1
+    },
+    "drop_underside": true,
+    "ot_method": "hungarian",
+    "ot_spatial": {
+      "strength": 0.0,
+      "max_iter": 50,
+      "tol": 1e-06,
+      "init": "linear"
+    },
+    "slat_coord_noise": true,
+    "audit_stage_noise": true,
+    "condition_norm_restore": false,
+    "ss_cond_fusion": "ot",
+    "slat_cond_fusion": "blend_center"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  }
+}
