@@ -66,6 +66,38 @@ def solve_spatial_barycenters(supports, weights, edges, *, strength=0.25,
         return rhs, links, {"data": data, "spatial": spatial,
                             "total": data + strength * spatial}
 
+    if strength == 0:
+        from core.ot_cond_fusion import free_support_w2_barycenter
+
+        initial = z
+        data_initial = 0.0
+        for m in range(m_count):
+            for k in range(k_count):
+                if w[m, k] > 0:
+                    matched = x[k, match(initial[m], x[k])]
+                    data_initial += w[m, k] * float(np.square(initial[m] - matched).sum() / t_count)
+        z = np.stack([
+            free_support_w2_barycenter(
+                x, w[m], method="hungarian", max_iter=max_iter, tol=tol
+            ) for m in range(m_count)
+        ]).astype(np.float64)
+        data_final = 0.0
+        for m in range(m_count):
+            for k in range(k_count):
+                if w[m, k] > 0:
+                    matched = x[k, match(z[m], x[k])]
+                    data_final += w[m, k] * float(np.square(z[m] - matched).sum() / t_count)
+        move = float(np.linalg.norm(z - initial) / max(np.linalg.norm(initial), 1e-12))
+        return z.astype(np.float32), {
+            "strength": strength, "edges": len(edge_list), "windows": m_count,
+            "tokens": t_count, "iterations": 1, "converged": True,
+            "independent": True,
+            "trace": [
+                {"iteration": 0, "data": data_initial, "spatial": 0.0, "total": data_initial},
+                {"iteration": 1, "relative_move": move, "data": data_final, "spatial": 0.0, "total": data_final},
+            ],
+        }
+
     rhs, links, metrics = assignments(z)
     trace = [{"iteration": 0, **metrics}]
     size = m_count * t_count

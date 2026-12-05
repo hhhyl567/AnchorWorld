@@ -7,6 +7,7 @@ import pytest
 import torch
 
 from core.ot_cond_fusion import (
+    _pairwise_sq_dists,
     barycentric_map,
     free_support_w2_barycenter,
     fuse_cond_ot,
@@ -150,3 +151,15 @@ def test_linear_init_then_ot_moves():
     assert not np.allclose(z, b)
     # And typically differs from naive linear average when supports need matching
     assert not np.allclose(z, linear, atol=1e-3) or np.allclose(z.mean(0), linear.mean(0), atol=1.0)
+
+
+def test_two_anchor_hungarian_matches_closed_form():
+    from scipy.optimize import linear_sum_assignment
+
+    rng = np.random.default_rng(20261110)
+    supports = rng.normal(size=(2, 23, 12))
+    weights = np.array([0.37, 0.63])
+    rows, cols = linear_sum_assignment(_pairwise_sq_dists(supports[0], supports[1]))
+    expected = weights[0] * supports[0, rows] + weights[1] * supports[1, cols]
+    actual = free_support_w2_barycenter(supports, weights, method="hungarian", max_iter=50)
+    np.testing.assert_allclose(actual, expected, atol=1e-6)

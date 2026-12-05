@@ -134,6 +134,14 @@ def free_support_w2_barycenter(
     if method not in ("hungarian", "sinkhorn"):
         raise ValueError(f"unknown OT method {method}")
 
+    if K == 2 and method == "hungarian" and max_iter > 0:
+        # For two uniform measures, McCann interpolation along their optimal
+        # coupling is the exact free-support barycenter for every weight.
+        rows, cols = linear_sum_assignment(_pairwise_sq_dists(x[0], x[1]))
+        perm = np.empty(T, dtype=np.int64)
+        perm[rows] = cols
+        return (w[0] * x[0] + w[1] * x[1, perm]).astype(np.float32)
+
     # Linear token average, or a previous barycenter (Wukong sequential init).
     if z_init is None:
         z = np.tensordot(w, x, axes=(0, 0))  # [T, D]

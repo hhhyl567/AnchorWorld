@@ -3243,10 +3243,13 @@ def run_strict_anchorworld(
             if cond_fusion != "ot" or filaments_cfg is not None:
                 raise ValueError("ot_spatial currently supports plain cond_fusion=ot worlds only")
     else:
-        # geo_compose 已支持阶段融合（最终 baseline OB：环境 SS 用 OT 窗条件，
-        # SLAT oneway/外观用 blend_center）；topology/dual_blend 仍未验证，保持互斥。
-        if topology_cfg is not None or (filaments_cfg is not None and not is_geo):
-            raise ValueError("ss_cond_fusion/slat_cond_fusion requires a plain world without topology or filaments")
+        # geo_compose 与 mix 支持阶段融合；topology/dual_blend 仍未验证，保持互斥。
+        is_mix = (
+            filaments_cfg is not None
+            and str(filaments_cfg.get("mode", "mix")).lower() == "mix"
+        )
+        if topology_cfg is not None or (filaments_cfg is not None and not (is_geo or is_mix)):
+            raise ValueError("ss_cond_fusion/slat_cond_fusion supports plain, filaments mix, or geo_compose worlds only")
         if one_hot_at_anchors:
             raise ValueError("stage fusion currently requires one_hot_at_anchors=false")
         if morphing_params.get("blend_schedule") and (
