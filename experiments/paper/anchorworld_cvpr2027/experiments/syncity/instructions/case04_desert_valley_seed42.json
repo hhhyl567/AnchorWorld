@@ -1,0 +1,130 @@
+{
+  "tiles": [
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "prompt": "{tile_prompt}"
+}

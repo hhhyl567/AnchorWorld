@@ -1,0 +1,59 @@
+{
+  "runs": [
+    {
+      "name": "aw_exp_k9_mixed_bb_seed2025",
+      "group": "k9",
+      "method": "bb",
+      "config": "configs/aw_exp_k9_mixed_bb_seed2025.json"
+    },
+    {
+      "name": "aw_exp_k9_mixed_linear_b_seed2025",
+      "group": "k9",
+      "method": "linear_b",
+      "config": "configs/aw_exp_k9_mixed_linear_b_seed2025.json"
+    },
+    {
+      "name": "aw_exp_k9_mixed_ob_seed2025",
+      "group": "k9",
+      "method": "ob",
+      "config": "configs/aw_exp_k9_mixed_ob_seed2025.json"
+    },
+    {
+      "name": "aw_exp_dense81_random_ob_seed2025",
+      "group": "dense81",
+      "method": "ob",
+      "config": "configs/aw_exp_dense81_random_ob_seed2025.json"
+    }
+  ],
+  "metadata": {
+    "source": "/root/gpufree-data/StyleMorphWorld",
+    "seed": 2025,
+    "layout_seed": 20261112,
+    "git_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+    "git_status": " M core/ot_cond_fusion.py\n M core/spatial_ot_barycenter.py\n M tests/test_ot_cond_fusion.py\n",
+    "k9": {
+      "world_grid": [
+        5,
+        5
+      ],
+      "anchors": 9,
+      "sigma": 80.0,
+      "methods": [
+        "bb",
+        "linear_b",
+        "ob"
+      ]
+    },
+    "dense81": {
+      "world_grid": [
+        9,
+        9
+      ],
+      "anchor_count": 81,
+      "layout_seed": 20261112,
+      "position_sampling": "uniform continuous x/y in [0.25,8.75], minimum pairwise distance 0.55 grid units",
+      "semantic_assignment": "nine types, exactly nine anchors per type, shuffled with layout seed",
+      "sigma_reason": "Reduced from 80 to 24 for the substantially denser anchor layout; qualitative demo only"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "expected_per_method": 36,
+  "complete_per_method": {
+    "bb": 36,
+    "linear_b": 36,
+    "ob": 36,
+    "map2world_stage1": 36,
+    "trellisworld_reproduction": 36
+  },
+  "missing_per_method": {
+    "bb": [],
+    "linear_b": [],
+    "ob": [],
+    "map2world_stage1": [],
+    "trellisworld_reproduction": []
+  },
+  "failures": [],
+  "disclosure": {
+    "map2world": "official stage 1 only; DetailEnhancer not used",
+    "trellisworld": "independent reproduction, not an official implementation or SynCity result",
+    "input_interface": "nearest-anchor tile conversion; no continuous AnchorWorld weights, token OT, or shared noise"
+  },
+  "ok": true
+}

@@ -1,0 +1,159 @@
+{
+  "case_id": "v2_case03_industrial_forest",
+  "seed": 314,
+  "rule": "nearest anchor in 5x5 grid Euclidean distance; ties by original anchor order",
+  "assignments": [
+    {
+      "x": 0,
+      "y": 0,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "anchor_id": "industrial",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "anchor_id": "forest",
+      "tie_break": "lowest anchor order"
+    }
+  ],
+  "planned_run_seed": 314,
+  "command": "python run_pipeline.py --instructions <this>.json --prefix <output> --gradio_url=<local_server> --parallel=False --seed=314"
+}

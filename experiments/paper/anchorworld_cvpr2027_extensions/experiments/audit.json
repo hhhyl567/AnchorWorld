@@ -1,0 +1,217 @@
+{
+  "topo_expected": 46,
+  "topo_complete": 46,
+  "scale_expected": 18,
+  "scale_complete": 18,
+  "matched": [
+    {
+      "concept": "river",
+      "seed": 1201,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "cb623f94cb7db316413787cda9bb21f4db05044f00e180ad361816a604780bca",
+        "no_provenance": "cb623f94cb7db316413787cda9bb21f4db05044f00e180ad361816a604780bca",
+        "no_feature_protection": "cb623f94cb7db316413787cda9bb21f4db05044f00e180ad361816a604780bca"
+      },
+      "no_provenance_cache_source": "topo_component_river_full_seed1201",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_river_full_seed1201",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "river",
+      "seed": 2302,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "16503a8a9bb456f4285c01783ff7843cd94c948351e1bdd93cb143989c0a3628",
+        "no_provenance": "16503a8a9bb456f4285c01783ff7843cd94c948351e1bdd93cb143989c0a3628",
+        "no_feature_protection": "16503a8a9bb456f4285c01783ff7843cd94c948351e1bdd93cb143989c0a3628"
+      },
+      "no_provenance_cache_source": "topo_component_river_full_seed2302",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_river_full_seed2302",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "river",
+      "seed": 3403,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "92c900f75a4d349f7faf8d31075cc2b002c3a59f56ddd182bc40e3a3315a2860",
+        "no_provenance": "92c900f75a4d349f7faf8d31075cc2b002c3a59f56ddd182bc40e3a3315a2860",
+        "no_feature_protection": "92c900f75a4d349f7faf8d31075cc2b002c3a59f56ddd182bc40e3a3315a2860"
+      },
+      "no_provenance_cache_source": "topo_component_river_full_seed3403",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_river_full_seed3403",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "road",
+      "seed": 1201,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "a75ca8f510b761aa9eccf8cca1c4cd1f5addf05af7dacd8bea337dbececc14e4",
+        "no_provenance": "a75ca8f510b761aa9eccf8cca1c4cd1f5addf05af7dacd8bea337dbececc14e4",
+        "no_feature_protection": "a75ca8f510b761aa9eccf8cca1c4cd1f5addf05af7dacd8bea337dbececc14e4"
+      },
+      "no_provenance_cache_source": "topo_component_road_full_seed1201",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_road_full_seed1201",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "road",
+      "seed": 2302,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "dd37884ed35ecd3c05ea9cc65da7fe6b309bff9d1d689005d50c40492c9e7d2d",
+        "no_provenance": "dd37884ed35ecd3c05ea9cc65da7fe6b309bff9d1d689005d50c40492c9e7d2d",
+        "no_feature_protection": "dd37884ed35ecd3c05ea9cc65da7fe6b309bff9d1d689005d50c40492c9e7d2d"
+      },
+      "no_provenance_cache_source": "topo_component_road_full_seed2302",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_road_full_seed2302",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "road",
+      "seed": 3403,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "a3735376610d3a634e9fb17409f0bb2e03d911b5e58f634d7103c6d92c2c53a0",
+        "no_provenance": "a3735376610d3a634e9fb17409f0bb2e03d911b5e58f634d7103c6d92c2c53a0",
+        "no_feature_protection": "a3735376610d3a634e9fb17409f0bb2e03d911b5e58f634d7103c6d92c2c53a0"
+      },
+      "no_provenance_cache_source": "topo_component_road_full_seed3403",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_road_full_seed3403",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "wall",
+      "seed": 1201,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "8e6c343f34832ebb8d022f498e6579706b783756b39458d5adc57edf003deadd",
+        "no_provenance": "8e6c343f34832ebb8d022f498e6579706b783756b39458d5adc57edf003deadd",
+        "no_feature_protection": "8e6c343f34832ebb8d022f498e6579706b783756b39458d5adc57edf003deadd"
+      },
+      "no_provenance_cache_source": "topo_component_wall_full_seed1201",
+      "no_provenance_cache_files": 33,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_wall_full_seed1201",
+      "no_feature_protection_cache_files": 33,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "wall",
+      "seed": 2302,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "d131bf1b6f757e4de61230d666bc7cc196eb4b85c0af6a3f9ae42f608be2ff43",
+        "no_provenance": "d131bf1b6f757e4de61230d666bc7cc196eb4b85c0af6a3f9ae42f608be2ff43",
+        "no_feature_protection": "d131bf1b6f757e4de61230d666bc7cc196eb4b85c0af6a3f9ae42f608be2ff43"
+      },
+      "no_provenance_cache_source": "topo_component_wall_full_seed2302",
+      "no_provenance_cache_files": 33,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_wall_full_seed2302",
+      "no_feature_protection_cache_files": 33,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    },
+    {
+      "concept": "wall",
+      "seed": 3403,
+      "conditions": [
+        "full",
+        "no_feature_protection",
+        "no_geo",
+        "no_provenance"
+      ],
+      "same_composed_occupancy": true,
+      "occupancy_sha256": {
+        "full": "92c900f75a4d349f7faf8d31075cc2b002c3a59f56ddd182bc40e3a3315a2860",
+        "no_provenance": "92c900f75a4d349f7faf8d31075cc2b002c3a59f56ddd182bc40e3a3315a2860",
+        "no_feature_protection": "92c900f75a4d349f7faf8d31075cc2b002c3a59f56ddd182bc40e3a3315a2860"
+      },
+      "no_provenance_cache_source": "topo_component_wall_full_seed3403",
+      "no_provenance_cache_files": 18,
+      "no_provenance_cache_hashes_ok": true,
+      "no_feature_protection_cache_source": "topo_component_wall_full_seed3403",
+      "no_feature_protection_cache_files": 18,
+      "no_feature_protection_cache_hashes_ok": true,
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "ok": true
+}

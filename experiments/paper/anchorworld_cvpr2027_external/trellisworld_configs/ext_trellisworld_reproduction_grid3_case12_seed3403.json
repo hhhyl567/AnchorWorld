@@ -1,0 +1,53 @@
+{
+  "chunks": [
+    3,
+    3,
+    1
+  ],
+  "prompt": [
+    [
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      ]
+    ],
+    [
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      ]
+    ],
+    [
+      [
+        "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      ],
+      [
+        "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      ],
+      [
+        "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      ]
+    ]
+  ],
+  "seed": 3403,
+  "steps": 25,
+  "stride": 8,
+  "cfg_strength": 7.5,
+  "cfg_interval": [
+    0.5,
+    0.95
+  ],
+  "rescale_t": 3.0,
+  "blending": "cosine",
+  "ss_decoder_stride": 16
+}

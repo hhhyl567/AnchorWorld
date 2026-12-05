@@ -1,0 +1,324 @@
+{
+  "render_resolution": 2048,
+  "png_dpi": 600,
+  "run_count": 30,
+  "scope": "Main-text 5x5 qualitative cases and Grid3 gallery only; transition reuses the first OB run",
+  "gaussian_retention": "gzip-compressed gaussians_scene.ply and gaussians_scene.splat after each matched group renders successfully",
+  "provenance": {
+    "source": "/root/gpufree-data/StyleMorphWorld",
+    "git_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+    "git_status": " M PROGRESS.md\n M core/anchorworld/world_multidiffusion.py\n M core/ot_cond_fusion.py\n M core/spatial_ot_barycenter.py\n M tests/test_ot_cond_fusion.py\n"
+  },
+  "groups": [
+    {
+      "id": "aw_exp_case03_town_farmland",
+      "experiment": "anchorworld_cvpr2027",
+      "base": "aw_exp_case03_town_farmland",
+      "seed": 2025,
+      "label": "K = 2: Town →\nfarmland",
+      "transition": true,
+      "runs": [
+        {
+          "run": "aw_exp_case03_town_farmland_bb_seed2025",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case03_town_farmland_bb_seed2025.json",
+          "source_sha256": "eb6e2b347a340f90049f2518441b08916ed0718f95e5c6e61ff2bc0ad464a90d",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case03_town_farmland_bb_seed2025.json"
+        },
+        {
+          "run": "aw_exp_case03_town_farmland_linear_b_seed2025",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case03_town_farmland_linear_b_seed2025.json",
+          "source_sha256": "6b38acc4d281c6b94c0c7550cd5c63145a0077378d109867f5fac69db6153535",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case03_town_farmland_linear_b_seed2025.json"
+        },
+        {
+          "run": "aw_exp_case03_town_farmland_ob_seed2025",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case03_town_farmland_ob_seed2025.json",
+          "source_sha256": "1d2358d967c33c53799043a959402414e97bba7cbb64aa2a178a84156323d65a",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case03_town_farmland_ob_seed2025.json"
+        }
+      ]
+    },
+    {
+      "id": "aw_exp_v2_case02_city_jungle",
+      "experiment": "anchorworld_cvpr2027_v2",
+      "base": "aw_exp_v2_case02_city_jungle",
+      "seed": 314,
+      "label": "K = 2: City → jungle",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_v2_case02_city_jungle_bb_seed314",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/configs/aw_exp_v2_case02_city_jungle_bb_seed314.json",
+          "source_sha256": "b22288211310d1902746044075001d3fb1e00ae153e8d8765e3896107c809c48",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_v2_case02_city_jungle_bb_seed314.json"
+        },
+        {
+          "run": "aw_exp_v2_case02_city_jungle_linear_b_seed314",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/configs/aw_exp_v2_case02_city_jungle_linear_b_seed314.json",
+          "source_sha256": "470b1988dae3278200d4ab27c547ee131ac990ecd1137e78c7586f76eeed3bdb",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_v2_case02_city_jungle_linear_b_seed314.json"
+        },
+        {
+          "run": "aw_exp_v2_case02_city_jungle_ob_seed314",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/configs/aw_exp_v2_case02_city_jungle_ob_seed314.json",
+          "source_sha256": "d8936c0b5e5843e82b584c4f25897b41fa75eda995c6a705a2774c7aaf5305d9",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_v2_case02_city_jungle_ob_seed314.json"
+        }
+      ]
+    },
+    {
+      "id": "aw_exp_case07_city_snow_jungle",
+      "experiment": "anchorworld_cvpr2027",
+      "base": "aw_exp_case07_city_snow_jungle",
+      "seed": 2025,
+      "label": "K = 3: City + snow\n+ jungle",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_case07_city_snow_jungle_bb_seed2025",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case07_city_snow_jungle_bb_seed2025.json",
+          "source_sha256": "d8f0c5122062d3d32c8da445affd5029d47818a8b940bef535ae196629c9ed12",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case07_city_snow_jungle_bb_seed2025.json"
+        },
+        {
+          "run": "aw_exp_case07_city_snow_jungle_linear_b_seed2025",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case07_city_snow_jungle_linear_b_seed2025.json",
+          "source_sha256": "de90e92ad0434f3bd00bb34087437d78d3ea6f683282b89cd511aa95154d5a7e",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case07_city_snow_jungle_linear_b_seed2025.json"
+        },
+        {
+          "run": "aw_exp_case07_city_snow_jungle_ob_seed2025",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case07_city_snow_jungle_ob_seed2025.json",
+          "source_sha256": "d7df610fb5a5706eeead3f7dcb67b88cf87624738e8fdebc08321c11f7a9840c",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case07_city_snow_jungle_ob_seed2025.json"
+        }
+      ]
+    },
+    {
+      "id": "aw_exp_case10_city_snow_desert_jungle",
+      "experiment": "anchorworld_cvpr2027",
+      "base": "aw_exp_case10_city_snow_desert_jungle",
+      "seed": 2025,
+      "label": "K = 4: City + snow\n+ desert + jungle",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_case10_city_snow_desert_jungle_bb_seed2025",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case10_city_snow_desert_jungle_bb_seed2025.json",
+          "source_sha256": "3b5cedaafff7d13fb14aafca7dd58b5b0eb7388e5527945042f0c5d72fae33e6",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case10_city_snow_desert_jungle_bb_seed2025.json"
+        },
+        {
+          "run": "aw_exp_case10_city_snow_desert_jungle_linear_b_seed2025",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case10_city_snow_desert_jungle_linear_b_seed2025.json",
+          "source_sha256": "5c78b0b1c6a224fd0c9aab45e236cdcca8ef83cf7c3d0eae646f03b00a763702",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case10_city_snow_desert_jungle_linear_b_seed2025.json"
+        },
+        {
+          "run": "aw_exp_case10_city_snow_desert_jungle_ob_seed2025",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027/configs/aw_exp_case10_city_snow_desert_jungle_ob_seed2025.json",
+          "source_sha256": "c03ddadace508927056a9bfc9b25da8401fb934095a3500f05def04eb6f4730c",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_case10_city_snow_desert_jungle_ob_seed2025.json"
+        }
+      ]
+    },
+    {
+      "id": "grid3_case03",
+      "experiment": "anchorworld_cvpr2027_grid3_seed_replicates",
+      "base": "grid3_case03",
+      "seed": 2656,
+      "label": "Grid3 case 03",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_grid3_case03_bb_seed2656",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/configs/aw_exp_grid3_case03_bb_seed2656.json",
+          "source_sha256": "ce4375d8ca4b3eacedfadf268739d0f5920cba42e59584a5edf453f0a755797a",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case03_bb_seed2656.json"
+        },
+        {
+          "run": "aw_exp_grid3_case03_linear_b_seed2656",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/configs/aw_exp_grid3_case03_linear_b_seed2656.json",
+          "source_sha256": "bd34e86efee44023031e548ca118069d322c759976b7eb2893ddb2343c2edc46",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case03_linear_b_seed2656.json"
+        },
+        {
+          "run": "aw_exp_grid3_case03_ob_seed2656",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/configs/aw_exp_grid3_case03_ob_seed2656.json",
+          "source_sha256": "fdab5c84d88194a311ab5c67536e7fc43c3d4b854b0d6402250fbf7da6f8680d",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case03_ob_seed2656.json"
+        }
+      ]
+    },
+    {
+      "id": "grid3_case06",
+      "experiment": "anchorworld_cvpr2027_grid3_seed_replicates",
+      "base": "grid3_case06",
+      "seed": 2656,
+      "label": "Grid3 case 06",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_grid3_case06_bb_seed2656",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/configs/aw_exp_grid3_case06_bb_seed2656.json",
+          "source_sha256": "e5ad191fee34d794fbdbbd7a440a2010ff8ec3ae0eceb55cb0a8a2c84d39f458",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case06_bb_seed2656.json"
+        },
+        {
+          "run": "aw_exp_grid3_case06_linear_b_seed2656",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/configs/aw_exp_grid3_case06_linear_b_seed2656.json",
+          "source_sha256": "8ce2d259aa05e064042fb34f025358262c33f640d962774b547279604a2d5124",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case06_linear_b_seed2656.json"
+        },
+        {
+          "run": "aw_exp_grid3_case06_ob_seed2656",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/configs/aw_exp_grid3_case06_ob_seed2656.json",
+          "source_sha256": "1577fe61d7e41c6814dbb9a23819c9d112a84a73a0305764884557b21f36a98b",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case06_ob_seed2656.json"
+        }
+      ]
+    },
+    {
+      "id": "grid3_case08",
+      "experiment": "anchorworld_cvpr2027_grid3",
+      "base": "grid3_case08",
+      "seed": 3403,
+      "label": "Grid3 case 08",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_grid3_case08_bb_seed3403",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_bb_seed3403.json",
+          "source_sha256": "0a361f4c5f96635c66fc2ce4f48b53bfd1c704636582d620ff2e35d90e3d7f38",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case08_bb_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case08_linear_b_seed3403",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_linear_b_seed3403.json",
+          "source_sha256": "8cd9f6d8aa6595d2832458d5b9cd9721aadb88607900826e814846c9fb24c465",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case08_linear_b_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case08_ob_seed3403",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_ob_seed3403.json",
+          "source_sha256": "771b38d50fa10e331701b9400d6b618d356cbb30b79d415c6f562cc78c402847",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case08_ob_seed3403.json"
+        }
+      ]
+    },
+    {
+      "id": "grid3_case09",
+      "experiment": "anchorworld_cvpr2027_grid3",
+      "base": "grid3_case09",
+      "seed": 3403,
+      "label": "Grid3 case 09",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_grid3_case09_bb_seed3403",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_bb_seed3403.json",
+          "source_sha256": "5587259005fc8b56d64e1cf39700bde1a4d0f6818fd18648800fd6f5bc5d946e",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case09_bb_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case09_linear_b_seed3403",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_linear_b_seed3403.json",
+          "source_sha256": "0017cfbedda91d02e8081f2c3f035f2ea9d386ab509c1d7e42a6d2254dc73910",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case09_linear_b_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case09_ob_seed3403",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_ob_seed3403.json",
+          "source_sha256": "71eb3c61fb4343df6b8cfd5887d5fb0184e3977b58954678cee92e03f7d2f36c",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case09_ob_seed3403.json"
+        }
+      ]
+    },
+    {
+      "id": "grid3_case10",
+      "experiment": "anchorworld_cvpr2027_grid3",
+      "base": "grid3_case10",
+      "seed": 3403,
+      "label": "Grid3 case 10",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_grid3_case10_bb_seed3403",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_bb_seed3403.json",
+          "source_sha256": "48ccf5ad1ebdc5fecb79d361287d440dbeeaa6d4dc0606a7b1cc835cd7aa3348",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case10_bb_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case10_linear_b_seed3403",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_linear_b_seed3403.json",
+          "source_sha256": "c0ce6fa550b32b96c8a203e0ff8fa77e0999bb4192de33f6e64654f34beaf41a",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case10_linear_b_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case10_ob_seed3403",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_ob_seed3403.json",
+          "source_sha256": "0b0f534439dc47b4168b4524227b742de03941400778a9c393e9e2416e00dfac",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case10_ob_seed3403.json"
+        }
+      ]
+    },
+    {
+      "id": "grid3_case11",
+      "experiment": "anchorworld_cvpr2027_grid3",
+      "base": "grid3_case11",
+      "seed": 3403,
+      "label": "Grid3 case 11",
+      "transition": false,
+      "runs": [
+        {
+          "run": "aw_exp_grid3_case11_bb_seed3403",
+          "method": "bb",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_bb_seed3403.json",
+          "source_sha256": "34e89d41ba5ccab1149a7e136385e0ad20d4a9ea03a191e50c389b918d7726bc",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case11_bb_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case11_linear_b_seed3403",
+          "method": "linear_b",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_linear_b_seed3403.json",
+          "source_sha256": "5994630e78b6a9acf284ee2e5bbd98b8c427eb7936f4fd8440c05b7629fae606",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case11_linear_b_seed3403.json"
+        },
+        {
+          "run": "aw_exp_grid3_case11_ob_seed3403",
+          "method": "ob",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_ob_seed3403.json",
+          "source_sha256": "1a1e58d286aa538c0784522017d71775ae5c88b14e287313b4c558b2e3e31b58",
+          "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/configs/aw_exp_grid3_case11_ob_seed3403.json"
+        }
+      ]
+    }
+  ]
+}

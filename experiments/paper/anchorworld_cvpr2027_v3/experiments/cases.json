@@ -1,0 +1,440 @@
+{
+  "grid3_case01": {
+    "case_id": "grid3_case01",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "layout": [
+      "city",
+      "forest"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          2,
+          2
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "grid3_case02": {
+    "case_id": "grid3_case02",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "layout": [
+      "city",
+      "fields"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          2,
+          2
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "grid3_case03": {
+    "case_id": "grid3_case03",
+    "anchor_count": 2,
+    "environment": "urban",
+    "layout": [
+      "city",
+      "industrial"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      }
+    ]
+  },
+  "grid3_case04": {
+    "case_id": "grid3_case04",
+    "anchor_count": 2,
+    "environment": "natural",
+    "layout": [
+      "forest",
+      "fields"
+    ],
+    "anchors": [
+      {
+        "id": "forest",
+        "position": [
+          0,
+          0
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          2,
+          2
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "grid3_case05": {
+    "case_id": "grid3_case05",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "layout": [
+      "forest",
+      "industrial"
+    ],
+    "anchors": [
+      {
+        "id": "forest",
+        "position": [
+          0,
+          0
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      }
+    ]
+  },
+  "grid3_case06": {
+    "case_id": "grid3_case06",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "layout": [
+      "fields",
+      "industrial"
+    ],
+    "anchors": [
+      {
+        "id": "fields",
+        "position": [
+          0,
+          0
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      }
+    ]
+  },
+  "grid3_case07": {
+    "case_id": "grid3_case07",
+    "anchor_count": 3,
+    "environment": "mixed",
+    "layout": [
+      "city",
+      "forest",
+      "fields"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          2,
+          0
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          0,
+          2
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "grid3_case08": {
+    "case_id": "grid3_case08",
+    "anchor_count": 3,
+    "environment": "mixed",
+    "layout": [
+      "city",
+      "forest",
+      "industrial"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          2,
+          0
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      }
+    ]
+  },
+  "grid3_case09": {
+    "case_id": "grid3_case09",
+    "anchor_count": 3,
+    "environment": "mixed",
+    "layout": [
+      "city",
+      "fields",
+      "industrial"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          0,
+          2
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      }
+    ]
+  },
+  "grid3_case10": {
+    "case_id": "grid3_case10",
+    "anchor_count": 4,
+    "environment": "mixed",
+    "layout": [
+      "city",
+      "forest",
+      "fields",
+      "industrial"
+    ],
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          2,
+          0
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          0,
+          2
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      }
+    ]
+  },
+  "grid3_case11": {
+    "case_id": "grid3_case11",
+    "anchor_count": 4,
+    "environment": "mixed",
+    "layout": [
+      "forest",
+      "city",
+      "industrial",
+      "fields"
+    ],
+    "anchors": [
+      {
+        "id": "forest",
+        "position": [
+          0,
+          0
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "city",
+        "position": [
+          2,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          0,
+          2
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          2,
+          2
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "grid3_case12": {
+    "case_id": "grid3_case12",
+    "anchor_count": 4,
+    "environment": "mixed",
+    "layout": [
+      "fields",
+      "industrial",
+      "city",
+      "forest"
+    ],
+    "anchors": [
+      {
+        "id": "fields",
+        "position": [
+          0,
+          0
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "industrial",
+        "position": [
+          2,
+          0
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      },
+      {
+        "id": "city",
+        "position": [
+          0,
+          2
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          2,
+          2
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "case_id": "grid3_case10",
+  "seed": 3403,
+  "anchors": [
+    {
+      "id": "city",
+      "position": [
+        0,
+        0
+      ],
+      "label": "city",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "forest",
+      "position": [
+        2,
+        0
+      ],
+      "label": "forest",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "fields",
+      "position": [
+        0,
+        2
+      ],
+      "label": "fields",
+      "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "industrial",
+      "position": [
+        2,
+        2
+      ],
+      "label": "industrial",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    }
+  ],
+  "input": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/configs/syncity_grid3_case10_seed3403.json",
+  "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/syncity_grid3_case10_seed3403",
+  "tile_assignments": [
+    {
+      "x": 0,
+      "y": 0,
+      "anchor_id": "city",
+      "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "anchor_id": "city",
+      "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "anchor_id": "forest",
+      "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+      "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "anchor_id": "city",
+      "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "anchor_id": "city",
+      "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "anchor_id": "forest",
+      "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+      "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "anchor_id": "fields",
+      "source_prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map",
+      "syncity_prompt": "Bright green terraced fields, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "anchor_id": "fields",
+      "source_prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map",
+      "syncity_prompt": "Bright green terraced fields, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "anchor_id": "industrial",
+      "source_prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "syncity_prompt": "A gray industrial district, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    }
+  ],
+  "source_compare": "/root/gpufree-data/3DGS/Compare/cases/grid3_case10/seed3403",
+  "conversion": "Exact tile semantic assignments from TRELLISWorld matched input; only camera/terrain-format wording adapted to isometric square slabs",
+  "run": "syncity_grid3_case10_seed3403"
+}

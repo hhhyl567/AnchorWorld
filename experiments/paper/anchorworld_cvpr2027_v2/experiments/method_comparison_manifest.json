@@ -1,0 +1,118 @@
+{
+  "selection": "Four predeclared V2 gallery cases covering two, three, and four anchors; no quality-based selection",
+  "seed": 2025,
+  "view": "oblique",
+  "columns": [
+    "BB",
+    "Linear–B",
+    "OB"
+  ],
+  "rows": [
+    {
+      "case_id": "v2_case02_city_jungle",
+      "anchor_count": 2,
+      "label": "City ↔ Jungle"
+    },
+    {
+      "case_id": "v2_case03_industrial_forest",
+      "anchor_count": 2,
+      "label": "Industrial ↔ Forest"
+    },
+    {
+      "case_id": "v2_case08_industrial_jungle_swamp",
+      "anchor_count": 3,
+      "label": "Industrial + Jungle\n+ Swamp"
+    },
+    {
+      "case_id": "v2_case10_city_oldtown_industrial_jungle",
+      "anchor_count": 4,
+      "label": "City + Old Town\n+ Industrial + Jungle"
+    }
+  ],
+  "images": [
+    {
+      "case_id": "v2_case02_city_jungle",
+      "seed": 2025,
+      "method": "bb",
+      "run": "aw_exp_v2_case02_city_jungle_bb_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case02_city_jungle_bb_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case02_city_jungle",
+      "seed": 2025,
+      "method": "linear_b",
+      "run": "aw_exp_v2_case02_city_jungle_linear_b_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case02_city_jungle_linear_b_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case02_city_jungle",
+      "seed": 2025,
+      "method": "ob",
+      "run": "aw_exp_v2_case02_city_jungle_ob_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case02_city_jungle_ob_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case03_industrial_forest",
+      "seed": 2025,
+      "method": "bb",
+      "run": "aw_exp_v2_case03_industrial_forest_bb_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case03_industrial_forest_bb_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case03_industrial_forest",
+      "seed": 2025,
+      "method": "linear_b",
+      "run": "aw_exp_v2_case03_industrial_forest_linear_b_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case03_industrial_forest_linear_b_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case03_industrial_forest",
+      "seed": 2025,
+      "method": "ob",
+      "run": "aw_exp_v2_case03_industrial_forest_ob_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case03_industrial_forest_ob_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case08_industrial_jungle_swamp",
+      "seed": 2025,
+      "method": "bb",
+      "run": "aw_exp_v2_case08_industrial_jungle_swamp_bb_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case08_industrial_jungle_swamp_bb_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case08_industrial_jungle_swamp",
+      "seed": 2025,
+      "method": "linear_b",
+      "run": "aw_exp_v2_case08_industrial_jungle_swamp_linear_b_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case08_industrial_jungle_swamp_linear_b_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case08_industrial_jungle_swamp",
+      "seed": 2025,
+      "method": "ob",
+      "run": "aw_exp_v2_case08_industrial_jungle_swamp_ob_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case08_industrial_jungle_swamp_ob_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case10_city_oldtown_industrial_jungle",
+      "seed": 2025,
+      "method": "bb",
+      "run": "aw_exp_v2_case10_city_oldtown_industrial_jungle_bb_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case10_city_oldtown_industrial_jungle_bb_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case10_city_oldtown_industrial_jungle",
+      "seed": 2025,
+      "method": "linear_b",
+      "run": "aw_exp_v2_case10_city_oldtown_industrial_jungle_linear_b_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case10_city_oldtown_industrial_jungle_linear_b_seed2025/previews/gaussians_scene_oblique.png"
+    },
+    {
+      "case_id": "v2_case10_city_oldtown_industrial_jungle",
+      "seed": 2025,
+      "method": "ob",
+      "run": "aw_exp_v2_case10_city_oldtown_industrial_jungle_ob_seed2025",
+      "image": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_v2/outputs/main/aw_exp_v2_case10_city_oldtown_industrial_jungle_ob_seed2025/previews/gaussians_scene_oblique.png"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "/root/gpufree-data/StyleMorphWorld",
+  "python": "/opt/conda/envs/smw/bin/python",
+  "git_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+  "git_status": " M core/ot_cond_fusion.py\n M core/spatial_ot_barycenter.py\n M tests/test_ot_cond_fusion.py\n",
+  "code_sha256": {
+    "core/anchorworld/overlap_blend.py": "1d4230f9222a6db35e3f5bc933176f76e981c6139ad1db2993805ca5c2969d1e",
+    "core/anchorworld/decode_logit_blend.py": "e5358cdd74dc99881eff6f239ab63101007f40fc7ac4c696026bd20287c10c5a",
+    "core/anchorworld/world_multidiffusion.py": "20c5dee0e0d5fdacf73b61da3239f27841e5983ca6f8b820e8ec4778a33c66f3",
+    "core/anchorworld/stage_cond.py": "9088f3677d5a693d76bbbf5a7a29c3792d323bfb9564507312fb68ab2ee68a3a",
+    "core/ot_cond_fusion.py": "058548c6f7b65135aad465686d49e3633c455c21806435e5707c9e8be7786a52",
+    "core/spatial_ot_barycenter.py": "5b11e3751b4fe5528a1c03909849b15bf4dd84b0c71eefb2bb901316400b437a",
+    "pipeline/build_anchorworld.py": "2703a6dc4b2d9ea38f16506c9b4d82bf53166c11b0ee41169b889a32bde8e15f",
+    "scripts/render_tile_previews.py": "1b2c348c57bfc7baeb9b73030e366f20af96504f9a8f66c9f3de6139cd225be7"
+  },
+  "platform": "Linux-5.15.0-164-generic-x86_64-with-glibc2.35",
+  "seeds": [
+    2025,
+    314,
+    42
+  ],
+  "main_runs": 108,
+  "stage_additional_runs": 24,
+  "decoder_conditions": 60,
+  "gpu": "NVIDIA GeForce RTX 4090, 580.126.09, 24564 MiB"
+}

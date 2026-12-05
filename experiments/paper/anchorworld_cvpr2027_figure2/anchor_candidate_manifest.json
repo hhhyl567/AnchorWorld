@@ -1,0 +1,17 @@
+{
+  "user_request": "Regenerate the overly dark upper-right AnchorWorld panel using a different seed",
+  "case": "grid3_case01",
+  "original_seed": 3403,
+  "candidate_seed": 3404,
+  "selection_rule": "One fresh fixed candidate, seed incremented by one; inspect without exposure or prompt edits",
+  "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed3403/config.json",
+  "source_sha256": "1845a0c89a0e835ba1174d8be33441c937ef538b676ae4df35462e0bc6cb85cd",
+  "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/configs/aw_exp_grid3_case01_ob_seed3404.json",
+  "config_sha256": "d25730aa7795b90e2fa310e83aea61fac42c7afa97d46b74360276653d5ebfa3",
+  "changes": [
+    "name",
+    "morphing.seed"
+  ],
+  "smw_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+  "sampling": "native AnchorWorld, only inactive-model placement changed for shared GPU memory"
+}

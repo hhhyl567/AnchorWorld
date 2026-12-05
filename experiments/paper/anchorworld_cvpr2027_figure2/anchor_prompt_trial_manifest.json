@@ -1,0 +1,22 @@
+{
+  "created_unix": 1794898577.8470252,
+  "case": "grid3_case01",
+  "method": "AnchorWorld OB",
+  "seed": 3404,
+  "scope": "One two-anchor AnchorWorld prompt trial only; other methods and paper selection unchanged",
+  "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/aw_exp_grid3_case01_ob_seed3404/config.json",
+  "source_sha256": "2aac32a3edfd696784120b4d24672e406891a5f00075e736178ec3c2d70ce9c2",
+  "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/configs/aw_exp_grid3_case01_ob_seed3404_no_dark_green.json",
+  "config_sha256": "f912291ad9553c6dfab0f8b3f8ba3b753cfd056e237bad4dc7bdd19a4afbf587",
+  "changes": [
+    "name",
+    "anchors[forest].prompt: delete dark green"
+  ],
+  "original_forest_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+  "trial_forest_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+  "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/aw_exp_grid3_case01_ob_seed3404_no_dark_green",
+  "same_seed_and_other_generation_settings": true,
+  "sampling": "Native AnchorWorld with the same staged model placement as the seed3404 baseline",
+  "rendering": "Native 4096 top/oblique; same camera orientation and bbox fitting rule; no exposure adjustment",
+  "baseline_panels": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/aw_exp_grid3_case01_ob_seed3404/previews_4096"
+}

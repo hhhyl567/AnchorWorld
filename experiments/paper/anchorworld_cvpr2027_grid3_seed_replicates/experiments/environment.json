@@ -1,0 +1,22 @@
+{
+  "source_experiment": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+  "source": "/root/gpufree-data/StyleMorphWorld",
+  "master_seed": 20261113,
+  "rounds": {
+    "round_1": [
+      9403,
+      2656,
+      8606
+    ],
+    "round_2": [
+      8538,
+      7863,
+      2896
+    ]
+  },
+  "selection_rule": "NumPy PCG64 integers in [1000,9999], unique and excluding all previous experimental seeds; first three form round 1 and next three round 2; fixed before generation",
+  "main_runs": 216,
+  "runs_per_round": 108,
+  "git_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+  "git_status": " M core/ot_cond_fusion.py\n M core/spatial_ot_barycenter.py\n M tests/test_ot_cond_fusion.py\n"
+}

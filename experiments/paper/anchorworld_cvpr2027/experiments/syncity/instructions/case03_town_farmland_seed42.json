@@ -1,0 +1,130 @@
+{
+  "tiles": [
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "prompt": "{tile_prompt}"
+}

@@ -1,0 +1,40 @@
+{
+  "source": "/root/gpufree-data/StyleMorphWorld",
+  "seeds": [
+    1201,
+    2302,
+    3403
+  ],
+  "main_runs": 108,
+  "world_grid": [
+    3,
+    3
+  ],
+  "corner_positions": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "sigma": 40.0,
+  "anchor_count_distribution": {
+    "2": 6,
+    "3": 3,
+    "4": 3
+  },
+  "layout_rule": "Six unique semantic pairs, three unique semantic triples, and three four-anchor spatial layouts; fixed before generation",
+  "git_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+  "git_status": " M core/ot_cond_fusion.py\n M core/spatial_ot_barycenter.py\n M tests/test_ot_cond_fusion.py\n"
+}

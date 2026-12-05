@@ -1,0 +1,20 @@
+{
+  "syncity_grid3_case01_seed3403": {
+    "started_unix": 1794850317.1252332,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/syncity_grid3_case01_seed3403",
+    "status": "complete",
+    "tiles": 9,
+    "resumed_unix": 1794878683.790515,
+    "finished_unix": 1794885680.0742786,
+    "elapsed_s": 35362.94904565811
+  },
+  "syncity_grid3_case10_seed3403": {
+    "started_unix": 1794885680.075182,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/syncity_grid3_case10_seed3403",
+    "status": "complete",
+    "tiles": 9,
+    "resumed_unix": 1794885680.0752854,
+    "finished_unix": 1794896083.7590868,
+    "elapsed_s": 10403.683904886246
+  }
+}

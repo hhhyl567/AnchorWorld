@@ -1,0 +1,50 @@
+{
+  "prompt": "{tile_prompt}",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "prompt": "Bright green terraced fields, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "prompt": "Bright green terraced fields, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "prompt": "A gray industrial district, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+    }
+  ]
+}

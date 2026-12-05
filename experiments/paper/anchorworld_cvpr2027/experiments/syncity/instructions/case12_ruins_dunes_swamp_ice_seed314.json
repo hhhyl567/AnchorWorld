@@ -1,0 +1,130 @@
+{
+  "tiles": [
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "prompt": "A pale blue ice and snow plain viewed straight down from above, smooth icy ground sheet hugging the ground like a table, bright clear daylight, wide horizontal frozen terrain, aerial satellite terrain map",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "prompt": "A pale blue ice and snow plain viewed straight down from above, smooth icy ground sheet hugging the ground like a table, bright clear daylight, wide horizontal frozen terrain, aerial satellite terrain map",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "prompt": "A pale blue ice and snow plain viewed straight down from above, smooth icy ground sheet hugging the ground like a table, bright clear daylight, wide horizontal frozen terrain, aerial satellite terrain map",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "prompt": "A pale blue ice and snow plain viewed straight down from above, smooth icy ground sheet hugging the ground like a table, bright clear daylight, wide horizontal frozen terrain, aerial satellite terrain map",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "prompt": "{tile_prompt}"
+}

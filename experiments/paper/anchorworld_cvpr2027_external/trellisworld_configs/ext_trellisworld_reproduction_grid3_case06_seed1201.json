@@ -1,0 +1,53 @@
+{
+  "chunks": [
+    3,
+    3,
+    1
+  ],
+  "prompt": [
+    [
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ]
+    ],
+    [
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      ]
+    ],
+    [
+      [
+        "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      ],
+      [
+        "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      ],
+      [
+        "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      ]
+    ]
+  ],
+  "seed": 1201,
+  "steps": 25,
+  "stride": 8,
+  "cfg_strength": 7.5,
+  "cfg_interval": [
+    0.5,
+    0.95
+  ],
+  "rescale_t": 3.0,
+  "blending": "cosine",
+  "ss_decoder_stride": 16
+}

@@ -1,0 +1,1624 @@
+{
+  "runs": [
+    {
+      "name": "aw_exp_grid3_case01_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_bb_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_linear_b_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed1201",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_ob_seed1201"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_bb_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_linear_b_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed2302",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_ob_seed2302"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_bb_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_linear_b_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed3403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_ob_seed3403"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_bb_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_linear_b_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed9403",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_ob_seed9403"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_bb_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_linear_b_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed2656",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_ob_seed2656"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_bb_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_linear_b_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed8606",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_ob_seed8606"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_bb_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_linear_b_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed8538",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_ob_seed8538"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_bb_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_linear_b_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed7863",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_ob_seed7863"
+    },
+    {
+      "name": "aw_exp_grid3_case01_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case01_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case01_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case01_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case02_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case02_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case02_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case02_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case03_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case03_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case03_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case03_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case04_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case04_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case04_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case04_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case05_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case05_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case05_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case05_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case06_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case06_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case06_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case06_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case07_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case07_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case07_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case07_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case08_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case08_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case08_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case08_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case09_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case09_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case09_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case09_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case10_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case10_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case10_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case10_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case11_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case11_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case11_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case11_ob_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case12_bb_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_bb_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case12_linear_b_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_linear_b_seed2896"
+    },
+    {
+      "name": "aw_exp_grid3_case12_ob_seed2896",
+      "source_root": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates",
+      "source_run": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3_seed_replicates/outputs/main/aw_exp_grid3_case12_ob_seed2896"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "tiles": [
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "prompt": "{tile_prompt}"
+}

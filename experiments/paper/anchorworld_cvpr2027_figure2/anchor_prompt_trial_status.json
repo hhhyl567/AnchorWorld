@@ -1,0 +1,8 @@
+{
+  "stage": "ready_for_visual_review",
+  "updated_unix": 1794898890.8634498,
+  "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/aw_exp_grid3_case01_ob_seed3404_no_dark_green",
+  "seed": 3404,
+  "elapsed_s": 312.9457106590271,
+  "panels": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/aw_exp_grid3_case01_ob_seed3404_no_dark_green/previews_4096"
+}

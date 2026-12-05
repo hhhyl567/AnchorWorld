@@ -1,0 +1,4 @@
+run	seed	status	elapsed_s	reason	log	preserved_output
+aw_exp_case01_city_desert_bb_seed2025	2025	preflight_config_failure	43.943	ot_spatial was present in a non-OT configuration	logs/main/aw_exp_case01_city_desert_bb_seed2025.log	failed_runs/aw_exp_case01_city_desert_bb_seed2025
+aw_exp_case01_city_desert_bb_seed2025	2025	runner_timeout	300.007	Background runner timed out after scene export; output preserved and clean rerun required for exact timing	logs/main/aw_exp_case01_city_desert_bb_seed2025.log	failed_runs/aw_exp_case01_city_desert_bb_seed2025_timeout
+aw_exp_case01_city_desert_bb_seed314	314	retention_policy_restart	NA	Pipeline stopped by user-requested retention change before completion; partial output preserved	logs/main_remaining.log	failed_runs/aw_exp_case01_city_desert_bb_seed314_partial

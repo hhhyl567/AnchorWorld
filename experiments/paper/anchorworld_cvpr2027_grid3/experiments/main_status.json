@@ -1,0 +1,3242 @@
+{
+  "aw_exp_grid3_case01_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794458998.9308436,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_bb_seed1201",
+    "elapsed_s": 232.67004386056215,
+    "render_s": 6.400584836490452,
+    "peak_gpu_memory_used_mb_sampled": 7028.0,
+    "returncode": 0,
+    "ply_bytes": 658976449,
+    "ply_sha256": "92f0c73913f4b3439607073eb389d527df523dba5262a219fe06003afbe73192",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1644647528
+    },
+    "end_unix": 1794459248.5624645
+  },
+  "aw_exp_grid3_case01_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794459248.5629423,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_linear_b_seed1201",
+    "elapsed_s": 230.73858221340925,
+    "render_s": 6.3606173526495695,
+    "peak_gpu_memory_used_mb_sampled": 6494.0,
+    "returncode": 0,
+    "ply_bytes": 638965341,
+    "ply_sha256": "4083e32a273cbbaa56e41dbf11cde3bc8d5e7ca4c6a3b569b9aea3287a40027a",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1587706083
+    },
+    "end_unix": 1794459496.4073513
+  },
+  "aw_exp_grid3_case01_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794459496.4078119,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed1201",
+    "elapsed_s": 234.05325590260327,
+    "render_s": 5.336594836786389,
+    "peak_gpu_memory_used_mb_sampled": 6396.0,
+    "returncode": 0,
+    "ply_bytes": 606229053,
+    "ply_sha256": "5796d169f9be1a9fcd738cfa489e7eb95d60de11b14b332e3a9121f3700cf77d",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1508123459
+    },
+    "end_unix": 1794459746.7241452
+  },
+  "aw_exp_grid3_case01_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794459746.7258365,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_bb_seed2302",
+    "elapsed_s": 222.23861840274185,
+    "render_s": 5.273673311807215,
+    "peak_gpu_memory_used_mb_sampled": 8128.0,
+    "returncode": 0,
+    "ply_bytes": 590152561,
+    "ply_sha256": "cbc473fefacc5463d51736f786f35eb93c1150f30223e29074200e4f9ad532b2",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1463552788
+    },
+    "end_unix": 1794459984.7336702
+  },
+  "aw_exp_grid3_case01_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794459984.7342753,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_linear_b_seed2302",
+    "elapsed_s": 165.99387285020202,
+    "render_s": 5.273953172378242,
+    "peak_gpu_memory_used_mb_sampled": 8166.0,
+    "returncode": 0,
+    "ply_bytes": 492939013,
+    "ply_sha256": "29a83ee9fcbbb51361ea7f42c1db11f2ccff5b143789b9d3289bd0d62efc39e8",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1229210565
+    },
+    "end_unix": 1794460165.9342391
+  },
+  "aw_exp_grid3_case01_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794460165.9348114,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed2302",
+    "elapsed_s": 168.6574496505782,
+    "render_s": 5.276696448214352,
+    "peak_gpu_memory_used_mb_sampled": 7906.0,
+    "returncode": 0,
+    "ply_bytes": 458634917,
+    "ply_sha256": "7bbf79d0040211e70c74dda043a9f7d8981f84cc50f09ca15f61b45b9c1fb556",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1144604517
+    },
+    "end_unix": 1794460349.6520398
+  },
+  "aw_exp_grid3_case01_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794460349.6537879,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_bb_seed3403",
+    "elapsed_s": 187.23486554063857,
+    "render_s": 5.318369424901903,
+    "peak_gpu_memory_used_mb_sampled": 8270.0,
+    "returncode": 0,
+    "ply_bytes": 518187753,
+    "ply_sha256": "832ee7103dcbb169bd9b2a8cf423dffaa9e616432b1772e8c2366de39ee247ba",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1300728394
+    },
+    "end_unix": 1794460551.807888
+  },
+  "aw_exp_grid3_case01_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794460551.8085554,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_linear_b_seed3403",
+    "elapsed_s": 172.058552544564,
+    "render_s": 5.250070868991315,
+    "peak_gpu_memory_used_mb_sampled": 8110.0,
+    "returncode": 0,
+    "ply_bytes": 492930717,
+    "ply_sha256": "b1188f335993c54a80677c004f960c2ee024af71b116a81e736d828e1ac4ecae",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1241945374
+    },
+    "end_unix": 1794460738.7345078
+  },
+  "aw_exp_grid3_case01_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794460738.735164,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case01_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed3403",
+    "elapsed_s": 164.13095295336097,
+    "render_s": 5.331867796368897,
+    "peak_gpu_memory_used_mb_sampled": 8408.0,
+    "returncode": 0,
+    "ply_bytes": 454847249,
+    "ply_sha256": "82a5d103f72731eb007b4ae8387d7ee723f84f2ef33aa83792ad4cf936f9dd68",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1162441650
+    },
+    "end_unix": 1794460917.8188992
+  },
+  "aw_exp_grid3_case02_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794460917.820747,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_bb_seed1201",
+    "elapsed_s": 179.4628595840186,
+    "render_s": 5.230235041119158,
+    "peak_gpu_memory_used_mb_sampled": 6330.0,
+    "returncode": 0,
+    "ply_bytes": 456222209,
+    "ply_sha256": "c41acdad14a9e79cf04c778f03cc6cddae09400e103f063c71bbf28a697962e7",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1141848484
+    },
+    "end_unix": 1794461111.859329
+  },
+  "aw_exp_grid3_case02_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794461111.860062,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_linear_b_seed1201",
+    "elapsed_s": 148.45924836210907,
+    "render_s": 4.2526795053854585,
+    "peak_gpu_memory_used_mb_sampled": 6354.0,
+    "returncode": 0,
+    "ply_bytes": 364479465,
+    "ply_sha256": "e1f2d5ea1eb7c20faff732571b5779f7b5a5fb0c55a4b699740ebad637f2d044",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 904506187
+    },
+    "end_unix": 1794461273.3180387
+  },
+  "aw_exp_grid3_case02_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794461273.3187501,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_ob_seed1201",
+    "elapsed_s": 148.19991745986044,
+    "render_s": 4.298078300431371,
+    "peak_gpu_memory_used_mb_sampled": 6358.0,
+    "returncode": 0,
+    "ply_bytes": 364161497,
+    "ply_sha256": "03367a24921b6688d7d955a01dc8f2d217caa13a19f0cf1643c94abef7cf3c51",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 903622971
+    },
+    "end_unix": 1794461434.3838305
+  },
+  "aw_exp_grid3_case02_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794461434.385929,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_bb_seed2302",
+    "elapsed_s": 144.12478255387396,
+    "render_s": 4.321015829220414,
+    "peak_gpu_memory_used_mb_sampled": 5930.0,
+    "returncode": 0,
+    "ply_bytes": 338124705,
+    "ply_sha256": "f443604277e8fd5e6ea5e72a7bf7ced8d3c1f70d74ba8ae2692c9cdf0932ef84",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 842661825
+    },
+    "end_unix": 1794461591.5596497
+  },
+  "aw_exp_grid3_case02_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794461591.5604157,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_linear_b_seed2302",
+    "elapsed_s": 131.19541752524674,
+    "render_s": 4.257994434796274,
+    "peak_gpu_memory_used_mb_sampled": 5982.0,
+    "returncode": 0,
+    "ply_bytes": 306427525,
+    "ply_sha256": "903785421f2a85db9e94501555312573d83044a3bdc709255377235522e09954",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 767246789
+    },
+    "end_unix": 1794461735.618803
+  },
+  "aw_exp_grid3_case02_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794461735.6196625,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_ob_seed2302",
+    "elapsed_s": 123.25547073036432,
+    "render_s": 4.188568647019565,
+    "peak_gpu_memory_used_mb_sampled": 5870.0,
+    "returncode": 0,
+    "ply_bytes": 267726345,
+    "ply_sha256": "28c2685001b85124aa4ec39817e6ca97796d5cc1f2ff508e2f0266e3d01f5c19",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 667522665
+    },
+    "end_unix": 1794461871.1432288
+  },
+  "aw_exp_grid3_case02_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794461871.1451108,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_bb_seed3403",
+    "elapsed_s": 131.93901229463518,
+    "render_s": 4.287100510671735,
+    "peak_gpu_memory_used_mb_sampled": 6278.0,
+    "returncode": 0,
+    "ply_bytes": 252375209,
+    "ply_sha256": "4792f7f544b3dfea92956f9e2498a9647e6c302f0bfed23c948d22c5ebd1e8c4",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 663889545
+    },
+    "end_unix": 1794462015.8078268
+  },
+  "aw_exp_grid3_case02_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794462015.8086712,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_linear_b_seed3403",
+    "elapsed_s": 123.67038658168167,
+    "render_s": 4.349619916640222,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 269741117,
+    "ply_sha256": "9bb4707ce60a7bb5776b7551822d6cf120183bc46ec3aa4ee5ab1c9317632fa5",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 691027005
+    },
+    "end_unix": 1794462152.3207202
+  },
+  "aw_exp_grid3_case02_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794462152.3215423,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case02_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case02_ob_seed3403",
+    "elapsed_s": 122.56709566526115,
+    "render_s": 4.347137936390936,
+    "peak_gpu_memory_used_mb_sampled": 5862.0,
+    "returncode": 0,
+    "ply_bytes": 258531589,
+    "ply_sha256": "28a180dd79c6667e2720f3ca1b512e124eb375b094ce6a7621dafe648619dd28",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 673121477
+    },
+    "end_unix": 1794462287.7692595
+  },
+  "aw_exp_grid3_case03_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794462287.7712197,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_bb_seed1201",
+    "elapsed_s": 155.20193732250482,
+    "render_s": 4.27969338838011,
+    "peak_gpu_memory_used_mb_sampled": 6254.0,
+    "returncode": 0,
+    "ply_bytes": 369370705,
+    "ply_sha256": "5e6e40c09b68bf8e0641c83cc82940af7dd464f989839b9b463baca03fd57de4",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 916286194
+    },
+    "end_unix": 1794462455.7433953
+  },
+  "aw_exp_grid3_case03_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794462455.7482631,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_linear_b_seed1201",
+    "elapsed_s": 148.18773796223104,
+    "render_s": 4.323745830915868,
+    "peak_gpu_memory_used_mb_sampled": 6334.0,
+    "returncode": 0,
+    "ply_bytes": 375694977,
+    "ply_sha256": "bf2bb4ca440d9491ecc71993b7eb9bb04597cc3ba43d1c57a166e3470e5733a4",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 936327331
+    },
+    "end_unix": 1794462616.8143
+  },
+  "aw_exp_grid3_case03_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794462616.815185,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_ob_seed1201",
+    "elapsed_s": 138.7074080184102,
+    "render_s": 4.216966542415321,
+    "peak_gpu_memory_used_mb_sampled": 6202.0,
+    "returncode": 0,
+    "ply_bytes": 330946489,
+    "ply_sha256": "76c8a6a266e19a9b2eae1a5c6d45d1d21324969f651af9f00bf6cea89989c2ba",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 825505817
+    },
+    "end_unix": 1794462768.2026207
+  },
+  "aw_exp_grid3_case03_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794462768.2047105,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_bb_seed2302",
+    "elapsed_s": 141.58144858013839,
+    "render_s": 4.20850535761565,
+    "peak_gpu_memory_used_mb_sampled": 5988.0,
+    "returncode": 0,
+    "ply_bytes": 322201009,
+    "ply_sha256": "c216dc9f88fd3819e956c6ba24070010236f0066354b51359e65bf297b03d23c",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 799053521
+    },
+    "end_unix": 1794462922.1736443
+  },
+  "aw_exp_grid3_case03_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794462922.1746056,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_linear_b_seed2302",
+    "elapsed_s": 123.64756346214563,
+    "render_s": 4.242968135513365,
+    "peak_gpu_memory_used_mb_sampled": 6200.0,
+    "returncode": 0,
+    "ply_bytes": 267551041,
+    "ply_sha256": "21eeb93da4341bea6a0a9202a64ab2e38c767c3ecb9e4d56868d99443a22b954",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 667834977
+    },
+    "end_unix": 1794463058.0615282
+  },
+  "aw_exp_grid3_case03_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794463058.0624545,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_ob_seed2302",
+    "elapsed_s": 114.33076417818666,
+    "render_s": 4.240733119659126,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 212346397,
+    "ply_sha256": "45a8d58741bd6d0763bf6adde4aeb34f7f36a89651492acb3d247499e7bdff80",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 531879581
+    },
+    "end_unix": 1794463184.269051
+  },
+  "aw_exp_grid3_case03_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794463184.2712517,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_bb_seed3403",
+    "elapsed_s": 124.32845223415643,
+    "render_s": 4.311692503280938,
+    "peak_gpu_memory_used_mb_sampled": 5816.0,
+    "returncode": 0,
+    "ply_bytes": 209974081,
+    "ply_sha256": "2481343a0b4bf9406caeb30e05ebb1bae178abf44741f8e4ad33fb91eb62e66b",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 539897569
+    },
+    "end_unix": 1794463320.6911433
+  },
+  "aw_exp_grid3_case03_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794463320.6921995,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_linear_b_seed3403",
+    "elapsed_s": 118.36923663504422,
+    "render_s": 4.318459334783256,
+    "peak_gpu_memory_used_mb_sampled": 5866.0,
+    "returncode": 0,
+    "ply_bytes": 230565229,
+    "ply_sha256": "0817d2d51404b66180617d253a35f591736c6854b4d9c3bd1c0a8f66382e1802",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 587225453
+    },
+    "end_unix": 1794463451.2847974
+  },
+  "aw_exp_grid3_case03_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794463451.285802,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case03_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case03_ob_seed3403",
+    "elapsed_s": 114.2631476232782,
+    "render_s": 4.261581987142563,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 204233045,
+    "ply_sha256": "6d7fe27dec42b4b7364bfd3e7c8ace97cb089e68004a935bb4e4d33ed15472e1",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 525825557
+    },
+    "end_unix": 1794463577.6272254
+  },
+  "aw_exp_grid3_case04_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794463577.6293824,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_bb_seed1201",
+    "elapsed_s": 194.3630530172959,
+    "render_s": 5.305705558508635,
+    "peak_gpu_memory_used_mb_sampled": 7162.0,
+    "returncode": 0,
+    "ply_bytes": 593356381,
+    "ply_sha256": "fb30395fc87d75fb5f2dda15432d1bcb2d481d187355ebdc73b998db64dc0509",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1474703073
+    },
+    "end_unix": 1794463787.6348798
+  },
+  "aw_exp_grid3_case04_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794463787.6359599,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_linear_b_seed1201",
+    "elapsed_s": 157.0293586999178,
+    "render_s": 5.270218759775162,
+    "peak_gpu_memory_used_mb_sampled": 6150.0,
+    "returncode": 0,
+    "ply_bytes": 473098517,
+    "ply_sha256": "41d4298f79cd97934b8edbf8bf6e9a2947a5d8274012c46d0729e4f4f4b81da5",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1180275285
+    },
+    "end_unix": 1794463959.6262062
+  },
+  "aw_exp_grid3_case04_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794463959.6272867,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_ob_seed1201",
+    "elapsed_s": 149.0083312559873,
+    "render_s": 5.272561906836927,
+    "peak_gpu_memory_used_mb_sampled": 6038.0,
+    "returncode": 0,
+    "ply_bytes": 430016369,
+    "ply_sha256": "ff0fb645cb45205c50c95febd70d5a729a813a676149dff61eb004a6db7b199e",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1074236945
+    },
+    "end_unix": 1794464123.5738935
+  },
+  "aw_exp_grid3_case04_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794464123.5761209,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_bb_seed2302",
+    "elapsed_s": 211.10198793560266,
+    "render_s": 5.291147162206471,
+    "peak_gpu_memory_used_mb_sampled": 7402.0,
+    "returncode": 0,
+    "ply_bytes": 625944837,
+    "ply_sha256": "eb61864f96daf4fae8a5ed555eff710b3b5952661d91d756970414ca624a0fba",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1563375051
+    },
+    "end_unix": 1794464350.209065
+  },
+  "aw_exp_grid3_case04_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794464350.210271,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_linear_b_seed2302",
+    "elapsed_s": 154.60231257602572,
+    "render_s": 5.319576590321958,
+    "peak_gpu_memory_used_mb_sampled": 6424.0,
+    "returncode": 0,
+    "ply_bytes": 421234305,
+    "ply_sha256": "7c74e6e25b816c1c0008f75eb86dba161f80a1af6a1a879753e5cfb7fd55f4fa",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1068881569
+    },
+    "end_unix": 1794464519.493366
+  },
+  "aw_exp_grid3_case04_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794464519.494564,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_ob_seed2302",
+    "elapsed_s": 143.8611590526998,
+    "render_s": 4.206321593374014,
+    "peak_gpu_memory_used_mb_sampled": 5980.0,
+    "returncode": 0,
+    "ply_bytes": 372531481,
+    "ply_sha256": "2dddab7a62fac1a3b7d7b0c91d45e90105304610049f2c40c21f326b7d0bdf95",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 944705017
+    },
+    "end_unix": 1794464676.7771049
+  },
+  "aw_exp_grid3_case04_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794464676.7793875,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_bb_seed3403",
+    "elapsed_s": 180.54388747178018,
+    "render_s": 5.292317672632635,
+    "peak_gpu_memory_used_mb_sampled": 6714.0,
+    "returncode": 0,
+    "ply_bytes": 518168033,
+    "ply_sha256": "6f5aae75640c5218479eb8d5a8b735021b6ba7537ed55d0fb7759da0efa83b04",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1299308930
+    },
+    "end_unix": 1794464872.5388067
+  },
+  "aw_exp_grid3_case04_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794464872.5424378,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_linear_b_seed3403",
+    "elapsed_s": 164.5777888512239,
+    "render_s": 5.548827083781362,
+    "peak_gpu_memory_used_mb_sampled": 6730.0,
+    "returncode": 0,
+    "ply_bytes": 494433925,
+    "ply_sha256": "d793de2aef6ffa5adcddb39a321257b23f22aa1dc8af2f425ec7c487642f08bc",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1223716807
+    },
+    "end_unix": 1794465052.5938668
+  },
+  "aw_exp_grid3_case04_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794465052.5950894,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case04_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case04_ob_seed3403",
+    "elapsed_s": 150.33683563768864,
+    "render_s": 5.2170999348163605,
+    "peak_gpu_memory_used_mb_sampled": 6652.0,
+    "returncode": 0,
+    "ply_bytes": 404523849,
+    "ply_sha256": "fc377430aed7d289116d35739c361f38a880940df2a4bbeccbce217efafe3f12",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1022055593
+    },
+    "end_unix": 1794465217.847118
+  },
+  "aw_exp_grid3_case05_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794465217.8496726,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_bb_seed1201",
+    "elapsed_s": 146.07931685540825,
+    "render_s": 4.238389737904072,
+    "peak_gpu_memory_used_mb_sampled": 6054.0,
+    "returncode": 0,
+    "ply_bytes": 339770509,
+    "ply_sha256": "80ce882f4e3f508050ce69dd84e944ddaf8d7c3239762ab4b6d42dc3761bccf8",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 848853133
+    },
+    "end_unix": 1794465376.9271371
+  },
+  "aw_exp_grid3_case05_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794465376.9284468,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_linear_b_seed1201",
+    "elapsed_s": 126.43405756726861,
+    "render_s": 4.246621696278453,
+    "peak_gpu_memory_used_mb_sampled": 6150.0,
+    "returncode": 0,
+    "ply_bytes": 284771973,
+    "ply_sha256": "38541581346c334ba082358cb42598c0662459ed70d5e387ce0e9cd126a5ec33",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 717195973
+    },
+    "end_unix": 1794465516.3313727
+  },
+  "aw_exp_grid3_case05_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794465516.3326418,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_ob_seed1201",
+    "elapsed_s": 126.24837570078671,
+    "render_s": 4.359552800655365,
+    "peak_gpu_memory_used_mb_sampled": 5922.0,
+    "returncode": 0,
+    "ply_bytes": 270324421,
+    "ply_sha256": "8005648ccd73876afd06972b0746b48431ee7d641cf1e8b38a41ab3a08002e1f",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 684832389
+    },
+    "end_unix": 1794465655.3630683
+  },
+  "aw_exp_grid3_case05_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794465655.3655915,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_bb_seed2302",
+    "elapsed_s": 155.60391146782786,
+    "render_s": 4.255536037497222,
+    "peak_gpu_memory_used_mb_sampled": 6150.0,
+    "returncode": 0,
+    "ply_bytes": 361140937,
+    "ply_sha256": "675a5fac0c27048370892131f89bce91c3ac397b68ec9f984378bf9c47f9424d",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 913253161
+    },
+    "end_unix": 1794465823.9763904
+  },
+  "aw_exp_grid3_case05_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794465823.9777098,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_linear_b_seed2302",
+    "elapsed_s": 129.48773277830333,
+    "render_s": 4.212571522220969,
+    "peak_gpu_memory_used_mb_sampled": 5984.0,
+    "returncode": 0,
+    "ply_bytes": 296246565,
+    "ply_sha256": "3a364208f4fc3b124ba34ec8e1baedbb8f6ac10bd2afaa9e74c8f51a65bdc295",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 739580005
+    },
+    "end_unix": 1794465966.2447357
+  },
+  "aw_exp_grid3_case05_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794465966.2460618,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_ob_seed2302",
+    "elapsed_s": 127.2194355065003,
+    "render_s": 4.298073305748403,
+    "peak_gpu_memory_used_mb_sampled": 5956.0,
+    "returncode": 0,
+    "ply_bytes": 277888469,
+    "ply_sha256": "959aa782525aa89d68442fce4bfdba4e5adc0023a81687e89d9e0bf218b5de02",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 693081493
+    },
+    "end_unix": 1794466106.1858265
+  },
+  "aw_exp_grid3_case05_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794466106.1882906,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_bb_seed3403",
+    "elapsed_s": 142.32479363121092,
+    "render_s": 4.230363301001489,
+    "peak_gpu_memory_used_mb_sampled": 6278.0,
+    "returncode": 0,
+    "ply_bytes": 302920085,
+    "ply_sha256": "1120431cde7ba207829c31130eb84d51fdbd96f85d5ee8fa040b36c0e675f920",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 769132501
+    },
+    "end_unix": 1794466261.2728288
+  },
+  "aw_exp_grid3_case05_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794466261.2742474,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_linear_b_seed3403",
+    "elapsed_s": 130.56697444338351,
+    "render_s": 4.234266547486186,
+    "peak_gpu_memory_used_mb_sampled": 6264.0,
+    "returncode": 0,
+    "ply_bytes": 278086077,
+    "ply_sha256": "6b78b0526490f795e0fabb0bdcd3a614e4accbf1b8df4a1bb02100b65c060a30",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 725059005
+    },
+    "end_unix": 1794466404.6108232
+  },
+  "aw_exp_grid3_case05_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794466404.6123493,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case05_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case05_ob_seed3403",
+    "elapsed_s": 132.76348476298153,
+    "render_s": 4.4273352306336164,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 282847845,
+    "ply_sha256": "938710312d1891b91dfdf0e2951b5187f07e66a400bcb8e866e6387b07e0702f",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 717142949
+    },
+    "end_unix": 1794466550.29622
+  },
+  "aw_exp_grid3_case06_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794466550.2989173,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_bb_seed1201",
+    "elapsed_s": 123.58218739926815,
+    "render_s": 4.282265802845359,
+    "peak_gpu_memory_used_mb_sampled": 6278.0,
+    "returncode": 0,
+    "ply_bytes": 181132493,
+    "ply_sha256": "35697d1227055fa49aca907fdd070398053d8fe978e8ef41bca6d02f5a54bc18",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 455131981
+    },
+    "end_unix": 1794466686.4623966
+  },
+  "aw_exp_grid3_case06_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794466686.4639473,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_linear_b_seed1201",
+    "elapsed_s": 111.84483615774661,
+    "render_s": 4.237325409427285,
+    "peak_gpu_memory_used_mb_sampled": 5584.0,
+    "returncode": 0,
+    "ply_bytes": 179019733,
+    "ply_sha256": "4f1d10086d2113e87e36f2c06d7abf6e8dc93fc4e5b79425bc5b8be139652ebb",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 449200533
+    },
+    "end_unix": 1794466810.8916829
+  },
+  "aw_exp_grid3_case06_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794466810.8931704,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_ob_seed1201",
+    "elapsed_s": 108.72231557033956,
+    "render_s": 4.388090807013214,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 174185069,
+    "ply_sha256": "a489262831b797508d5663c1690349f727150118dfa7fbaa2abbc257d646da1f",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 437492845
+    },
+    "end_unix": 1794466932.1607778
+  },
+  "aw_exp_grid3_case06_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794466932.1633737,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_bb_seed2302",
+    "elapsed_s": 118.63199442625046,
+    "render_s": 3.4099470768123865,
+    "peak_gpu_memory_used_mb_sampled": 5822.0,
+    "returncode": 0,
+    "ply_bytes": 173949585,
+    "ply_sha256": "c95689a2d117aee5ae467b3cbfcb962240897c2f83a8b60580bce0e6ffdbbb7d",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 431119025
+    },
+    "end_unix": 1794467062.1397295
+  },
+  "aw_exp_grid3_case06_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794467062.1412656,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_linear_b_seed2302",
+    "elapsed_s": 110.42323856521398,
+    "render_s": 4.215654524974525,
+    "peak_gpu_memory_used_mb_sampled": 5852.0,
+    "returncode": 0,
+    "ply_bytes": 180221089,
+    "ply_sha256": "05f1d4ea4b9dd3a8f1663af5fc05abdba1bd8f2bcfe9ba6fd17f062ea8d8ecbe",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 446632641
+    },
+    "end_unix": 1794467184.6735482
+  },
+  "aw_exp_grid3_case06_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794467184.6750774,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_ob_seed2302",
+    "elapsed_s": 110.51641942095011,
+    "render_s": 4.24971829354763,
+    "peak_gpu_memory_used_mb_sampled": 5820.0,
+    "returncode": 0,
+    "ply_bytes": 176778725,
+    "ply_sha256": "be98425bc8418b4337766bf83501d240ec526c74d5ae311fe62a597a53594505",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 438047397
+    },
+    "end_unix": 1794467307.2831073
+  },
+  "aw_exp_grid3_case06_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794467307.2858727,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_bb_seed3403",
+    "elapsed_s": 119.90629337076098,
+    "render_s": 4.180015574209392,
+    "peak_gpu_memory_used_mb_sampled": 5776.0,
+    "returncode": 0,
+    "ply_bytes": 170432761,
+    "ply_sha256": "dc34a8be7aedb1845870284558d015fe98359c9e524812819ffd582b328da8da",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 423984473
+    },
+    "end_unix": 1794467439.2170196
+  },
+  "aw_exp_grid3_case06_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794467439.218588,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_linear_b_seed3403",
+    "elapsed_s": 111.56882455851883,
+    "render_s": 4.21375229768455,
+    "peak_gpu_memory_used_mb_sampled": 6082.0,
+    "returncode": 0,
+    "ply_bytes": 178677761,
+    "ply_sha256": "ad72fc87ee650431f670c536e2c7baa37c830d22e6f9fce34f07a51e8f3958a1",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 465465889
+    },
+    "end_unix": 1794467562.9571831
+  },
+  "aw_exp_grid3_case06_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794467562.959571,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case06_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case06_ob_seed3403",
+    "elapsed_s": 111.31283478997648,
+    "render_s": 4.286388830281794,
+    "peak_gpu_memory_used_mb_sampled": 5802.0,
+    "returncode": 0,
+    "ply_bytes": 172878721,
+    "ply_sha256": "7cd7c2216509fea8d25a01c63f83e047ebfea8c97b184c0cbb54fff98ee6f2bc",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 440981281
+    },
+    "end_unix": 1794467686.805449
+  },
+  "aw_exp_grid3_case07_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794467686.808176,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_bb_seed1201",
+    "elapsed_s": 225.665179903619,
+    "render_s": 5.499406293965876,
+    "peak_gpu_memory_used_mb_sampled": 7000.0,
+    "returncode": 0,
+    "ply_bytes": 556461281,
+    "ply_sha256": "40f7ba9851a8400ccbb96de161647c781ee09254e8d4dd3b0c5e8ff3ef7d9eeb",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1381886852
+    },
+    "end_unix": 1794467934.3221354
+  },
+  "aw_exp_grid3_case07_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794467934.3237607,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_linear_b_seed1201",
+    "elapsed_s": 170.42752855923027,
+    "render_s": 5.4313301630318165,
+    "peak_gpu_memory_used_mb_sampled": 6994.0,
+    "returncode": 0,
+    "ply_bytes": 421513173,
+    "ply_sha256": "a1e3576a534e333b814711462d91260b75b222f3ee0b74518b03284c76004638",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1053193622
+    },
+    "end_unix": 1794468125.046567
+  },
+  "aw_exp_grid3_case07_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794468125.0482109,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_ob_seed1201",
+    "elapsed_s": 168.08702377788723,
+    "render_s": 5.2538929441943765,
+    "peak_gpu_memory_used_mb_sampled": 6904.0,
+    "returncode": 0,
+    "ply_bytes": 403891245,
+    "ply_sha256": "65954abf8e4ced7c6c309eb5a53ce6b548c906d0945393b5f91ba773979e7cd2",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1010665262
+    },
+    "end_unix": 1794468313.0690997
+  },
+  "aw_exp_grid3_case07_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794468313.0721087,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_bb_seed2302",
+    "elapsed_s": 223.46919924207032,
+    "render_s": 5.271676772274077,
+    "peak_gpu_memory_used_mb_sampled": 7552.0,
+    "returncode": 0,
+    "ply_bytes": 552284517,
+    "ply_sha256": "8d90ab556cc51e43b1d74d8bcfd321aefd5e2b56491d3ecf09eb8e97e006f015",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1374190888
+    },
+    "end_unix": 1794468557.3915174
+  },
+  "aw_exp_grid3_case07_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794468557.3931847,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_linear_b_seed2302",
+    "elapsed_s": 180.8410139651969,
+    "render_s": 5.330872148275375,
+    "peak_gpu_memory_used_mb_sampled": 7334.0,
+    "returncode": 0,
+    "ply_bytes": 452126569,
+    "ply_sha256": "67aebf0c3019a4ee330acb5bcf03fed0d68671fb6be1a2177d052c74e3b0cb51",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1138943690
+    },
+    "end_unix": 1794468758.0731666
+  },
+  "aw_exp_grid3_case07_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794468758.0749464,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_ob_seed2302",
+    "elapsed_s": 179.86353246774524,
+    "render_s": 5.31265670619905,
+    "peak_gpu_memory_used_mb_sampled": 7698.0,
+    "returncode": 0,
+    "ply_bytes": 403098841,
+    "ply_sha256": "d1de26264e7915a85802861bdfb402b2f31f12403881b1a5aaea6092411e5df1",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1034515257
+    },
+    "end_unix": 1794468958.0538416
+  },
+  "aw_exp_grid3_case07_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794468958.0567806,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_bb_seed3403",
+    "elapsed_s": 196.88274024799466,
+    "render_s": 5.455873461440206,
+    "peak_gpu_memory_used_mb_sampled": 7338.0,
+    "returncode": 0,
+    "ply_bytes": 472575393,
+    "ply_sha256": "c7dc41dad12a1e98edbce2a77558273c0d2d7bb30110ddf4a873c0361d144b26",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1182669889
+    },
+    "end_unix": 1794469175.2763638
+  },
+  "aw_exp_grid3_case07_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794469175.2781346,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_linear_b_seed3403",
+    "elapsed_s": 176.52581958379596,
+    "render_s": 5.315287825651467,
+    "peak_gpu_memory_used_mb_sampled": 7264.0,
+    "returncode": 0,
+    "ply_bytes": 451197417,
+    "ply_sha256": "7486df8c183a18498b4b543a4a47422d7f15f18b21c1ad4f6c958e2fe897a23f",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1129658825
+    },
+    "end_unix": 1794469372.0665984
+  },
+  "aw_exp_grid3_case07_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794469372.0683613,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case07_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case07_ob_seed3403",
+    "elapsed_s": 168.0664022900164,
+    "render_s": 4.225336207076907,
+    "peak_gpu_memory_used_mb_sampled": 7564.0,
+    "returncode": 0,
+    "ply_bytes": 398980353,
+    "ply_sha256": "97dbd3b2762e73de56bb31024b80112af7787d572d49940f09d8fee44a2201fc",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1020324769
+    },
+    "end_unix": 1794469558.5741909
+  },
+  "aw_exp_grid3_case08_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794469558.5771565,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_bb_seed1201",
+    "elapsed_s": 198.41398752573878,
+    "render_s": 4.313328459858894,
+    "peak_gpu_memory_used_mb_sampled": 7016.0,
+    "returncode": 0,
+    "ply_bytes": 437519149,
+    "ply_sha256": "f968d6eadf399397968bd554b8673a1b8bc765d0a9ffb89a60bb3bedc8b316a1",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1092762413
+    },
+    "end_unix": 1794469773.6514032
+  },
+  "aw_exp_grid3_case08_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794469773.6532059,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_linear_b_seed1201",
+    "elapsed_s": 143.20199616346508,
+    "render_s": 4.211534513160586,
+    "peak_gpu_memory_used_mb_sampled": 6350.0,
+    "returncode": 0,
+    "ply_bytes": 288833613,
+    "ply_sha256": "4b60a7f2697ea5296e80d333417d5fb9927e2eff9afbe5ccee390e8a1462b338",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 724052429
+    },
+    "end_unix": 1794469932.449915
+  },
+  "aw_exp_grid3_case08_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794469932.4518192,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_ob_seed1201",
+    "elapsed_s": 135.5885964985937,
+    "render_s": 4.214098390191793,
+    "peak_gpu_memory_used_mb_sampled": 6380.0,
+    "returncode": 0,
+    "ply_bytes": 255294789,
+    "ply_sha256": "0d730425c9024ca948b10b08fdce026e376d22726973c570dfecb5c0d3f9f85e",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 634344069
+    },
+    "end_unix": 1794470083.515647
+  },
+  "aw_exp_grid3_case08_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794470083.5186727,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_bb_seed2302",
+    "elapsed_s": 193.6504323137924,
+    "render_s": 5.244567628949881,
+    "peak_gpu_memory_used_mb_sampled": 6850.0,
+    "returncode": 0,
+    "ply_bytes": 437003369,
+    "ply_sha256": "bb21e1cb59958f91816a6797f5ce04982cfbab274e8f8f00da97ebc348198658",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1084629449
+    },
+    "end_unix": 1794470294.7540843
+  },
+  "aw_exp_grid3_case08_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794470294.7559972,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_linear_b_seed2302",
+    "elapsed_s": 148.45137437060475,
+    "render_s": 4.411642778664827,
+    "peak_gpu_memory_used_mb_sampled": 6294.0,
+    "returncode": 0,
+    "ply_bytes": 319262593,
+    "ply_sha256": "68f8ca4cae90725bb3a4b54683763b9c86a0947e9840f1a4fd3db624b7932f39",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 791892641
+    },
+    "end_unix": 1794470459.1983752
+  },
+  "aw_exp_grid3_case08_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794470459.2002442,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_ob_seed2302",
+    "elapsed_s": 151.88841657154262,
+    "render_s": 4.367629828862846,
+    "peak_gpu_memory_used_mb_sampled": 6094.0,
+    "returncode": 0,
+    "ply_bytes": 330665445,
+    "ply_sha256": "be63dcd928c51511a333920432d062dd9360714fc9ffbc94654c517dc9c9d7f6",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 820179109
+    },
+    "end_unix": 1794470627.5269103
+  },
+  "aw_exp_grid3_case08_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794470627.530002,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_bb_seed3403",
+    "elapsed_s": 166.46088884957135,
+    "render_s": 4.365507940761745,
+    "peak_gpu_memory_used_mb_sampled": 6278.0,
+    "returncode": 0,
+    "ply_bytes": 303349029,
+    "ply_sha256": "9c4827bb7f6a664712da2fa235f752d6cf9356750b030aa13332025c80bb6390",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 764466917
+    },
+    "end_unix": 1794470810.3779156
+  },
+  "aw_exp_grid3_case08_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794470810.379863,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_linear_b_seed3403",
+    "elapsed_s": 143.57906801626086,
+    "render_s": 4.343234723433852,
+    "peak_gpu_memory_used_mb_sampled": 6212.0,
+    "returncode": 0,
+    "ply_bytes": 271702713,
+    "ply_sha256": "dfc14bf3c0e7e8e5327d9809a7cede106b36cce938beae298a6c2d2e7a38a620",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 716709657
+    },
+    "end_unix": 1794470969.8898149
+  },
+  "aw_exp_grid3_case08_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794470969.891742,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case08_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case08_ob_seed3403",
+    "elapsed_s": 139.91696280706674,
+    "render_s": 4.247889028862119,
+    "peak_gpu_memory_used_mb_sampled": 6186.0,
+    "returncode": 0,
+    "ply_bytes": 274886473,
+    "ply_sha256": "d529499bd6f99bb635fe2b5500cba942657d2ad09adad8d4a43b7c588c7e5fe9",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 700053801
+    },
+    "end_unix": 1794471125.5532408
+  },
+  "aw_exp_grid3_case09_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794471125.5564091,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_bb_seed1201",
+    "elapsed_s": 179.01070803403854,
+    "render_s": 4.291843089275062,
+    "peak_gpu_memory_used_mb_sampled": 6626.0,
+    "returncode": 0,
+    "ply_bytes": 351108625,
+    "ply_sha256": "8efe8620c5229e5cee5520fe1325dc511919bcfa6765d604ad3a49492f097e54",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 871428145
+    },
+    "end_unix": 1794471320.7335548
+  },
+  "aw_exp_grid3_case09_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794471320.7355435,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_linear_b_seed1201",
+    "elapsed_s": 129.20366559457034,
+    "render_s": 4.211130652576685,
+    "peak_gpu_memory_used_mb_sampled": 5816.0,
+    "returncode": 0,
+    "ply_bytes": 210305445,
+    "ply_sha256": "85daee60d504cd6f6fd6ca00e8bc3dbeed674467ab9ec861c169598a24db0223",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 524500069
+    },
+    "end_unix": 1794471465.50926
+  },
+  "aw_exp_grid3_case09_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794471465.511352,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_ob_seed1201",
+    "elapsed_s": 127.43936581723392,
+    "render_s": 4.270120988599956,
+    "peak_gpu_memory_used_mb_sampled": 5798.0,
+    "returncode": 0,
+    "ply_bytes": 204648049,
+    "ply_sha256": "8802d826e4beb4a2cc020f8a805ac01a77b272317b1ea448967c53cb98b0531d",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 509486993
+    },
+    "end_unix": 1794471608.6551075
+  },
+  "aw_exp_grid3_case09_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794471608.6583984,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_bb_seed2302",
+    "elapsed_s": 147.07662631571293,
+    "render_s": 4.217620703391731,
+    "peak_gpu_memory_used_mb_sampled": 6278.0,
+    "returncode": 0,
+    "ply_bytes": 215906129,
+    "ply_sha256": "d5846140fdb35415cf51129bb96a9aec174db14c84494c28ffa3fdbd19496512",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 537190641
+    },
+    "end_unix": 1794471770.8043387
+  },
+  "aw_exp_grid3_case09_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794471770.806408,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_linear_b_seed2302",
+    "elapsed_s": 123.46148245688528,
+    "render_s": 4.264464651234448,
+    "peak_gpu_memory_used_mb_sampled": 5798.0,
+    "returncode": 0,
+    "ply_bytes": 178664705,
+    "ply_sha256": "cd005e8550aed153abdeb3bde6f65c7b1c45b7f8118efec2afbf066369d8c603",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 451235233
+    },
+    "end_unix": 1794471909.796154
+  },
+  "aw_exp_grid3_case09_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794471909.7982159,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_ob_seed2302",
+    "elapsed_s": 127.80457039177418,
+    "render_s": 4.375772492028773,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 176340873,
+    "ply_sha256": "58545588e48ed8dbbd346a806f50ffc0c1483911ef7ae57c29bc2019e02301c1",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 439999465
+    },
+    "end_unix": 1794472053.6456096
+  },
+  "aw_exp_grid3_case09_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794472053.6489747,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_bb_seed3403",
+    "elapsed_s": 147.9898910643533,
+    "render_s": 4.255822196602821,
+    "peak_gpu_memory_used_mb_sampled": 5940.0,
+    "returncode": 0,
+    "ply_bytes": 169016117,
+    "ply_sha256": "b453ac8bfe968431ea089b53257161b1ff71f500ab91bad84f5595f81fdae42c",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 461208437
+    },
+    "end_unix": 1794472217.065248
+  },
+  "aw_exp_grid3_case09_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794472217.0673373,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_linear_b_seed3403",
+    "elapsed_s": 130.96395874768496,
+    "render_s": 4.267405102029443,
+    "peak_gpu_memory_used_mb_sampled": 6002.0,
+    "returncode": 0,
+    "ply_bytes": 191730701,
+    "ply_sha256": "06d72bac6bcc138bd9ac17509bed5091ec38b4deecb335a556ad6a1028a0aa78",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 522097293
+    },
+    "end_unix": 1794472363.6946545
+  },
+  "aw_exp_grid3_case09_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794472363.6983392,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case09_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case09_ob_seed3403",
+    "elapsed_s": 129.38062311708927,
+    "render_s": 4.232459880411625,
+    "peak_gpu_memory_used_mb_sampled": 6204.0,
+    "returncode": 0,
+    "ply_bytes": 175514401,
+    "ply_sha256": "5e6610e526e81aafb6a763696ff09a0df27714fd03b9a7a82c19ac072bccfd30",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 476720449
+    },
+    "end_unix": 1794472508.665294
+  },
+  "aw_exp_grid3_case10_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794472508.6686556,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_bb_seed1201",
+    "elapsed_s": 206.62274506688118,
+    "render_s": 4.331376885995269,
+    "peak_gpu_memory_used_mb_sampled": 6870.0,
+    "returncode": 0,
+    "ply_bytes": 361538397,
+    "ply_sha256": "737a6a1d8b92052000249280a82c0391af10a6714f4447804947c6d564c8b63c",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 901162461
+    },
+    "end_unix": 1794472733.3603318
+  },
+  "aw_exp_grid3_case10_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794472733.36254,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_linear_b_seed1201",
+    "elapsed_s": 151.01654322817922,
+    "render_s": 4.2596621084958315,
+    "peak_gpu_memory_used_mb_sampled": 6320.0,
+    "returncode": 0,
+    "ply_bytes": 250642841,
+    "ply_sha256": "4b67e43765240597f13a8b9b016bc6dc3641c919b36535859e9240119bf0fab1",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 630072825
+    },
+    "end_unix": 1794472901.4908307
+  },
+  "aw_exp_grid3_case10_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794472901.4930825,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_ob_seed1201",
+    "elapsed_s": 148.39764947723597,
+    "render_s": 4.3438402796164155,
+    "peak_gpu_memory_used_mb_sampled": 5970.0,
+    "returncode": 0,
+    "ply_bytes": 237978521,
+    "ply_sha256": "c59d13bd8521cbc47552f3fd79a6bd7da97d93eb1a36f51603075bd994ae8c51",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 597261305
+    },
+    "end_unix": 1794473067.0973105
+  },
+  "aw_exp_grid3_case10_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794473067.1009266,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_bb_seed2302",
+    "elapsed_s": 198.31176335085183,
+    "render_s": 4.405903414823115,
+    "peak_gpu_memory_used_mb_sampled": 6546.0,
+    "returncode": 0,
+    "ply_bytes": 355800149,
+    "ply_sha256": "c33656ad6b18a9d8e7cddf5d17fe4103ef0dffc07f8327e76bf783370d76500d",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 883747861
+    },
+    "end_unix": 1794473283.3850555
+  },
+  "aw_exp_grid3_case10_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794473283.3872628,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_linear_b_seed2302",
+    "elapsed_s": 150.65976259950548,
+    "render_s": 4.236344408243895,
+    "peak_gpu_memory_used_mb_sampled": 6398.0,
+    "returncode": 0,
+    "ply_bytes": 237915485,
+    "ply_sha256": "281e622ccdc83a879590cc86788588a09f950905ce1d06a4f7d4dfa95a6dac70",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 618558685
+    },
+    "end_unix": 1794473450.871273
+  },
+  "aw_exp_grid3_case10_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794473450.873542,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_ob_seed2302",
+    "elapsed_s": 157.14468547981232,
+    "render_s": 4.268388867378235,
+    "peak_gpu_memory_used_mb_sampled": 5962.0,
+    "returncode": 0,
+    "ply_bytes": 264723601,
+    "ply_sha256": "6f663640e5f3fbca5e53250fd758eb975903bf4899c2dc6657f6a23896b7f7c7",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 682044593
+    },
+    "end_unix": 1794473625.6865199
+  },
+  "aw_exp_grid3_case10_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794473625.6901708,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_bb_seed3403",
+    "elapsed_s": 182.80481840576977,
+    "render_s": 4.347847296856344,
+    "peak_gpu_memory_used_mb_sampled": 6214.0,
+    "returncode": 0,
+    "ply_bytes": 273646969,
+    "ply_sha256": "26fd7c5a71fc90903b9d8399a2b8da954a930b7e24dbe23e65aff010ddd53e90",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 713127897
+    },
+    "end_unix": 1794473826.358499
+  },
+  "aw_exp_grid3_case10_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794473826.3608437,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_linear_b_seed3403",
+    "elapsed_s": 150.72594685852528,
+    "render_s": 4.269730843603611,
+    "peak_gpu_memory_used_mb_sampled": 6398.0,
+    "returncode": 0,
+    "ply_bytes": 243322641,
+    "ply_sha256": "a6ca489467c73b51050afa8e94812e425ac951eef6d739212f04ac8cda541709",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 643115441
+    },
+    "end_unix": 1794473994.548098
+  },
+  "aw_exp_grid3_case10_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794473994.550478,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case10_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case10_ob_seed3403",
+    "elapsed_s": 149.82812186982483,
+    "render_s": 4.249443725682795,
+    "peak_gpu_memory_used_mb_sampled": 6064.0,
+    "returncode": 0,
+    "ply_bytes": 218977145,
+    "ply_sha256": "3f6c10a3ab69a6ce77fa8b308d03bded3ade9bf327824bf5a6ae5c119b388822",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 599638489
+    },
+    "end_unix": 1794474161.2833507
+  },
+  "aw_exp_grid3_case11_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794474161.2870696,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_bb_seed1201",
+    "elapsed_s": 202.88363269995898,
+    "render_s": 4.43176806345582,
+    "peak_gpu_memory_used_mb_sampled": 6856.0,
+    "returncode": 0,
+    "ply_bytes": 335593745,
+    "ply_sha256": "4c3086534cbd0cd87d81f267ae7797e7a84726c1b250b73a55729e875e86e439",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 854509106
+    },
+    "end_unix": 1794474382.0837207
+  },
+  "aw_exp_grid3_case11_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794474382.0861535,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_linear_b_seed1201",
+    "elapsed_s": 144.55472419876605,
+    "render_s": 4.3137422585859895,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 236550249,
+    "ply_sha256": "74ed78746991ea611ddfb9e06b3d1746c0e0b7758f95a8f251e28366d83c94f7",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 595422025
+    },
+    "end_unix": 1794474543.965854
+  },
+  "aw_exp_grid3_case11_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794474543.9698503,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_ob_seed1201",
+    "elapsed_s": 145.80307380203158,
+    "render_s": 4.376522978767753,
+    "peak_gpu_memory_used_mb_sampled": 5762.0,
+    "returncode": 0,
+    "ply_bytes": 229631793,
+    "ply_sha256": "fcf2beb2b03880109d8ff2d8b2764cb6a2715b8e9e2bfaf1b12879a3eab83056",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 580053713
+    },
+    "end_unix": 1794474706.9306889
+  },
+  "aw_exp_grid3_case11_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794474706.93438,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_bb_seed2302",
+    "elapsed_s": 185.83480672165751,
+    "render_s": 4.375937387347221,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 299925025,
+    "ply_sha256": "4300fa5ddd60a7a8fd3adb32e9ac2ff7c40656585881f1f1fa4ebc91f79abb29",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 752905793
+    },
+    "end_unix": 1794474910.1605332
+  },
+  "aw_exp_grid3_case11_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794474910.163003,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_linear_b_seed2302",
+    "elapsed_s": 154.10733845178038,
+    "render_s": 4.316157348453999,
+    "peak_gpu_memory_used_mb_sampled": 5942.0,
+    "returncode": 0,
+    "ply_bytes": 252802453,
+    "ply_sha256": "3535ff7ee8cd52fad29b2c9243935407a31d5c2d848539de1fc44d96314e045a",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 661173333
+    },
+    "end_unix": 1794475081.6196966
+  },
+  "aw_exp_grid3_case11_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794475081.6224043,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_ob_seed2302",
+    "elapsed_s": 153.8137659803033,
+    "render_s": 4.38615118060261,
+    "peak_gpu_memory_used_mb_sampled": 5904.0,
+    "returncode": 0,
+    "ply_bytes": 238662125,
+    "ply_sha256": "90cc9df43f1d81e3584930277d82be1dd96db8c22bc9a5a1203a2fa86b9566ad",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 622050285
+    },
+    "end_unix": 1794475252.585854
+  },
+  "aw_exp_grid3_case11_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794475252.58968,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_bb_seed3403",
+    "elapsed_s": 180.02446424216032,
+    "render_s": 4.349247340112925,
+    "peak_gpu_memory_used_mb_sampled": 6280.0,
+    "returncode": 0,
+    "ply_bytes": 269117353,
+    "ply_sha256": "4d992205c126ccce18240f826aa8c93e5cc72540ac45dea7210b2d75cb4c8cef",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 699288073
+    },
+    "end_unix": 1794475449.983138
+  },
+  "aw_exp_grid3_case11_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794475449.9858007,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_linear_b_seed3403",
+    "elapsed_s": 155.30070242006332,
+    "render_s": 4.4436825485900044,
+    "peak_gpu_memory_used_mb_sampled": 6182.0,
+    "returncode": 0,
+    "ply_bytes": 270104713,
+    "ply_sha256": "f56d93e6acb72175d2590d8fe81a5a151ad731d105ce82695f9a08e087b887ca",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 695300073
+    },
+    "end_unix": 1794475622.6994333
+  },
+  "aw_exp_grid3_case11_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794475622.7020874,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case11_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case11_ob_seed3403",
+    "elapsed_s": 151.9099380755797,
+    "render_s": 4.413398290984333,
+    "peak_gpu_memory_used_mb_sampled": 6140.0,
+    "returncode": 0,
+    "ply_bytes": 228519789,
+    "ply_sha256": "505b86172c41f04215afee21611a7b48dbaa479ec28f9de190c5ece8671824f5",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 616326509
+    },
+    "end_unix": 1794475791.9499447
+  },
+  "aw_exp_grid3_case12_bb_seed1201": {
+    "status": "complete",
+    "start_unix": 1794475791.9554844,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_bb_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_bb_seed1201",
+    "elapsed_s": 198.28943672031164,
+    "render_s": 4.316980306059122,
+    "peak_gpu_memory_used_mb_sampled": 7042.0,
+    "returncode": 0,
+    "ply_bytes": 352785301,
+    "ply_sha256": "9b433d24c6d481f75931688a062ea0e24b9ebfb4fb92fca209f85e9d1f26e211",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 877819349
+    },
+    "end_unix": 1794476008.2660086
+  },
+  "aw_exp_grid3_case12_linear_b_seed1201": {
+    "status": "complete",
+    "start_unix": 1794476008.2687721,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_linear_b_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_linear_b_seed1201",
+    "elapsed_s": 159.16111456044018,
+    "render_s": 4.24682726059109,
+    "peak_gpu_memory_used_mb_sampled": 7122.0,
+    "returncode": 0,
+    "ply_bytes": 298856745,
+    "ply_sha256": "bdf0c6bdb011aa619951c81a9a87790c6898d92dc05a85a0e349512bd7320164",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 746708617
+    },
+    "end_unix": 1794476185.3741863
+  },
+  "aw_exp_grid3_case12_ob_seed1201": {
+    "status": "complete",
+    "start_unix": 1794476185.3768578,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_ob_seed1201.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_ob_seed1201",
+    "elapsed_s": 160.70540892146528,
+    "render_s": 4.256111676804721,
+    "peak_gpu_memory_used_mb_sampled": 6944.0,
+    "returncode": 0,
+    "ply_bytes": 285954289,
+    "ply_sha256": "ca4713a6841fee7ecb2e57fd0c8dbf4435cc20769de3a1116111db346cf644f8",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 717280913
+    },
+    "end_unix": 1794476363.8575227
+  },
+  "aw_exp_grid3_case12_bb_seed2302": {
+    "status": "complete",
+    "start_unix": 1794476363.8615127,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_bb_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_bb_seed2302",
+    "elapsed_s": 221.90782944392413,
+    "render_s": 5.346788133494556,
+    "peak_gpu_memory_used_mb_sampled": 8444.0,
+    "returncode": 0,
+    "ply_bytes": 446384853,
+    "ply_sha256": "352aea9d880e8389da3c7bd7aec560c3e3416cd0129766775f0aed4fabaccc53",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 1113694742
+    },
+    "end_unix": 1794476605.1336932
+  },
+  "aw_exp_grid3_case12_linear_b_seed2302": {
+    "status": "complete",
+    "start_unix": 1794476605.136538,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_linear_b_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_linear_b_seed2302",
+    "elapsed_s": 179.2462021810934,
+    "render_s": 4.339642227627337,
+    "peak_gpu_memory_used_mb_sampled": 7102.0,
+    "returncode": 0,
+    "ply_bytes": 364924865,
+    "ply_sha256": "5de300e8eba63da4e99c1d3a6a6f537929af50fe73a6db6564fdc628fd18297d",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 913719393
+    },
+    "end_unix": 1794476802.2185903
+  },
+  "aw_exp_grid3_case12_ob_seed2302": {
+    "status": "complete",
+    "start_unix": 1794476802.22135,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_ob_seed2302.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_ob_seed2302",
+    "elapsed_s": 166.3932039430365,
+    "render_s": 4.424931723624468,
+    "peak_gpu_memory_used_mb_sampled": 6612.0,
+    "returncode": 0,
+    "ply_bytes": 323332529,
+    "ply_sha256": "e0b422e87a55e675886feeb2461bafd0dd8796e0740ebc2ec676306b3c0c10de",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 804586449
+    },
+    "end_unix": 1794476986.5684447
+  },
+  "aw_exp_grid3_case12_bb_seed3403": {
+    "status": "complete",
+    "start_unix": 1794476986.5725243,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_bb_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_bb_seed3403",
+    "elapsed_s": 190.4027342731133,
+    "render_s": 4.23142306599766,
+    "peak_gpu_memory_used_mb_sampled": 7020.0,
+    "returncode": 0,
+    "ply_bytes": 296437373,
+    "ply_sha256": "736e580ed3b5cde24f672e5b20bf06daa2b69cb20dd710d5c8b028365a7a88f5",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 780856445
+    },
+    "end_unix": 1794477194.625359
+  },
+  "aw_exp_grid3_case12_linear_b_seed3403": {
+    "status": "complete",
+    "start_unix": 1794477194.6282463,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_linear_b_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_linear_b_seed3403",
+    "elapsed_s": 160.59393922425807,
+    "render_s": 4.161676834337413,
+    "peak_gpu_memory_used_mb_sampled": 6670.0,
+    "returncode": 0,
+    "ply_bytes": 283146773,
+    "ply_sha256": "eb7a65a36987333d326f87b76fb943998da3b137bcb851fdf817ad2fd0b17f96",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 733963477
+    },
+    "end_unix": 1794477372.8935301
+  },
+  "aw_exp_grid3_case12_ob_seed3403": {
+    "status": "complete",
+    "start_unix": 1794477372.8964815,
+    "config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/configs/aw_exp_grid3_case12_ob_seed3403.json",
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case12_ob_seed3403",
+    "elapsed_s": 159.41770516894758,
+    "render_s": 4.288033504970372,
+    "peak_gpu_memory_used_mb_sampled": 6452.0,
+    "returncode": 0,
+    "ply_bytes": 276387777,
+    "ply_sha256": "bfc1be97175943dd76b08efbdc58362f295be9ed15f1054889d085246341d062",
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "gaussians_scene.ply",
+        "gaussians_scene.splat",
+        "win_2,1/mesh.ply",
+        "win_2,2/mesh.ply",
+        "win_0,0/mesh.ply",
+        "win_2,0/mesh.ply",
+        "win_0,2/mesh.ply",
+        "win_0,1/mesh.ply",
+        "win_1,0/mesh.ply",
+        "win_1,2/mesh.ply",
+        "win_1,1/mesh.ply"
+      ],
+      "removed_bytes": 717178081
+    },
+    "end_unix": 1794477549.8545215
+  }
+}

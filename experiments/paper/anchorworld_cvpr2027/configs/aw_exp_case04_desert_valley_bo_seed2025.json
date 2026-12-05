@@ -1,0 +1,93 @@
+{
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "one_hot_at_anchors": false,
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "max_tries": 8,
+      "max_thick_frac": 0.25,
+      "screen_steps": 12,
+      "thick_thresh": 24.0
+    },
+    "thin_ground": {
+      "min_weight": 0.4,
+      "max_span": 16,
+      "keep_band": 10,
+      "anchor_ids": [
+        "desert",
+        "valley"
+      ]
+    },
+    "ground_align": {
+      "percentile": 15,
+      "smooth": 1,
+      "interpolation": "bilinear"
+    },
+    "drop_underside": true,
+    "ot_method": "hungarian",
+    "ot_spatial": {
+      "strength": 0.0,
+      "max_iter": 50,
+      "tol": 1e-06,
+      "init": "linear"
+    },
+    "slat_coord_noise": true,
+    "audit_stage_noise": true,
+    "condition_norm_restore": false,
+    "seed": 2025,
+    "cond_fusion": "blend_center",
+    "ss_cond_fusion": "blend_center",
+    "slat_cond_fusion": "ot"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  },
+  "name": "aw_exp_case04_desert_valley_bo_seed2025",
+  "anchors": [
+    {
+      "id": "desert",
+      "position": [
+        0,
+        0
+      ],
+      "label": "desert",
+      "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map"
+    },
+    {
+      "id": "valley",
+      "position": [
+        4,
+        4
+      ],
+      "label": "valley",
+      "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map"
+    }
+  ]
+}

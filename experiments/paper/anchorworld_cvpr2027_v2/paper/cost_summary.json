@@ -1,0 +1,26 @@
+[
+  {
+    "method": "BB",
+    "n": 36,
+    "time_s_mean": 422.86389676020997,
+    "time_s_std": 99.16728646104276,
+    "peak_gpu_mb_sampled_mean": 7796.444444444444,
+    "ply_mib_mean": 939.8592681884766
+  },
+  {
+    "method": "Linear--B",
+    "n": 36,
+    "time_s_mean": 365.54651878668096,
+    "time_s_std": 76.63764838625089,
+    "peak_gpu_mb_sampled_mean": 7389.333333333333,
+    "ply_mib_mean": 878.2731132772234
+  },
+  {
+    "method": "OB",
+    "n": 36,
+    "time_s_mean": 350.6192661443104,
+    "time_s_std": 65.9283206346894,
+    "peak_gpu_mb_sampled_mean": 7360.777777777777,
+    "ply_mib_mean": 808.165759563446
+  }
+]

@@ -1,0 +1,296 @@
+{
+  "created_at": "2026-11-17T00:56:08.223928+08:00",
+  "purpose": "Complete Figure 2 with two matched four-method examples",
+  "user_selection": "User explicitly delegated choice of two representative cases and matched SynCity generation",
+  "selection_rule": "Two representative layouts. Original run seed 3403; top-row AnchorWorld replaced with one user-requested fresh candidate at seed 3404 for visual readability. Seeds disclosed per panel; no aggregate metrics altered.",
+  "runs": [
+    {
+      "case_id": "grid3_case01",
+      "seed": 3403,
+      "anchors": [
+        {
+          "id": "city",
+          "position": [
+            0,
+            0
+          ],
+          "label": "city",
+          "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+        },
+        {
+          "id": "forest",
+          "position": [
+            2,
+            2
+          ],
+          "label": "forest",
+          "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+        }
+      ],
+      "input": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/configs/syncity_grid3_case01_seed3403.json",
+      "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/syncity_grid3_case01_seed3403",
+      "tile_assignments": [
+        {
+          "x": 0,
+          "y": 0,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "anchor_id": "forest",
+          "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+          "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "anchor_id": "forest",
+          "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+          "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "anchor_id": "forest",
+          "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+          "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        }
+      ],
+      "source_compare": "/root/gpufree-data/3DGS/Compare/cases/grid3_case01/seed3403",
+      "conversion": "Exact tile semantic assignments from TRELLISWorld matched input; only camera/terrain-format wording adapted to isometric square slabs",
+      "run": "syncity_grid3_case01_seed3403",
+      "panel_overrides": {
+        "anchorworld_ob": {
+          "seed": 3404,
+          "panel_dir": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case01/anchorworld_ob_seed3404",
+          "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/aw_exp_grid3_case01_ob_seed3404",
+          "source_config": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_grid3/outputs/main/aw_exp_grid3_case01_ob_seed3403/config.json",
+          "reason": "User requested a different seed for the overly dark forest; one fresh candidate generated with all non-seed settings preserved"
+        }
+      }
+    },
+    {
+      "case_id": "grid3_case10",
+      "seed": 3403,
+      "anchors": [
+        {
+          "id": "city",
+          "position": [
+            0,
+            0
+          ],
+          "label": "city",
+          "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+        },
+        {
+          "id": "forest",
+          "position": [
+            2,
+            0
+          ],
+          "label": "forest",
+          "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+        },
+        {
+          "id": "fields",
+          "position": [
+            0,
+            2
+          ],
+          "label": "fields",
+          "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+        },
+        {
+          "id": "industrial",
+          "position": [
+            2,
+            2
+          ],
+          "label": "industrial",
+          "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+        }
+      ],
+      "input": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/configs/syncity_grid3_case10_seed3403.json",
+      "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_figure2/outputs/syncity_grid3_case10_seed3403",
+      "tile_assignments": [
+        {
+          "x": 0,
+          "y": 0,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "anchor_id": "forest",
+          "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+          "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "anchor_id": "city",
+          "source_prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+          "syncity_prompt": "A dense modern city downtown in bright daytime, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "anchor_id": "forest",
+          "source_prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map",
+          "syncity_prompt": "A dense conifer forest landscape, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "anchor_id": "fields",
+          "source_prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map",
+          "syncity_prompt": "Bright green terraced fields, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "anchor_id": "fields",
+          "source_prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map",
+          "syncity_prompt": "Bright green terraced fields, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "anchor_id": "industrial",
+          "source_prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+          "syncity_prompt": "A gray industrial district, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, realistic textures, isometric perspective, on a complete flat square terrain slab"
+        }
+      ],
+      "source_compare": "/root/gpufree-data/3DGS/Compare/cases/grid3_case10/seed3403",
+      "conversion": "Exact tile semantic assignments from TRELLISWorld matched input; only camera/terrain-format wording adapted to isometric square slabs",
+      "run": "syncity_grid3_case10_seed3403"
+    }
+  ],
+  "syncity": {
+    "repository": "/root/gpufree-data/Code_base/syncity",
+    "commit": "212fbfbe2605e7f1bf44c979f0ec37e6bb599316",
+    "parallel": false,
+    "rejection_thresholds": "public defaults, max 10 attempts per tile",
+    "trellis_image_seed": "public run_trellis default 1; CLI seed controls FLUX tile seeds",
+    "flux_inference_steps": 24,
+    "flux_offload": "sequential",
+    "flux_controlnet": "official alimama-creative/FLUX.1-dev-Controlnet-Inpainting-Beta",
+    "merge": "compute_rescaled + stitch_images + stitch_slats",
+    "video_exports": "public defaults",
+    "flux_server": "http://127.0.0.1:7861",
+    "flux_controlnet_revision": "4c71e88b32ab247b3c2518803224c7c6473dbeb9",
+    "flux_controlnet_weights_sha256": "ca46c5f7b5de02caee7c069f2aedbf628af8def8578319ceae3be1588d448448",
+    "flux_server_cpu_threads": 8
+  },
+  "disclosure": {
+    "map2world": "official stage 1, no DetailEnhancer",
+    "trellisworld": "independent reproduction",
+    "inputs": "matched semantics/layout with native-interface conversions; same run seed does not imply same noise",
+    "comparison": "qualitative examples, not new aggregate metrics"
+  },
+  "runtime_corrections": [
+    "Blender absolute executable/script paths, explicit working directory and nonzero Python-error exit status",
+    "Original local Alpha ControlNet attempt failed at invalid RGB cut; archived, excluded from comparison; use official Beta checkpoint for both fixed cases/seeds",
+    "TRELLIS stage-wise model placement: load only required networks onto CUDA; native model math, weights, seeds and steps unchanged. Needed because an independent interactive camera preview consumes about 10 GiB on the shared GPU.",
+    "Defer initial TRELLIS model loading until FLUX has returned, avoiding concurrent host weights under the 50-GiB container memory limit; inference math unchanged."
+  ],
+  "runtime_script_sha256": {
+    "download_beta.py": "8960b07f3a23045bfae58d82e55fcaa0a8fd4575dbadbde250ab91cbf94b38f4",
+    "render_selected.py": "ca0460d7446d95411b4c7e4049c316337c959efbd0ca99ea6a303004cbb386d7",
+    "syncity_memory.py": "ca9aa49d1f3fd4a99bf9f00252b6951e8d92afc328b9ecf04143d326fc976e50",
+    "syncity_entry.py": "07d5096ade0b4c700148bad5fe7df9569416008f8deaf407fba83bd05f3485d4",
+    "finalize_figure.py": "67aff28690ff250ab6835578709f735017ea8f844798cac3f79db4d00ea4faa5",
+    "recover_selected.py": "065d01f1c24608e9879db27fe64a034692d6272b662f3e9b70926a2eba82c8d6",
+    "finish_after_syncity.py": "259206ea0756b7af8ed4bcea68e3495c238eec53c379602c1f95da976147060c",
+    "prepare_assets.py": "726e03cab830b0c5a98f09c4b0b61915a261b490ef1d631321ad0c8a5a3e8354",
+    "run_all.py": "549c285d28e0cd72491833d09d8d2e376a5a403e645d4bb5cde8e6a0cc580bdd",
+    "queue_syncity.py": "51da9806d0121bff4de1fa8c020e7aa2ad32a62167f94d0e9d1da115fba0cec5"
+  },
+  "resume_20261117": {
+    "time": "2026-11-17T09:24:00+08:00",
+    "completed_tiles_preserved": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "recovery_evidence": "provenance/20261117_memory_resume/recovered_complete_tiles.json",
+    "runtime_changes": [
+      "Deferred TRELLIS loading is now active on the first case, not just subsequent entry invocations",
+      "Discard and reload TRELLIS weights across native quality retries; collect and trim freed CPU allocations between tiles",
+      "Write complete_tile.json immediately on worker success and recover such checkpoints on queue resume",
+      "Preserve pre-resume per-tile FLUX seed IDs via the native diagonal schedule; continue the interrupted tile at attempt 4, keeping the 10-attempt maximum"
+    ],
+    "sampling_policy": "Native --skip_existing resumes from completed tiles; native scheduler may visit newly unlocked tiles before the interrupted one. Completed assets are unchanged; unfinished tile conditioning uses the native resumed grid."
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "grid": {
+    "w": 9,
+    "h": 9
+  },
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 24.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "one_hot_at_anchors": false,
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "max_tries": 8,
+      "max_thick_frac": 0.25,
+      "screen_steps": 12,
+      "thick_thresh": 24.0
+    },
+    "thin_ground": {
+      "min_weight": 0.4,
+      "max_span": 16,
+      "keep_band": 10,
+      "anchor_ids": []
+    },
+    "ground_align": {
+      "percentile": 15,
+      "smooth": 1,
+      "interpolation": "bilinear"
+    },
+    "drop_underside": true,
+    "ot_method": "hungarian",
+    "ot_spatial": {
+      "strength": 0.0,
+      "max_iter": 50,
+      "tol": 1e-06,
+      "init": "linear"
+    },
+    "slat_coord_noise": true,
+    "audit_stage_noise": true,
+    "condition_norm_restore": false,
+    "seed": 2025,
+    "cond_fusion": "ot",
+    "ss_cond_fusion": "ot",
+    "slat_cond_fusion": "blend_center"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  },
+  "name": "aw_exp_dense81_random_ob_seed2025",
+  "anchors": [
+    {
+      "id": "oldtown_00",
+      "position": [
+        7.684217,
+        1.09768
+      ],
+      "label": "oldtown_00",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "swamp_00",
+      "position": [
+        3.172889,
+        7.776311
+      ],
+      "label": "swamp_00",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "industrial_00",
+      "position": [
+        1.287052,
+        3.051155
+      ],
+      "label": "industrial_00",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "industrial_01",
+      "position": [
+        2.975012,
+        5.778793
+      ],
+      "label": "industrial_01",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "village_00",
+      "position": [
+        1.06759,
+        3.655079
+      ],
+      "label": "village_00",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "oldtown_01",
+      "position": [
+        7.117499,
+        1.720419
+      ],
+      "label": "oldtown_01",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "village_01",
+      "position": [
+        1.374433,
+        1.001504
+      ],
+      "label": "village_01",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "industrial_02",
+      "position": [
+        7.793791,
+        3.579462
+      ],
+      "label": "industrial_02",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "rock_00",
+      "position": [
+        4.681686,
+        7.597122
+      ],
+      "label": "rock_00",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "city_00",
+      "position": [
+        2.625874,
+        3.084579
+      ],
+      "label": "city_00",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "jungle_00",
+      "position": [
+        4.831132,
+        6.217378
+      ],
+      "label": "jungle_00",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "canyon_00",
+      "position": [
+        2.381627,
+        7.70119
+      ],
+      "label": "canyon_00",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "forest_00",
+      "position": [
+        6.86058,
+        4.542975
+      ],
+      "label": "forest_00",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "swamp_01",
+      "position": [
+        3.52985,
+        2.545446
+      ],
+      "label": "swamp_01",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "village_02",
+      "position": [
+        3.723993,
+        8.548816
+      ],
+      "label": "village_02",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "rock_01",
+      "position": [
+        6.247805,
+        1.706673
+      ],
+      "label": "rock_01",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "village_03",
+      "position": [
+        8.011012,
+        7.994818
+      ],
+      "label": "village_03",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "city_01",
+      "position": [
+        6.125211,
+        0.788105
+      ],
+      "label": "city_01",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "jungle_01",
+      "position": [
+        0.334895,
+        1.142737
+      ],
+      "label": "jungle_01",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "jungle_02",
+      "position": [
+        6.790107,
+        8.490681
+      ],
+      "label": "jungle_02",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "rock_02",
+      "position": [
+        8.073776,
+        4.187826
+      ],
+      "label": "rock_02",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "rock_03",
+      "position": [
+        2.68961,
+        8.477915
+      ],
+      "label": "rock_03",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "forest_01",
+      "position": [
+        6.674929,
+        2.562278
+      ],
+      "label": "forest_01",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "rock_04",
+      "position": [
+        4.276712,
+        4.502762
+      ],
+      "label": "rock_04",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "canyon_01",
+      "position": [
+        1.140326,
+        4.714848
+      ],
+      "label": "canyon_01",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "canyon_02",
+      "position": [
+        1.520695,
+        8.369841
+      ],
+      "label": "canyon_02",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "industrial_03",
+      "position": [
+        2.932908,
+        3.810093
+      ],
+      "label": "industrial_03",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "swamp_02",
+      "position": [
+        1.873192,
+        6.855444
+      ],
+      "label": "swamp_02",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "village_04",
+      "position": [
+        2.10878,
+        2.615589
+      ],
+      "label": "village_04",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "industrial_04",
+      "position": [
+        4.040497,
+        6.69656
+      ],
+      "label": "industrial_04",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "forest_02",
+      "position": [
+        8.421623,
+        2.611737
+      ],
+      "label": "forest_02",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "swamp_03",
+      "position": [
+        6.854731,
+        0.270017
+      ],
+      "label": "swamp_03",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "jungle_03",
+      "position": [
+        6.805304,
+        1.251215
+      ],
+      "label": "jungle_03",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "oldtown_02",
+      "position": [
+        3.907779,
+        5.151664
+      ],
+      "label": "oldtown_02",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "jungle_04",
+      "position": [
+        1.589479,
+        6.194407
+      ],
+      "label": "jungle_04",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "city_02",
+      "position": [
+        4.721055,
+        1.206861
+      ],
+      "label": "city_02",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "village_05",
+      "position": [
+        4.643461,
+        8.277969
+      ],
+      "label": "village_05",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "industrial_05",
+      "position": [
+        4.437566,
+        3.0608
+      ],
+      "label": "industrial_05",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "rock_05",
+      "position": [
+        5.78526,
+        5.813273
+      ],
+      "label": "rock_05",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "city_03",
+      "position": [
+        1.63764,
+        7.616188
+      ],
+      "label": "city_03",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "jungle_05",
+      "position": [
+        5.443977,
+        1.943572
+      ],
+      "label": "jungle_05",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "oldtown_03",
+      "position": [
+        2.065033,
+        0.962079
+      ],
+      "label": "oldtown_03",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "swamp_04",
+      "position": [
+        5.430723,
+        0.346685
+      ],
+      "label": "swamp_04",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "industrial_06",
+      "position": [
+        5.675949,
+        4.743974
+      ],
+      "label": "industrial_06",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "village_06",
+      "position": [
+        8.259404,
+        5.782713
+      ],
+      "label": "village_06",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "village_07",
+      "position": [
+        6.677038,
+        5.735806
+      ],
+      "label": "village_07",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "forest_03",
+      "position": [
+        8.592821,
+        7.340777
+      ],
+      "label": "forest_03",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "canyon_03",
+      "position": [
+        2.329261,
+        4.34757
+      ],
+      "label": "canyon_03",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "oldtown_04",
+      "position": [
+        0.480367,
+        3.558949
+      ],
+      "label": "oldtown_04",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "swamp_05",
+      "position": [
+        3.864144,
+        1.582967
+      ],
+      "label": "swamp_05",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "jungle_06",
+      "position": [
+        5.213964,
+        6.702411
+      ],
+      "label": "jungle_06",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "swamp_06",
+      "position": [
+        7.416875,
+        7.274509
+      ],
+      "label": "swamp_06",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "rock_06",
+      "position": [
+        7.268881,
+        0.668023
+      ],
+      "label": "rock_06",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "rock_07",
+      "position": [
+        6.998733,
+        3.359531
+      ],
+      "label": "rock_07",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "forest_04",
+      "position": [
+        8.05528,
+        1.520262
+      ],
+      "label": "forest_04",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "industrial_07",
+      "position": [
+        5.985558,
+        4.138675
+      ],
+      "label": "industrial_07",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "city_04",
+      "position": [
+        8.199132,
+        6.363082
+      ],
+      "label": "city_04",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "city_05",
+      "position": [
+        2.832188,
+        2.503947
+      ],
+      "label": "city_05",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "village_08",
+      "position": [
+        1.148679,
+        1.900626
+      ],
+      "label": "village_08",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "swamp_07",
+      "position": [
+        5.297043,
+        2.807772
+      ],
+      "label": "swamp_07",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "forest_05",
+      "position": [
+        6.270268,
+        7.930976
+      ],
+      "label": "forest_05",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "oldtown_05",
+      "position": [
+        8.010716,
+        7.298327
+      ],
+      "label": "oldtown_05",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "canyon_04",
+      "position": [
+        3.49891,
+        3.655859
+      ],
+      "label": "canyon_04",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "jungle_07",
+      "position": [
+        7.876435,
+        4.883608
+      ],
+      "label": "jungle_07",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "jungle_08",
+      "position": [
+        4.704606,
+        3.62088
+      ],
+      "label": "jungle_08",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "city_06",
+      "position": [
+        2.105287,
+        5.30065
+      ],
+      "label": "city_06",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "oldtown_06",
+      "position": [
+        2.387077,
+        0.392049
+      ],
+      "label": "oldtown_06",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "forest_06",
+      "position": [
+        5.023219,
+        4.638294
+      ],
+      "label": "forest_06",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "forest_07",
+      "position": [
+        1.801145,
+        2.012058
+      ],
+      "label": "forest_07",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "swamp_08",
+      "position": [
+        1.142809,
+        6.852155
+      ],
+      "label": "swamp_08",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    },
+    {
+      "id": "rock_08",
+      "position": [
+        7.240782,
+        5.448324
+      ],
+      "label": "rock_08",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "industrial_08",
+      "position": [
+        7.393793,
+        8.479042
+      ],
+      "label": "industrial_08",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "canyon_05",
+      "position": [
+        6.929661,
+        6.434358
+      ],
+      "label": "canyon_05",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "canyon_06",
+      "position": [
+        3.297457,
+        0.459044
+      ],
+      "label": "canyon_06",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "oldtown_07",
+      "position": [
+        0.543771,
+        0.362114
+      ],
+      "label": "oldtown_07",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "oldtown_08",
+      "position": [
+        6.309837,
+        5.040642
+      ],
+      "label": "oldtown_08",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "canyon_07",
+      "position": [
+        8.433335,
+        4.911954
+      ],
+      "label": "canyon_07",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "canyon_08",
+      "position": [
+        0.913393,
+        5.912215
+      ],
+      "label": "canyon_08",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "city_07",
+      "position": [
+        4.067483,
+        5.930266
+      ],
+      "label": "city_07",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "forest_08",
+      "position": [
+        6.061629,
+        7.277827
+      ],
+      "label": "forest_08",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "city_08",
+      "position": [
+        2.486448,
+        6.419253
+      ],
+      "label": "city_08",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    }
+  ],
+  "evaluation": {
+    "transition_edges": []
+  },
+  "demo": {
+    "world_grid": [
+      9,
+      9
+    ],
+    "anchor_count": 81,
+    "layout_seed": 20261112,
+    "position_sampling": "uniform continuous x/y in [0.25,8.75], minimum pairwise distance 0.55 grid units",
+    "semantic_assignment": "nine types, exactly nine anchors per type, shuffled with layout seed",
+    "sigma_reason": "Reduced from 80 to 24 for the substantially denser anchor layout; qualitative demo only"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "grid3_case01/map2world_stage1": {
+    "status": "complete",
+    "started_unix": 1794896083.8361003,
+    "finished_unix": 1794896083.8374276,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case01/map2world_stage1"
+  },
+  "grid3_case01/trellisworld_reproduction": {
+    "status": "complete",
+    "started_unix": 1794896083.8375318,
+    "finished_unix": 1794896083.8380227,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case01/trellisworld_reproduction"
+  },
+  "grid3_case01/anchorworld_ob": {
+    "status": "complete",
+    "started_unix": 1794896083.8381004,
+    "finished_unix": 1794896083.8386312,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case01/anchorworld_ob"
+  },
+  "grid3_case01/syncity": {
+    "status": "complete",
+    "started_unix": 1794896083.8393426,
+    "finished_unix": 1794896217.095722,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case01/syncity"
+  },
+  "grid3_case10/map2world_stage1": {
+    "status": "complete",
+    "started_unix": 1794896217.0959215,
+    "finished_unix": 1794896217.0973082,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case10/map2world_stage1"
+  },
+  "grid3_case10/trellisworld_reproduction": {
+    "status": "complete",
+    "started_unix": 1794896217.0974228,
+    "finished_unix": 1794896217.0980685,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case10/trellisworld_reproduction"
+  },
+  "grid3_case10/anchorworld_ob": {
+    "status": "complete",
+    "started_unix": 1794896217.098174,
+    "finished_unix": 1794896217.0987813,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case10/anchorworld_ob"
+  },
+  "grid3_case10/syncity": {
+    "status": "complete",
+    "started_unix": 1794896217.098881,
+    "finished_unix": 1794896341.8314166,
+    "panels": "/root/gpufree-data/AnchorWorld_Writing/Version3/AnchorWorld_CVPR2027_source/figures/figure2_subfigures/grid3_case10/syncity"
+  }
+}

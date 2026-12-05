@@ -1,0 +1,41 @@
+{
+  "source": "/root/gpufree-data/StyleMorphWorld",
+  "python": "/opt/conda/envs/smw/bin/python",
+  "git_commit": "bc9607f1fab8aaae859447210d5d2c375519298b",
+  "git_status": " M core/anchorworld/world_multidiffusion.py\n M core/ot_cond_fusion.py\n M core/spatial_ot_barycenter.py\n M tests/test_ot_cond_fusion.py\n",
+  "code_sha256": {
+    "core/anchorworld/world_multidiffusion.py": "c1723b577db2211bda19077e0f382b15ef6a2f486c77d3795a21fdca6d363d84",
+    "core/anchorworld/stage_cond.py": "9088f3677d5a693d76bbbf5a7a29c3792d323bfb9564507312fb68ab2ee68a3a",
+    "core/ot_cond_fusion.py": "058548c6f7b65135aad465686d49e3633c455c21806435e5707c9e8be7786a52",
+    "core/spatial_ot_barycenter.py": "5b11e3751b4fe5528a1c03909849b15bf4dd84b0c71eefb2bb901316400b437a",
+    "core/topo_compose.py": "25e202faf4a3e69a815ccff4d09b98b9e93b0e5fd8267ac3a38769cc39573bbd",
+    "core/topo_assemble.py": "c228c7ccdb39beddcc0fe79b760bda730315f86950a007c9c8a57d8710eea20f",
+    "core/topo_field.py": "0886664217f8016a8d78b10fdfdd286596e10969f6f62848cede5911f1bcecde",
+    "core/topo_persistence.py": "b1d5f13d2b482d2c73dcfe700c10154c887391c203725104f78111ab7890c776",
+    "pipeline/build_anchorworld.py": "2703a6dc4b2d9ea38f16506c9b4d82bf53166c11b0ee41169b889a32bde8e15f",
+    "scripts/render_tile_previews.py": "1b2c348c57bfc7baeb9b73030e366f20af96504f9a8f66c9f3de6139cd225be7",
+    "scripts/topo_continuity.py": "823974bfa93bc9e48be9ee4510986a888dbd323aefc001809ada75a9a8cfe093"
+  },
+  "platform": "Linux-5.15.0-164-generic-x86_64-with-glibc2.35",
+  "seeds": [
+    1201,
+    2302,
+    3403
+  ],
+  "anchor_semantics": [
+    "city",
+    "forest",
+    "fields",
+    "industrial"
+  ],
+  "excluded_anchor_semantics": [
+    "snow",
+    "desert",
+    "dunes",
+    "sand_flat"
+  ],
+  "topo_runs": 46,
+  "scale_manifest_rows": 21,
+  "scale_unique_runs": 18,
+  "gpu": "NVIDIA GeForce RTX 4090, 580.126.09, 24564 MiB"
+}

@@ -1,0 +1,122 @@
+{
+  "grid": {
+    "w": 3,
+    "h": 3
+  },
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 40.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "one_hot_at_anchors": false,
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "max_tries": 8,
+      "max_thick_frac": 0.25,
+      "screen_steps": 12,
+      "thick_thresh": 24.0
+    },
+    "thin_ground": {
+      "min_weight": 0.4,
+      "max_span": 16,
+      "keep_band": 10,
+      "anchor_ids": []
+    },
+    "ground_align": {
+      "percentile": 15,
+      "smooth": 1,
+      "interpolation": "bilinear"
+    },
+    "drop_underside": true,
+    "ot_method": "hungarian",
+    "slat_coord_noise": true,
+    "audit_stage_noise": true,
+    "condition_norm_restore": false,
+    "seed": 8538,
+    "cond_fusion": "blend_center",
+    "ss_cond_fusion": "blend_center",
+    "slat_cond_fusion": "blend_center"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  },
+  "name": "aw_exp_grid3_case11_bb_seed8538",
+  "anchors": [
+    {
+      "id": "forest",
+      "position": [
+        0,
+        0
+      ],
+      "label": "forest",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "city",
+      "position": [
+        2,
+        0
+      ],
+      "label": "city",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "industrial",
+      "position": [
+        0,
+        2
+      ],
+      "label": "industrial",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "fields",
+      "position": [
+        2,
+        2
+      ],
+      "label": "fields",
+      "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+    }
+  ],
+  "evaluation": {
+    "transition_edges": [
+      [
+        "forest",
+        "city"
+      ],
+      [
+        "forest",
+        "industrial"
+      ],
+      [
+        "city",
+        "fields"
+      ],
+      [
+        "industrial",
+        "fields"
+      ]
+    ]
+  }
+}

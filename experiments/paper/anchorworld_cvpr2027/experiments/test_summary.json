@@ -1,0 +1,9 @@
+{
+  "command": "cd /root/gpufree-data/StyleMorphWorld && /opt/conda/envs/smw/bin/python -m pytest -q tests/",
+  "result": "passed",
+  "passed": 558,
+  "failed": 0,
+  "warnings": 1,
+  "elapsed_s": 99.75,
+  "warning": "tests/test_surface_channel.py::test_surface_empty_env_still_places: RuntimeWarning in core/topo_compose.py:1803; unrelated existing topo edge-case warning"
+}

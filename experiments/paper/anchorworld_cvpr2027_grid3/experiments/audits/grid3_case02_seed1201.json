@@ -1,0 +1,339 @@
+{
+  "case_id": "grid3_case02",
+  "seed": 1201,
+  "methods": {
+    "bb": {
+      "run": "aw_exp_grid3_case02_bb_seed1201",
+      "ss_noise_sha256": "efd66c539c188bba0f357c385fd513306f32d07776e9f6048b9950ee5a9ed573",
+      "slat_field_sha256": "5a8f590865963a9a8f4945ce7f8fa3d2e985d679ac12317a7368c11e5aa35d03",
+      "stage_plan": {
+        "ss_cond_fusion": "blend_center",
+        "slat_cond_fusion": "blend_center",
+        "norm_ss": false,
+        "norm_slat": false,
+        "norm_stage": "none",
+        "legacy": false,
+        "slat_coord_noise": true,
+        "sigma_planar": 0.625,
+        "window_center_weights": [
+          {
+            "grid_index": [
+              0,
+              0
+            ],
+            "weights": [
+              0.9282424577362486,
+              0.07175754226375133
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              0
+            ],
+            "weights": [
+              0.7824497764231125,
+              0.2175502235768875
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              0
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              0,
+              1
+            ],
+            "weights": [
+              0.7824497764231125,
+              0.2175502235768875
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              1
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              1
+            ],
+            "weights": [
+              0.2175502235768875,
+              0.7824497764231125
+            ]
+          },
+          {
+            "grid_index": [
+              0,
+              2
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              2
+            ],
+            "weights": [
+              0.2175502235768875,
+              0.7824497764231125
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              2
+            ],
+            "weights": [
+              0.07175754226375133,
+              0.9282424577362486
+            ]
+          }
+        ]
+      },
+      "num_gaussians": 6709144,
+      "decode_mode": "latent_multidiffusion_logit_blend_overlap_decode"
+    },
+    "linear_b": {
+      "run": "aw_exp_grid3_case02_linear_b_seed1201",
+      "ss_noise_sha256": "efd66c539c188bba0f357c385fd513306f32d07776e9f6048b9950ee5a9ed573",
+      "slat_field_sha256": "5a8f590865963a9a8f4945ce7f8fa3d2e985d679ac12317a7368c11e5aa35d03",
+      "stage_plan": {
+        "ss_cond_fusion": "token_linear",
+        "slat_cond_fusion": "blend_center",
+        "norm_ss": false,
+        "norm_slat": false,
+        "norm_stage": "none",
+        "legacy": false,
+        "slat_coord_noise": true,
+        "sigma_planar": 0.625,
+        "window_center_weights": [
+          {
+            "grid_index": [
+              0,
+              0
+            ],
+            "weights": [
+              0.9282424577362486,
+              0.07175754226375133
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              0
+            ],
+            "weights": [
+              0.7824497764231125,
+              0.2175502235768875
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              0
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              0,
+              1
+            ],
+            "weights": [
+              0.7824497764231125,
+              0.2175502235768875
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              1
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              1
+            ],
+            "weights": [
+              0.2175502235768875,
+              0.7824497764231125
+            ]
+          },
+          {
+            "grid_index": [
+              0,
+              2
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              2
+            ],
+            "weights": [
+              0.2175502235768875,
+              0.7824497764231125
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              2
+            ],
+            "weights": [
+              0.07175754226375133,
+              0.9282424577362486
+            ]
+          }
+        ]
+      },
+      "num_gaussians": 5359986,
+      "decode_mode": "latent_multidiffusion_logit_blend_overlap_decode"
+    },
+    "ob": {
+      "run": "aw_exp_grid3_case02_ob_seed1201",
+      "ss_noise_sha256": "efd66c539c188bba0f357c385fd513306f32d07776e9f6048b9950ee5a9ed573",
+      "slat_field_sha256": "5a8f590865963a9a8f4945ce7f8fa3d2e985d679ac12317a7368c11e5aa35d03",
+      "stage_plan": {
+        "ss_cond_fusion": "ot",
+        "slat_cond_fusion": "blend_center",
+        "norm_ss": false,
+        "norm_slat": false,
+        "norm_stage": "none",
+        "legacy": false,
+        "slat_coord_noise": true,
+        "sigma_planar": 0.625,
+        "window_center_weights": [
+          {
+            "grid_index": [
+              0,
+              0
+            ],
+            "weights": [
+              0.9282424577362486,
+              0.07175754226375133
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              0
+            ],
+            "weights": [
+              0.7824497764231125,
+              0.2175502235768875
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              0
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              0,
+              1
+            ],
+            "weights": [
+              0.7824497764231125,
+              0.2175502235768875
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              1
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              1
+            ],
+            "weights": [
+              0.2175502235768875,
+              0.7824497764231125
+            ]
+          },
+          {
+            "grid_index": [
+              0,
+              2
+            ],
+            "weights": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "grid_index": [
+              1,
+              2
+            ],
+            "weights": [
+              0.2175502235768875,
+              0.7824497764231125
+            ]
+          },
+          {
+            "grid_index": [
+              2,
+              2
+            ],
+            "weights": [
+              0.07175754226375133,
+              0.9282424577362486
+            ]
+          }
+        ]
+      },
+      "num_gaussians": 5355310,
+      "decode_mode": "latent_multidiffusion_logit_blend_overlap_decode"
+    }
+  },
+  "top_level_matched": true,
+  "morphing_matched": true,
+  "same_ss_noise": true,
+  "same_slat_noise_field": true,
+  "decoder_matched": true,
+  "ok": true
+}

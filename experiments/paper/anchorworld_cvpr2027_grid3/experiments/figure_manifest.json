@@ -1,0 +1,86 @@
+{
+  "gallery": [
+    "grid3_case01",
+    "grid3_case02",
+    "grid3_case03",
+    "grid3_case04",
+    "grid3_case05",
+    "grid3_case06",
+    "grid3_case07",
+    "grid3_case08",
+    "grid3_case09",
+    "grid3_case10",
+    "grid3_case11",
+    "grid3_case12"
+  ],
+  "comparison": [
+    "grid3_case01",
+    "grid3_case04",
+    "grid3_case07",
+    "grid3_case10"
+  ],
+  "selection": "All 12 cases for gallery; cases 01, 04, 07, 10 predeclared for method comparison; no quality-based selection",
+  "seed": 1201,
+  "images": [
+    {
+      "case_id": "grid3_case01",
+      "seed": 1201,
+      "method": "bb"
+    },
+    {
+      "case_id": "grid3_case01",
+      "seed": 1201,
+      "method": "linear_b"
+    },
+    {
+      "case_id": "grid3_case01",
+      "seed": 1201,
+      "method": "ob"
+    },
+    {
+      "case_id": "grid3_case04",
+      "seed": 1201,
+      "method": "bb"
+    },
+    {
+      "case_id": "grid3_case04",
+      "seed": 1201,
+      "method": "linear_b"
+    },
+    {
+      "case_id": "grid3_case04",
+      "seed": 1201,
+      "method": "ob"
+    },
+    {
+      "case_id": "grid3_case07",
+      "seed": 1201,
+      "method": "bb"
+    },
+    {
+      "case_id": "grid3_case07",
+      "seed": 1201,
+      "method": "linear_b"
+    },
+    {
+      "case_id": "grid3_case07",
+      "seed": 1201,
+      "method": "ob"
+    },
+    {
+      "case_id": "grid3_case10",
+      "seed": 1201,
+      "method": "bb"
+    },
+    {
+      "case_id": "grid3_case10",
+      "seed": 1201,
+      "method": "linear_b"
+    },
+    {
+      "case_id": "grid3_case10",
+      "seed": 1201,
+      "method": "ob"
+    }
+  ]
+}

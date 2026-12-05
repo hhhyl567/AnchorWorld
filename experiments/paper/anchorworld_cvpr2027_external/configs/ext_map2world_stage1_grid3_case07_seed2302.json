@@ -1,0 +1,51 @@
+{
+  "name": "ext_map2world_stage1_grid3_case07_seed2302",
+  "case_id": "grid3_case07",
+  "seed": 2302,
+  "method": "map2world_stage1",
+  "chunks": [
+    3,
+    3,
+    1
+  ],
+  "anchors": [
+    {
+      "id": "city",
+      "position": [
+        0,
+        0
+      ],
+      "label": "city",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "forest",
+      "position": [
+        2,
+        0
+      ],
+      "label": "forest",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "fields",
+      "position": [
+        0,
+        2
+      ],
+      "label": "fields",
+      "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+    }
+  ],
+  "conversion": {
+    "rule": "nearest anchor in 3x3 planar tile coordinates; ties use original anchor order",
+    "continuous_anchor_weights": false,
+    "segment_map": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/assets/segmaps/grid3_case07.png",
+    "prompt_grid": null,
+    "coordinate_system": "native right-handed Z-up; converted to Y-up only for unified rendering"
+  },
+  "run": {
+    "scale_level": 2,
+    "no_preset_noise": true
+  }
+}

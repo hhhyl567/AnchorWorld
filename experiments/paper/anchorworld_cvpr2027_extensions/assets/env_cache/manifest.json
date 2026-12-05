@@ -1,0 +1,18 @@
+{
+  "coordinate_frame": "canonical_real_world_without_border_margin",
+  "border_padding_applied_on_load": true,
+  "files": {
+    "world_coords_seed1201.pt": {
+      "source_run": "topo_component_road_full_seed1201",
+      "sha256": "535cace6d5acd5c5603d87dcb003105a48190bc66a9880fd395c52ba58deda02"
+    },
+    "world_coords_seed2302.pt": {
+      "source_run": "topo_component_road_full_seed2302",
+      "sha256": "11a915140567a6c9934bf4e3bdf8fdf2bd498b1a2ac6a411c0e8eba63d003d18"
+    },
+    "world_coords_seed3403.pt": {
+      "source_run": "topo_component_road_full_seed3403",
+      "sha256": "998808d525b9e4711431a54dfb4d39d0f8d04f50ee7aa0f1838967d15cc27de8"
+    }
+  }
+}

@@ -1,0 +1,2878 @@
+{
+  "ext_trellisworld_reproduction_grid3_case01_seed1201": {
+    "status": "complete",
+    "start_unix": 1794716349.3664281,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case01_seed1201",
+    "elapsed_s": 188.53341376408935,
+    "peak_gpu_memory_used_mb_sampled": 4493.0,
+    "render_s": 9.589235393330455,
+    "returncode": 0,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1047392322
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 12.79900379292667,
+    "coordinate_recovery_end_unix": 1794797180.7952821,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case01_seed1201": {
+    "status": "complete",
+    "start_unix": 1794721331.1818745,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case01_seed1201",
+    "returncode": 0,
+    "elapsed_s": 964.0007973326146,
+    "peak_gpu_memory_used_mb_sampled": 21841.0,
+    "end_unix": 1794722664.3076198,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 996528594
+    },
+    "generation_returncode_before_recovery": 1,
+    "viewer_conversion_recovery_s": 21.799,
+    "coordinate_normalization": "uniform scale 3 from native unit world to matched 3x3 world",
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 37.263954172842205,
+    "coordinate_recovery_end_unix": 1794797011.7760532,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case01_seed2302": {
+    "status": "complete",
+    "start_unix": 1794722707.2091982,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case01_seed2302",
+    "elapsed_s": 225.46840418688953,
+    "peak_gpu_memory_used_mb_sampled": 11525.0,
+    "render_s": 19.370019466616213,
+    "returncode": 0,
+    "end_unix": 1794723007.0020268,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1188253506
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 12.143670802935958,
+    "coordinate_recovery_end_unix": 1794797311.8607159,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case01_seed3403": {
+    "status": "complete",
+    "start_unix": 1794723007.0026908,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case01_seed3403",
+    "elapsed_s": 228.9907755618915,
+    "peak_gpu_memory_used_mb_sampled": 11145.0,
+    "render_s": 17.131168094463646,
+    "returncode": 0,
+    "end_unix": 1794723305.8463194,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1144637762
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 4.829123185947537,
+    "coordinate_recovery_end_unix": 1794797353.541754,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case02_seed1201": {
+    "status": "complete",
+    "start_unix": 1794723305.8469982,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case02_seed1201",
+    "elapsed_s": 188.9946512868628,
+    "peak_gpu_memory_used_mb_sampled": 10937.0,
+    "render_s": 20.313905986957252,
+    "returncode": 0,
+    "end_unix": 1794723549.2174098,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 726175554
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 2.764518292620778,
+    "coordinate_recovery_end_unix": 1794797387.7761393,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case02_seed2302": {
+    "status": "complete",
+    "start_unix": 1794723549.2200985,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case02_seed2302",
+    "elapsed_s": 197.8045675875619,
+    "peak_gpu_memory_used_mb_sampled": 11099.0,
+    "render_s": 20.416392461396754,
+    "returncode": 0,
+    "end_unix": 1794723812.6266577,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 825288002
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 3.9479018403217196,
+    "coordinate_recovery_end_unix": 1794797432.8697636,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case02_seed3403": {
+    "status": "complete",
+    "start_unix": 1794723812.6277783,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case02_seed3403",
+    "elapsed_s": 218.7923234505579,
+    "peak_gpu_memory_used_mb_sampled": 12967.0,
+    "render_s": 20.26551732979715,
+    "returncode": 0,
+    "end_unix": 1794724102.088147,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 791551298
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_decode_s": 3.4766497807577252,
+    "coordinate_recovery_end_unix": 1794797477.1111867,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case03_seed1201": {
+    "status": "complete",
+    "start_unix": 1794724102.091282,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case03_seed1201",
+    "elapsed_s": 186.33117782045156,
+    "peak_gpu_memory_used_mb_sampled": 11023.0,
+    "render_s": 21.393977923318744,
+    "returncode": 0,
+    "end_unix": 1794724352.611327,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 643082818
+    },
+    "coordinate_recovery_native_sha_match": false,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 12.802052992396057,
+    "coordinate_recovery_end_unix": 1794797924.2931688,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case03_seed2302": {
+    "status": "complete",
+    "start_unix": 1794724352.612728,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case03_seed2302",
+    "elapsed_s": 191.60586814954877,
+    "peak_gpu_memory_used_mb_sampled": 11175.0,
+    "render_s": 19.24416699912399,
+    "returncode": 0,
+    "end_unix": 1794724610.85829,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 727224386
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.2023761104792356,
+    "coordinate_recovery_end_unix": 1794797959.591868,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case03_seed3403": {
+    "status": "complete",
+    "start_unix": 1794724610.8601007,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case03_seed3403",
+    "elapsed_s": 199.58084368146956,
+    "peak_gpu_memory_used_mb_sampled": 11551.0,
+    "render_s": 20.429757809266448,
+    "returncode": 0,
+    "end_unix": 1794724876.907876,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 712109890
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.588389750570059,
+    "coordinate_recovery_end_unix": 1794797990.6217353,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case04_seed1201": {
+    "status": "complete",
+    "start_unix": 1794724876.910038,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case04_seed1201",
+    "elapsed_s": 194.86358496267349,
+    "peak_gpu_memory_used_mb_sampled": 11467.0,
+    "render_s": 19.189484862610698,
+    "returncode": 0,
+    "end_unix": 1794725142.1032836,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 832521026
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.997035807929933,
+    "coordinate_recovery_end_unix": 1794798023.954106,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case04_seed2302": {
+    "status": "complete",
+    "start_unix": 1794725142.1042278,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case04_seed2302",
+    "elapsed_s": 209.98353970516473,
+    "peak_gpu_memory_used_mb_sampled": 12225.0,
+    "render_s": 21.61649859044701,
+    "returncode": 0,
+    "end_unix": 1794725429.51159,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1053089090
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 4.003910960629582,
+    "coordinate_recovery_end_unix": 1794798061.4211884,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case04_seed3403": {
+    "status": "complete",
+    "start_unix": 1794725429.5141964,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case04_seed3403",
+    "elapsed_s": 202.03690245561302,
+    "peak_gpu_memory_used_mb_sampled": 12263.0,
+    "render_s": 19.427694321610034,
+    "returncode": 0,
+    "end_unix": 1794725701.0113022,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 874252354
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.1091120401397347,
+    "coordinate_recovery_end_unix": 1794798099.3422148,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case05_seed1201": {
+    "status": "complete",
+    "start_unix": 1794725701.012547,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case05_seed1201",
+    "elapsed_s": 196.9215427422896,
+    "peak_gpu_memory_used_mb_sampled": 11313.0,
+    "render_s": 19.416827090084553,
+    "returncode": 0,
+    "end_unix": 1794725962.8688793,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 728125250
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.1077372217550874,
+    "coordinate_recovery_end_unix": 1794798143.3334236,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case05_seed2302": {
+    "status": "complete",
+    "start_unix": 1794725962.8697119,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case05_seed2302",
+    "elapsed_s": 223.5293823564425,
+    "peak_gpu_memory_used_mb_sampled": 13647.0,
+    "render_s": 19.20975188910961,
+    "returncode": 0,
+    "end_unix": 1794726258.6274927,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 887099458
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 4.035216270945966,
+    "coordinate_recovery_end_unix": 1794798198.7589312,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case05_seed3403": {
+    "status": "complete",
+    "start_unix": 1794726258.6288166,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case05_seed3403",
+    "elapsed_s": 196.05480755865574,
+    "peak_gpu_memory_used_mb_sampled": 12355.0,
+    "render_s": 18.1762170009315,
+    "returncode": 0,
+    "end_unix": 1794726523.0236588,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 801530434
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.1341580133885145,
+    "coordinate_recovery_end_unix": 1794798241.904448,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case06_seed1201": {
+    "status": "complete",
+    "start_unix": 1794726523.025843,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case06_seed1201",
+    "elapsed_s": 168.48587802425027,
+    "peak_gpu_memory_used_mb_sampled": 9991.0,
+    "render_s": 17.463507564738393,
+    "returncode": 0,
+    "end_unix": 1794726743.6075315,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 314820162
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 1.1421362338587642,
+    "coordinate_recovery_end_unix": 1794798264.533543,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case06_seed2302": {
+    "status": "complete",
+    "start_unix": 1794726743.6110494,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case06_seed2302",
+    "elapsed_s": 169.632517805323,
+    "peak_gpu_memory_used_mb_sampled": 10871.0,
+    "render_s": 15.952859067358077,
+    "returncode": 0,
+    "end_unix": 1794726965.6375508,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 387576898
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 1.4615145390853286,
+    "coordinate_recovery_end_unix": 1794798288.2104266,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case06_seed3403": {
+    "status": "complete",
+    "start_unix": 1794726965.6394088,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case06_seed3403",
+    "elapsed_s": 167.3992903754115,
+    "peak_gpu_memory_used_mb_sampled": 10249.0,
+    "render_s": 17.290126531384885,
+    "returncode": 0,
+    "end_unix": 1794727188.1691039,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 357448002
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 1.1274538664147258,
+    "coordinate_recovery_end_unix": 1794798309.0417323,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case07_seed1201": {
+    "status": "complete",
+    "start_unix": 1794727188.171353,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case07_seed1201",
+    "elapsed_s": 207.92810246907175,
+    "peak_gpu_memory_used_mb_sampled": 13299.0,
+    "render_s": 19.199149465188384,
+    "returncode": 0,
+    "end_unix": 1794727468.8210266,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 969913666
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.6987814428284764,
+    "coordinate_recovery_end_unix": 1794798344.1174235,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case07_seed2302": {
+    "status": "complete",
+    "start_unix": 1794727468.8258958,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case07_seed2302",
+    "elapsed_s": 220.5191986253485,
+    "peak_gpu_memory_used_mb_sampled": 14015.0,
+    "render_s": 12.830918994732201,
+    "returncode": 0,
+    "end_unix": 1794727751.1992805,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1108955714
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.8287976095452905,
+    "coordinate_recovery_end_unix": 1794798387.3875682,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case07_seed3403": {
+    "status": "complete",
+    "start_unix": 1794727751.200289,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case07_seed3403",
+    "elapsed_s": 227.15801973082125,
+    "peak_gpu_memory_used_mb_sampled": 11173.0,
+    "render_s": 19.16137103177607,
+    "returncode": 0,
+    "end_unix": 1794728048.7704976,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1025697602
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 4.385663847438991,
+    "coordinate_recovery_end_unix": 1794798439.9000137,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case08_seed1201": {
+    "status": "complete",
+    "start_unix": 1794728048.7734149,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case08_seed1201",
+    "elapsed_s": 198.4560450585559,
+    "peak_gpu_memory_used_mb_sampled": 13639.0,
+    "render_s": 17.061966832727194,
+    "returncode": 0,
+    "end_unix": 1794728312.9942582,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 865748546
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.525047680363059,
+    "coordinate_recovery_end_unix": 1794798507.312034,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case08_seed2302": {
+    "status": "complete",
+    "start_unix": 1794728312.9959278,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case08_seed2302",
+    "elapsed_s": 199.19744570553303,
+    "peak_gpu_memory_used_mb_sampled": 11615.0,
+    "render_s": 16.965796447359025,
+    "returncode": 0,
+    "end_unix": 1794728574.6633852,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 886603330
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.526705370284617,
+    "coordinate_recovery_end_unix": 1794798551.498707,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case08_seed3403": {
+    "status": "complete",
+    "start_unix": 1794728574.6651714,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case08_seed3403",
+    "elapsed_s": 203.5216757580638,
+    "peak_gpu_memory_used_mb_sampled": 11429.0,
+    "render_s": 15.026265635155141,
+    "returncode": 0,
+    "end_unix": 1794728836.804215,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 881689922
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.117817860096693,
+    "coordinate_recovery_end_unix": 1794798586.2681208,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case09_seed1201": {
+    "status": "complete",
+    "start_unix": 1794728836.805223,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case09_seed1201",
+    "elapsed_s": 177.59824816137552,
+    "peak_gpu_memory_used_mb_sampled": 11247.0,
+    "render_s": 13.949689133092761,
+    "returncode": 0,
+    "end_unix": 1794729066.9816518,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 591642178
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 1.9792704125866294,
+    "coordinate_recovery_end_unix": 1794798612.408902,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case09_seed2302": {
+    "status": "complete",
+    "start_unix": 1794729066.9830701,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case09_seed2302",
+    "elapsed_s": 191.08363438211381,
+    "peak_gpu_memory_used_mb_sampled": 10991.0,
+    "render_s": 13.861538091674447,
+    "returncode": 0,
+    "end_unix": 1794729313.0572004,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 754058818
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.5579476477578282,
+    "coordinate_recovery_end_unix": 1794798642.1958673,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case09_seed3403": {
+    "status": "complete",
+    "start_unix": 1794729313.0602744,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case09_seed3403",
+    "elapsed_s": 190.75912021566182,
+    "peak_gpu_memory_used_mb_sampled": 11079.0,
+    "render_s": 14.115566723048687,
+    "returncode": 0,
+    "end_unix": 1794729557.6546433,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 703257922
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.1843773862347007,
+    "coordinate_recovery_end_unix": 1794798693.575521,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case10_seed1201": {
+    "status": "complete",
+    "start_unix": 1794729557.6571867,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case10_seed1201",
+    "elapsed_s": 192.19555338844657,
+    "peak_gpu_memory_used_mb_sampled": 13607.0,
+    "render_s": 15.023854434490204,
+    "returncode": 0,
+    "end_unix": 1794729807.4474149,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 815365442
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.3129439828917384,
+    "coordinate_recovery_end_unix": 1794798743.470933,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case10_seed2302": {
+    "status": "complete",
+    "start_unix": 1794729807.4495795,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case10_seed2302",
+    "elapsed_s": 235.84983451012522,
+    "peak_gpu_memory_used_mb_sampled": 20149.0,
+    "render_s": 15.963350858539343,
+    "returncode": 0,
+    "end_unix": 1794730103.5752573,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 919356482
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.88196253310889,
+    "coordinate_recovery_end_unix": 1794798803.6075764,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case10_seed3403": {
+    "status": "complete",
+    "start_unix": 1794730103.5783014,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case10_seed3403",
+    "elapsed_s": 197.2932117190212,
+    "peak_gpu_memory_used_mb_sampled": 11183.0,
+    "render_s": 13.783967381343246,
+    "returncode": 0,
+    "end_unix": 1794730358.7105794,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 887060290
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.4864773424342275,
+    "coordinate_recovery_end_unix": 1794798841.037057,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case11_seed1201": {
+    "status": "complete",
+    "start_unix": 1794730358.7123225,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case11_seed1201",
+    "elapsed_s": 190.6850216863677,
+    "peak_gpu_memory_used_mb_sampled": 12285.0,
+    "render_s": 13.824243651703,
+    "returncode": 0,
+    "end_unix": 1794730603.5329618,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 811957826
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.685681358911097,
+    "coordinate_recovery_end_unix": 1794798873.859407,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case11_seed2302": {
+    "status": "complete",
+    "start_unix": 1794730603.53437,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case11_seed2302",
+    "elapsed_s": 199.06133924704045,
+    "peak_gpu_memory_used_mb_sampled": 11205.0,
+    "render_s": 15.000406802631915,
+    "returncode": 0,
+    "end_unix": 1794730862.661733,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 944145474
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 3.1473104748874903,
+    "coordinate_recovery_end_unix": 1794798908.1071396,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case11_seed3403": {
+    "status": "complete",
+    "start_unix": 1794730862.6655674,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case11_seed3403",
+    "elapsed_s": 182.76532513368875,
+    "peak_gpu_memory_used_mb_sampled": 11583.0,
+    "render_s": 12.79930220823735,
+    "returncode": 0,
+    "end_unix": 1794731096.2427247,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 699066946
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.4392762314528227,
+    "coordinate_recovery_end_unix": 1794798951.7364423,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case12_seed1201": {
+    "status": "complete",
+    "start_unix": 1794731096.2443254,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case12_seed1201",
+    "elapsed_s": 170.88511295057833,
+    "peak_gpu_memory_used_mb_sampled": 11159.0,
+    "render_s": 14.029535386711359,
+    "returncode": 0,
+    "end_unix": 1794731316.5910683,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 583255874
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.0784526225179434,
+    "coordinate_recovery_end_unix": 1794799003.147031,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case12_seed2302": {
+    "status": "complete",
+    "start_unix": 1794731316.5923185,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case12_seed2302",
+    "elapsed_s": 175.55875944998115,
+    "peak_gpu_memory_used_mb_sampled": 12133.0,
+    "render_s": 13.999291320331395,
+    "returncode": 0,
+    "end_unix": 1794731545.5169203,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 647225922
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.813010200858116,
+    "coordinate_recovery_end_unix": 1794799059.4232075,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_trellisworld_reproduction_grid3_case12_seed3403": {
+    "status": "complete",
+    "start_unix": 1794731545.518202,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_trellisworld_reproduction_grid3_case12_seed3403",
+    "elapsed_s": 182.30754043441266,
+    "peak_gpu_memory_used_mb_sampled": 11361.0,
+    "render_s": 14.933691313490272,
+    "returncode": 0,
+    "end_unix": 1794731783.0376165,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 703867202
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 2.695336173288524,
+    "coordinate_recovery_end_unix": 1794799095.7977884,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case01_seed2302": {
+    "status": "complete",
+    "start_unix": 1794731783.108146,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case01_seed2302",
+    "returncode": 0,
+    "elapsed_s": 949.5807874761522,
+    "peak_gpu_memory_used_mb_sampled": 23770.0,
+    "viewer_conversion_recovery_s": 16.510051289573312,
+    "generation_returncode_before_recovery": 1,
+    "end_unix": 1794732861.0079484,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1080894018
+    },
+    "coordinate_normalization": "uniform scale 3 from native unit world to matched 3x3 world",
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 28.712414286099374,
+    "coordinate_recovery_end_unix": 1794799175.2947435,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case01_seed3403": {
+    "status": "complete",
+    "start_unix": 1794732891.9966123,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case01_seed3403",
+    "elapsed_s": 1025.7364544272423,
+    "peak_gpu_memory_used_mb_sampled": 21883.0,
+    "render_s": 17.131513006985188,
+    "returncode": 0,
+    "end_unix": 1794733969.4332592,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 977504914
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 18.86953207012266,
+    "coordinate_recovery_end_unix": 1794799236.26498,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case02_seed1201": {
+    "status": "complete",
+    "start_unix": 1794733969.4793348,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case02_seed1201",
+    "elapsed_s": 958.4724865676835,
+    "peak_gpu_memory_used_mb_sampled": 21883.0,
+    "render_s": 15.338108751922846,
+    "returncode": 0,
+    "end_unix": 1794734978.91531,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 857101802
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 18.988461901433766,
+    "coordinate_recovery_end_unix": 1794799290.5695672,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case02_seed2302": {
+    "status": "complete",
+    "start_unix": 1794734978.920522,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case02_seed2302",
+    "elapsed_s": 896.7783270906657,
+    "peak_gpu_memory_used_mb_sampled": 20419.0,
+    "render_s": 13.740743171423674,
+    "returncode": 0,
+    "end_unix": 1794735931.8418288,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 837969866
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 17.91999990027398,
+    "coordinate_recovery_end_unix": 1794799336.6469045,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case02_seed3403": {
+    "status": "complete",
+    "start_unix": 1794735931.84369,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case02_seed3403",
+    "elapsed_s": 924.1229035202414,
+    "peak_gpu_memory_used_mb_sampled": 20505.0,
+    "render_s": 16.08839695714414,
+    "returncode": 0,
+    "end_unix": 1794736912.3444743,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 833149210
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 16.89867155533284,
+    "coordinate_recovery_end_unix": 1794799381.8126025,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case03_seed1201": {
+    "status": "complete",
+    "start_unix": 1794736912.3464208,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case03_seed1201",
+    "elapsed_s": 832.0489368829876,
+    "peak_gpu_memory_used_mb_sampled": 20505.0,
+    "render_s": 24.332946779206395,
+    "returncode": 0,
+    "end_unix": 1794737811.4121091,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 656992354
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 11.467739280313253,
+    "coordinate_recovery_end_unix": 1794799418.52504,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case03_seed2302": {
+    "status": "complete",
+    "start_unix": 1794737811.414944,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case03_seed2302",
+    "elapsed_s": 846.9090916477144,
+    "peak_gpu_memory_used_mb_sampled": 20653.0,
+    "render_s": 15.228418833576143,
+    "returncode": 0,
+    "end_unix": 1794738710.668312,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 652646066
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 11.310049065388739,
+    "coordinate_recovery_end_unix": 1794799464.9125588,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case03_seed3403": {
+    "status": "complete",
+    "start_unix": 1794738710.67113,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case03_seed3403",
+    "elapsed_s": 830.2747054779902,
+    "peak_gpu_memory_used_mb_sampled": 20565.0,
+    "render_s": 19.452180351130664,
+    "returncode": 0,
+    "end_unix": 1794739594.4998105,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 646142546
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 13.63268103916198,
+    "coordinate_recovery_end_unix": 1794799507.0207338,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case04_seed1201": {
+    "status": "complete",
+    "start_unix": 1794739594.502301,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case04_seed1201",
+    "elapsed_s": 921.5450932206586,
+    "peak_gpu_memory_used_mb_sampled": 22115.0,
+    "render_s": 19.16245293430984,
+    "returncode": 0,
+    "end_unix": 1794740573.181591,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 888074442
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 19.31208281032741,
+    "coordinate_recovery_end_unix": 1794799559.1415617,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case04_seed2302": {
+    "status": "complete",
+    "start_unix": 1794740573.1846185,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case04_seed2302",
+    "elapsed_s": 954.535536124371,
+    "peak_gpu_memory_used_mb_sampled": 22217.0,
+    "render_s": 16.304655333980918,
+    "returncode": 0,
+    "end_unix": 1794741586.8681402,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 939860114
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 19.626112862490118,
+    "coordinate_recovery_end_unix": 1794799611.3471932,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case04_seed3403": {
+    "status": "complete",
+    "start_unix": 1794741586.870344,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case04_seed3403",
+    "elapsed_s": 924.2181302858517,
+    "peak_gpu_memory_used_mb_sampled": 21321.0,
+    "render_s": 10.701153118163347,
+    "returncode": 0,
+    "end_unix": 1794742559.561532,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 920073474
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 17.905986646190286,
+    "coordinate_recovery_end_unix": 1794799661.8221395,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case05_seed1201": {
+    "status": "complete",
+    "start_unix": 1794742559.5630136,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case05_seed1201",
+    "elapsed_s": 874.7726138234138,
+    "peak_gpu_memory_used_mb_sampled": 20641.0,
+    "render_s": 10.644172902218997,
+    "returncode": 0,
+    "end_unix": 1794743479.5981212,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 731029258
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 13.087328967638314,
+    "coordinate_recovery_end_unix": 1794799700.5562167,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case05_seed2302": {
+    "status": "complete",
+    "start_unix": 1794743479.5995586,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case05_seed2302",
+    "elapsed_s": 871.5697487294674,
+    "peak_gpu_memory_used_mb_sampled": 20653.0,
+    "render_s": 17.05505391675979,
+    "returncode": 0,
+    "end_unix": 1794744407.2288854,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 778792186
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 14.373403741978109,
+    "coordinate_recovery_end_unix": 1794799804.3407905,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case05_seed3403": {
+    "status": "complete",
+    "start_unix": 1794744407.230937,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case05_seed3403",
+    "elapsed_s": 871.2558474186808,
+    "peak_gpu_memory_used_mb_sampled": 24139.0,
+    "render_s": 26.745043533854187,
+    "returncode": 0,
+    "end_unix": 1794745343.220013,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 762194202
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 26.74525957647711,
+    "coordinate_recovery_end_unix": 1794799859.5923262,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case06_seed1201": {
+    "status": "complete",
+    "start_unix": 1794745343.2240028,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case06_seed1201",
+    "elapsed_s": 809.2984564322978,
+    "peak_gpu_memory_used_mb_sampled": 24283.0,
+    "render_s": 7.524834595620632,
+    "returncode": 0,
+    "end_unix": 1794746184.1488113,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 649115370
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 14.313471212051809,
+    "coordinate_recovery_end_unix": 1794799905.162416,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case06_seed2302": {
+    "status": "complete",
+    "start_unix": 1794746184.1510627,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case06_seed2302",
+    "elapsed_s": 826.2780257156119,
+    "peak_gpu_memory_used_mb_sampled": 13697.0,
+    "render_s": 7.5159442173317075,
+    "returncode": 0,
+    "end_unix": 1794747038.310942,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 728870802
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 16.068710166960955,
+    "coordinate_recovery_end_unix": 1794799949.9420898,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case06_seed3403": {
+    "status": "complete",
+    "start_unix": 1794747038.3220544,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case06_seed3403",
+    "elapsed_s": 813.4078161353245,
+    "peak_gpu_memory_used_mb_sampled": 13697.0,
+    "render_s": 7.47179507650435,
+    "returncode": 0,
+    "end_unix": 1794747880.9047773,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 777796938
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 15.749229909852147,
+    "coordinate_recovery_end_unix": 1794799993.029518,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case07_seed1201": {
+    "status": "complete",
+    "start_unix": 1794747880.9063776,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case07_seed1201",
+    "elapsed_s": 1106.021923727356,
+    "peak_gpu_memory_used_mb_sampled": 15295.0,
+    "render_s": 8.372174253687263,
+    "returncode": 0,
+    "end_unix": 1794749021.4826427,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1010354898
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 19.4258949784562,
+    "coordinate_recovery_end_unix": 1794800044.5194862,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case07_seed2302": {
+    "status": "complete",
+    "start_unix": 1794749021.4842737,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case07_seed2302",
+    "elapsed_s": 1119.0115039730445,
+    "peak_gpu_memory_used_mb_sampled": 15623.0,
+    "render_s": 8.693396929651499,
+    "returncode": 0,
+    "end_unix": 1794750175.6228926,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 1074432658
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 20.773562911897898,
+    "coordinate_recovery_end_unix": 1794800102.1977959,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case07_seed3403": {
+    "status": "complete",
+    "start_unix": 1794750175.6245246,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case07_seed3403",
+    "elapsed_s": 1050.5426411060616,
+    "peak_gpu_memory_used_mb_sampled": 14647.0,
+    "render_s": 8.651913115754724,
+    "returncode": 0,
+    "end_unix": 1794751258.8297515,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 918463778
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 23.349702556617558,
+    "coordinate_recovery_end_unix": 1794800155.9531267,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case08_seed1201": {
+    "status": "complete",
+    "start_unix": 1794751258.8315182,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case08_seed1201",
+    "elapsed_s": 986.0275985663757,
+    "peak_gpu_memory_used_mb_sampled": 13701.0,
+    "render_s": 7.585790963843465,
+    "returncode": 0,
+    "end_unix": 1794752273.9700985,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 782244546
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 17.83197563420981,
+    "coordinate_recovery_end_unix": 1794800201.3607426,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case08_seed2302": {
+    "status": "complete",
+    "start_unix": 1794752273.971826,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case08_seed2302",
+    "elapsed_s": 987.0589819056913,
+    "peak_gpu_memory_used_mb_sampled": 13815.0,
+    "render_s": 7.4007659228518605,
+    "returncode": 0,
+    "end_unix": 1794753290.9528868,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 795858418
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 17.50352988578379,
+    "coordinate_recovery_end_unix": 1794800246.121451,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case08_seed3403": {
+    "status": "complete",
+    "start_unix": 1794753290.954484,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case08_seed3403",
+    "elapsed_s": 973.2806747071445,
+    "peak_gpu_memory_used_mb_sampled": 13701.0,
+    "render_s": 7.416019260883331,
+    "returncode": 0,
+    "end_unix": 1794754292.0877926,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 733917218
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 16.58411418646574,
+    "coordinate_recovery_end_unix": 1794800290.988402,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case09_seed1201": {
+    "status": "complete",
+    "start_unix": 1794754292.0895262,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case09_seed1201",
+    "elapsed_s": 976.8341410700232,
+    "peak_gpu_memory_used_mb_sampled": 13701.0,
+    "render_s": 7.55250830668956,
+    "returncode": 0,
+    "end_unix": 1794755298.0590615,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 755799074
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 14.270706002600491,
+    "coordinate_recovery_end_unix": 1794800333.4574227,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case09_seed2302": {
+    "status": "complete",
+    "start_unix": 1794755298.0609095,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case09_seed2302",
+    "elapsed_s": 966.4303126791492,
+    "peak_gpu_memory_used_mb_sampled": 13701.0,
+    "render_s": 7.588074771687388,
+    "returncode": 0,
+    "end_unix": 1794756292.6155074,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 727416010
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 16.009134822525084,
+    "coordinate_recovery_end_unix": 1794800379.345897,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case09_seed3403": {
+    "status": "complete",
+    "start_unix": 1794756292.617232,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case09_seed3403",
+    "elapsed_s": 949.4748928723857,
+    "peak_gpu_memory_used_mb_sampled": 13701.0,
+    "render_s": 7.688289321027696,
+    "returncode": 0,
+    "end_unix": 1794757271.2880085,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 698064626
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 15.554819446988404,
+    "coordinate_recovery_end_unix": 1794800421.4926734,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case10_seed1201": {
+    "status": "complete",
+    "start_unix": 1794757271.2896287,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case10_seed1201",
+    "elapsed_s": 1227.2496796539053,
+    "peak_gpu_memory_used_mb_sampled": 13871.0,
+    "render_s": 8.594729214906693,
+    "returncode": 0,
+    "end_unix": 1794758530.4599648,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 876803850
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 20.04982150066644,
+    "coordinate_recovery_end_unix": 1794800479.7640781,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case10_seed2302": {
+    "status": "complete",
+    "start_unix": 1794758530.4616451,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case10_seed2302",
+    "elapsed_s": 1209.8013602439314,
+    "peak_gpu_memory_used_mb_sampled": 13823.0,
+    "render_s": 8.457871087826788,
+    "returncode": 0,
+    "end_unix": 1794759771.8835714,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 881823338
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 19.86715103313327,
+    "coordinate_recovery_end_unix": 1794800530.714561,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case10_seed3403": {
+    "status": "complete",
+    "start_unix": 1794759771.8854666,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case10_seed3403",
+    "elapsed_s": 1165.1309988405555,
+    "peak_gpu_memory_used_mb_sampled": 14063.0,
+    "render_s": 7.4040877018123865,
+    "returncode": 0,
+    "end_unix": 1794760966.1854308,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 812955658
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 17.812381591647863,
+    "coordinate_recovery_end_unix": 1794800576.8916728,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case11_seed1201": {
+    "status": "complete",
+    "start_unix": 1794760966.188243,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case11_seed1201",
+    "elapsed_s": 1144.7552890442312,
+    "peak_gpu_memory_used_mb_sampled": 13703.0,
+    "render_s": 7.385687036439776,
+    "returncode": 0,
+    "end_unix": 1794762139.8058941,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 775918098
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 15.466621640138328,
+    "coordinate_recovery_end_unix": 1794800619.5823812,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case11_seed2302": {
+    "status": "complete",
+    "start_unix": 1794762139.807689,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case11_seed2302",
+    "elapsed_s": 1132.4974580779672,
+    "peak_gpu_memory_used_mb_sampled": 18599.0,
+    "render_s": 7.467455442994833,
+    "returncode": 0,
+    "end_unix": 1794763300.575845,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 758752042
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 13.88336734380573,
+    "coordinate_recovery_end_unix": 1794800660.1409943,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case11_seed3403": {
+    "status": "complete",
+    "start_unix": 1794763300.5775394,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case11_seed3403",
+    "elapsed_s": 1173.1777003016323,
+    "peak_gpu_memory_used_mb_sampled": 13879.0,
+    "render_s": 7.461430138908327,
+    "returncode": 0,
+    "end_unix": 1794764502.9626656,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 803171274
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 19.86668839957565,
+    "coordinate_recovery_end_unix": 1794800719.7005565,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case12_seed1201": {
+    "status": "complete",
+    "start_unix": 1794764502.9643629,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case12_seed1201",
+    "elapsed_s": 1167.5768592078239,
+    "peak_gpu_memory_used_mb_sampled": 13925.0,
+    "render_s": 7.271525664255023,
+    "returncode": 0,
+    "end_unix": 1794765700.1493595,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 849627786
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 15.42763471417129,
+    "coordinate_recovery_end_unix": 1794800764.8798323,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case12_seed2302": {
+    "status": "complete",
+    "start_unix": 1794765700.1510642,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case12_seed2302",
+    "elapsed_s": 1237.1571850813925,
+    "peak_gpu_memory_used_mb_sampled": 14849.0,
+    "render_s": 7.410999107174575,
+    "returncode": 0,
+    "end_unix": 1794766967.3508823,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 925521498
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 16.756672863848507,
+    "coordinate_recovery_end_unix": 1794800812.8395772,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "ext_map2world_stage1_grid3_case12_seed3403": {
+    "status": "complete",
+    "start_unix": 1794766967.3526,
+    "output": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/outputs/ext_map2world_stage1_grid3_case12_seed3403",
+    "elapsed_s": 1183.0523278685287,
+    "peak_gpu_memory_used_mb_sampled": 14433.0,
+    "render_s": 7.383781438693404,
+    "returncode": 0,
+    "end_unix": 1794768181.5687451,
+    "measured_failure": false,
+    "gaussian_files_retained": false,
+    "cleanup": {
+      "removed_files": [
+        "scene_native.ply",
+        "scene_yup.ply"
+      ],
+      "removed_bytes": 888146930
+    },
+    "coordinate_recovery_native_sha_match": true,
+    "coordinate_recovery_native_count_match": true,
+    "coordinate_recovery_decode_s": 16.0414960924536,
+    "coordinate_recovery_end_unix": 1794800861.3231874,
+    "coordinate_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ]
+  }
+}

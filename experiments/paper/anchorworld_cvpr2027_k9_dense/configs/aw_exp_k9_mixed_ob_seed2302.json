@@ -1,0 +1,205 @@
+{
+  "grid": {
+    "w": 5,
+    "h": 5
+  },
+  "anchorworld": {
+    "cond_mode": "text",
+    "fusion_mode": "latent",
+    "window_size": 64,
+    "overlap_ratio": 0.5,
+    "sigma": 80.0,
+    "weight_mode": "spatial",
+    "tile_span": 1.0,
+    "prune_threshold": 0.0001,
+    "flip_y": true
+  },
+  "morphing": {
+    "sparse_structure_steps": 25,
+    "slat_steps": 25,
+    "cfg_strength": 7.5,
+    "cfg_interval": [
+      0.5,
+      1.0
+    ],
+    "rescale_t": 3.0,
+    "one_hot_at_anchors": false,
+    "decode_mode": "logit_blend",
+    "logit_blend_sigma": 16.0,
+    "logit_blend_emit": "overlap",
+    "overlap_opacity_mode": "coverage",
+    "overlap_kernel_sigma": 0.1,
+    "noise_screen": {
+      "max_tries": 8,
+      "max_thick_frac": 0.25,
+      "screen_steps": 12,
+      "thick_thresh": 24.0
+    },
+    "thin_ground": {
+      "min_weight": 0.4,
+      "max_span": 16,
+      "keep_band": 10,
+      "anchor_ids": []
+    },
+    "ground_align": {
+      "percentile": 15,
+      "smooth": 1,
+      "interpolation": "bilinear"
+    },
+    "drop_underside": true,
+    "ot_method": "hungarian",
+    "ot_spatial": {
+      "strength": 0.0,
+      "max_iter": 50,
+      "tol": 1e-06,
+      "init": "linear"
+    },
+    "slat_coord_noise": true,
+    "audit_stage_noise": true,
+    "condition_norm_restore": false,
+    "seed": 2302,
+    "cond_fusion": "ot",
+    "ss_cond_fusion": "ot",
+    "slat_cond_fusion": "blend_center"
+  },
+  "viewer": {
+    "port": 8000,
+    "auto_open": false
+  },
+  "name": "aw_exp_k9_mixed_ob_seed2302",
+  "anchors": [
+    {
+      "id": "city",
+      "position": [
+        0,
+        0
+      ],
+      "label": "city",
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+    },
+    {
+      "id": "oldtown",
+      "position": [
+        2,
+        0
+      ],
+      "label": "oldtown",
+      "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+    },
+    {
+      "id": "industrial",
+      "position": [
+        4,
+        0
+      ],
+      "label": "industrial",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    },
+    {
+      "id": "village",
+      "position": [
+        0,
+        2
+      ],
+      "label": "village",
+      "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+    },
+    {
+      "id": "forest",
+      "position": [
+        2,
+        2
+      ],
+      "label": "forest",
+      "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "rock",
+      "position": [
+        4,
+        2
+      ],
+      "label": "rock",
+      "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+    },
+    {
+      "id": "canyon",
+      "position": [
+        0,
+        4
+      ],
+      "label": "canyon",
+      "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+    },
+    {
+      "id": "jungle",
+      "position": [
+        2,
+        4
+      ],
+      "label": "jungle",
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+    },
+    {
+      "id": "swamp",
+      "position": [
+        4,
+        4
+      ],
+      "label": "swamp",
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+    }
+  ],
+  "evaluation": {
+    "transition_edges": [
+      [
+        "city",
+        "oldtown"
+      ],
+      [
+        "city",
+        "village"
+      ],
+      [
+        "oldtown",
+        "industrial"
+      ],
+      [
+        "oldtown",
+        "forest"
+      ],
+      [
+        "industrial",
+        "rock"
+      ],
+      [
+        "village",
+        "forest"
+      ],
+      [
+        "village",
+        "canyon"
+      ],
+      [
+        "forest",
+        "rock"
+      ],
+      [
+        "forest",
+        "jungle"
+      ],
+      [
+        "rock",
+        "swamp"
+      ],
+      [
+        "canyon",
+        "jungle"
+      ],
+      [
+        "jungle",
+        "swamp"
+      ]
+    ]
+  }
+}

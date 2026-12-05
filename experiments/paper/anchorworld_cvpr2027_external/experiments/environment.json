@@ -1,0 +1,37 @@
+{
+  "map2world": {
+    "root": "/root/gpufree-data/3DGS/Map2World/upstream/Map2World",
+    "commit": "b1880f093142866d35b482d7c0271449eb02982b",
+    "source": "official",
+    "stage": "stage1 only until official DetailEnhancer weights are available"
+  },
+  "trellisworld": {
+    "root": "/root/gpufree-data/3DGS/TRELLISWORLD",
+    "source": "independent reproduction",
+    "paper_metrics_reproduced": false
+  },
+  "seeds": [
+    1201,
+    2302,
+    3403
+  ],
+  "cases": 12,
+  "runs_per_method": 36,
+  "code_sha256": {
+    "map2world": {
+      "stage1_SceneGeneration.py": "a9822217046d843575046249f8d5c24b496578114b36c01af59f83f034d80f2b",
+      "stage2_DetailEnhancer.py": "5dc7bd5f5f6772c4c1e7166b50af2194dbd6c4128744a7e153724cd6709c2ba1",
+      "utils.py": "3939261b8360ccd65348a3d3df830edecf8d395f94bc51f58f62bf6a8731a0fe",
+      "configs/map2world/stage1_SceneGeneration.json": "2eb2d6b5e3fe60133c3eeee6e41926900cb9a294d306c61734a72cd8dabfc23d",
+      "configs/map2world/stage2_DetailEnhancer.json": "a2893015b653808b60f12831b4ffebdc616a4baa4f350424d012609915daea32"
+    },
+    "trellisworld": {
+      "trellisworld/cli.py": "1d11a2fb51edb1199a0cf7040fd63339596af0082bd6f443825c7ac27f277087",
+      "trellisworld/pipeline.py": "435871bfbfc4d3a5386589e8e714544f532b13df8bc27721eec3ecbdff29a90d",
+      "trellisworld/tiling.py": "d9a58e39225fcf2bf86e4be20746baf811628f0c4d67addcdf4b22003d040a81",
+      "trellisworld/backend.py": "e3ab23d4ebd5846d72a29abc6bb5057fb6fd9c378cd267e8291093cb99dd3fcd",
+      "trellisworld/render.py": "121cbe48b3a826bfb8492369ca134d65188e8346cfc56f552cd512fc245eefe1"
+    }
+  },
+  "disclosure": "External methods are not SynCity results and do not share AnchorWorld continuous control or initial noise."
+}

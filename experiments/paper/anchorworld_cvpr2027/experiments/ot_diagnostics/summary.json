@@ -1,0 +1,188 @@
+{
+  "settings": {
+    "method": "hungarian",
+    "strength": 0.0,
+    "max_iter": 50,
+    "tol": 1e-06,
+    "world": [
+      192,
+      192,
+      64
+    ]
+  },
+  "per_case": {
+    "case01_city_desert": {
+      "padding_fraction": 0.38961038961038963,
+      "content_tokens_per_anchor": [
+        48,
+        46
+      ],
+      "common_content_tokens": 46,
+      "nonidentity_mean": 0.4415584415584416,
+      "delta_z_mean": 0.442395456482702,
+      "neighbor_assignment_change_mean": 0.0,
+      "iterations_mean": 1.0,
+      "ot_time_s_sum": 0.07341534458100796
+    },
+    "case02_snow_forest": {
+      "padding_fraction": 0.42207792207792205,
+      "content_tokens_per_anchor": [
+        47,
+        42
+      ],
+      "common_content_tokens": 42,
+      "nonidentity_mean": 0.3051948051948052,
+      "delta_z_mean": 0.34880802853597986,
+      "neighbor_assignment_change_mean": 0.0,
+      "iterations_mean": 1.0,
+      "ot_time_s_sum": 0.0731379147619009
+    },
+    "case03_town_farmland": {
+      "padding_fraction": 0.4025974025974026,
+      "content_tokens_per_anchor": [
+        45,
+        47
+      ],
+      "common_content_tokens": 45,
+      "nonidentity_mean": 0.35714285714285715,
+      "delta_z_mean": 0.42636502673347415,
+      "neighbor_assignment_change_mean": 0.0,
+      "iterations_mean": 1.0,
+      "ot_time_s_sum": 0.3099862765520811
+    },
+    "case04_desert_valley": {
+      "padding_fraction": 0.40909090909090906,
+      "content_tokens_per_anchor": [
+        46,
+        45
+      ],
+      "common_content_tokens": 45,
+      "nonidentity_mean": 0.17532467532467533,
+      "delta_z_mean": 0.288509081117245,
+      "neighbor_assignment_change_mean": 0.0,
+      "iterations_mean": 1.0,
+      "ot_time_s_sum": 0.23333748150616884
+    },
+    "case05_rock_village": {
+      "padding_fraction": 0.44805194805194803,
+      "content_tokens_per_anchor": [
+        40,
+        45
+      ],
+      "common_content_tokens": 40,
+      "nonidentity_mean": 0.4415584415584416,
+      "delta_z_mean": 0.43523428978084594,
+      "neighbor_assignment_change_mean": 0.0,
+      "iterations_mean": 1.0,
+      "ot_time_s_sum": 0.3129537533968687
+    },
+    "case06_oldtown_snow": {
+      "padding_fraction": 0.4545454545454546,
+      "content_tokens_per_anchor": [
+        37,
+        47
+      ],
+      "common_content_tokens": 37,
+      "nonidentity_mean": 0.45454545454545453,
+      "delta_z_mean": 0.45539945069802845,
+      "neighbor_assignment_change_mean": 0.0,
+      "iterations_mean": 1.0,
+      "ot_time_s_sum": 0.40461779944598675
+    },
+    "case07_city_snow_jungle": {
+      "padding_fraction": 0.4242424242424242,
+      "content_tokens_per_anchor": [
+        48,
+        47,
+        38
+      ],
+      "common_content_tokens": 38,
+      "nonidentity_mean": 0.26268398268398263,
+      "delta_z_mean": 0.12770889473203284,
+      "neighbor_assignment_change_mean": 0.22478354978354975,
+      "iterations_mean": 3.04,
+      "ot_time_s_sum": 2.0179328471422195
+    },
+    "case08_industrial_forest_salt": {
+      "padding_fraction": 0.47619047619047616,
+      "content_tokens_per_anchor": [
+        34,
+        42,
+        45
+      ],
+      "common_content_tokens": 34,
+      "nonidentity_mean": 0.24831168831168834,
+      "delta_z_mean": 0.14877524120409613,
+      "neighbor_assignment_change_mean": 0.19188311688311685,
+      "iterations_mean": 3.68,
+      "ot_time_s_sum": 2.080078306607902
+    },
+    "case09_oldtown_fields_alpine": {
+      "padding_fraction": 0.5454545454545454,
+      "content_tokens_per_anchor": [
+        37,
+        33,
+        35
+      ],
+      "common_content_tokens": 33,
+      "nonidentity_mean": 0.273939393939394,
+      "delta_z_mean": 0.14693804768731691,
+      "neighbor_assignment_change_mean": 0.19707792207792207,
+      "iterations_mean": 3.0,
+      "ot_time_s_sum": 1.6774286534637213
+    },
+    "case10_city_snow_desert_jungle": {
+      "padding_fraction": 0.4188311688311688,
+      "content_tokens_per_anchor": [
+        48,
+        47,
+        46,
+        38
+      ],
+      "common_content_tokens": 38,
+      "nonidentity_mean": 0.35883116883116883,
+      "delta_z_mean": 0.17621784063283702,
+      "neighbor_assignment_change_mean": 0.2612012987012987,
+      "iterations_mean": 4.12,
+      "ot_time_s_sum": 2.5578531473875046
+    },
+    "case11_industrial_canyon_forest_salt": {
+      "padding_fraction": 0.48376623376623373,
+      "content_tokens_per_anchor": [
+        34,
+        38,
+        42,
+        45
+      ],
+      "common_content_tokens": 34,
+      "nonidentity_mean": 0.2707792207792208,
+      "delta_z_mean": 0.1743845143014398,
+      "neighbor_assignment_change_mean": 0.19212662337662337,
+      "iterations_mean": 3.96,
+      "ot_time_s_sum": 2.8512034472078085
+    },
+    "case12_ruins_dunes_swamp_ice": {
+      "padding_fraction": 0.538961038961039,
+      "content_tokens_per_anchor": [
+        33,
+        33,
+        37,
+        39
+      ],
+      "common_content_tokens": 33,
+      "nonidentity_mean": 0.2763636363636363,
+      "delta_z_mean": 0.18911498089677947,
+      "neighbor_assignment_change_mean": 0.1839285714285714,
+      "iterations_mean": 3.6,
+      "ot_time_s_sum": 2.3132134545594454
+    }
+  },
+  "aggregate": {
+    "nonidentity_mean": 0.3221861471861472,
+    "delta_z_mean": 0.27998757106689814,
+    "neighbor_assignment_change_mean": 0.10425009018759018,
+    "iterations_mean": 2.283333333333333,
+    "ot_time_s_sum": 14.905158426612616,
+    "k2_relative_frobenius_max": 3.898625034933931e-08
+  }
+}

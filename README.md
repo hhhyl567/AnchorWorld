@@ -61,3 +61,7 @@ python -m pipeline.build_anchorworld \
 ```
 
 The paper runs used `/opt/conda/envs/smw/bin/python`. Example layouts are in `configs/`. A config needs `grid.w`, `grid.h`, and at least one anchor. Each anchor needs a unique `id`, a `position` inside the grid, and either a `prompt` or an `image`.
+
+## Experiment configurations
+
+`experiments/` contains the configs, batch scripts, protocols, and metric tables for every paper experiment and the project-page examples. See `experiments/README.md`.

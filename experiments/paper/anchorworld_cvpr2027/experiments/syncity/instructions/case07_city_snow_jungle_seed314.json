@@ -1,0 +1,130 @@
+{
+  "tiles": [
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "prompt": "{tile_prompt}"
+}

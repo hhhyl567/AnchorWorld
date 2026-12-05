@@ -1,0 +1,130 @@
+{
+  "tiles": [
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "prompt": "{tile_prompt}"
+}

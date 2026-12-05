@@ -1,0 +1,383 @@
+{
+  "case01_city_desert": {
+    "case_id": "case01_city_desert",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "desert",
+        "position": [
+          4,
+          4
+        ],
+        "label": "desert",
+        "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map"
+      }
+    ]
+  },
+  "case02_snow_forest": {
+    "case_id": "case02_snow_forest",
+    "anchor_count": 2,
+    "environment": "natural",
+    "anchors": [
+      {
+        "id": "snow",
+        "position": [
+          0,
+          0
+        ],
+        "label": "snow",
+        "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          4,
+          4
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "case03_town_farmland": {
+    "case_id": "case03_town_farmland",
+    "anchor_count": 2,
+    "environment": "urban",
+    "anchors": [
+      {
+        "id": "town",
+        "position": [
+          0,
+          0
+        ],
+        "label": "town",
+        "prompt": "A small town downtown district in bright daytime viewed from high above, low and mid-rise shops and townhouses along streets, dense town blocks with roads and courtyards, bright clear daylight, wide aerial town terrain map"
+      },
+      {
+        "id": "farmland",
+        "position": [
+          4,
+          4
+        ],
+        "label": "farmland",
+        "prompt": "A perfectly flat patchwork of farmland fields viewed straight down from above, orderly crop parcels and dirt farm tracks hugging the ground like a table, warm earth and crop aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map"
+      }
+    ]
+  },
+  "case04_desert_valley": {
+    "case_id": "case04_desert_valley",
+    "anchor_count": 2,
+    "environment": "natural",
+    "anchors": [
+      {
+        "id": "desert",
+        "position": [
+          0,
+          0
+        ],
+        "label": "desert",
+        "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map"
+      },
+      {
+        "id": "valley",
+        "position": [
+          4,
+          4
+        ],
+        "label": "valley",
+        "prompt": "A perfectly flat and level green valley ground plane viewed straight down from above, flat grassy meadows with a winding blue river and scattered tiny low bushes, green aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map"
+      }
+    ]
+  },
+  "case05_rock_village": {
+    "case_id": "case05_rock_village",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "rock",
+        "position": [
+          0,
+          0
+        ],
+        "label": "rock",
+        "prompt": "A rocky barren badlands landscape viewed straight down from above, exposed rock outcrops and dry stone ground, sparse scrub only, harsh bright daylight, arid rocky terrain, wide aerial terrain map"
+      },
+      {
+        "id": "village",
+        "position": [
+          4,
+          4
+        ],
+        "label": "village",
+        "prompt": "A daytime rural village viewed from high above, low-rise houses and cottages, dirt and paved village roads, small courtyards, gardens and farmland fields around the houses, bright clear daylight, wide aerial village terrain map"
+      }
+    ]
+  },
+  "case06_oldtown_snow": {
+    "case_id": "case06_oldtown_snow",
+    "anchor_count": 2,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "oldtown",
+        "position": [
+          0,
+          0
+        ],
+        "label": "oldtown",
+        "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+      },
+      {
+        "id": "snow",
+        "position": [
+          4,
+          4
+        ],
+        "label": "snow",
+        "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map"
+      }
+    ]
+  },
+  "case07_city_snow_jungle": {
+    "case_id": "case07_city_snow_jungle",
+    "anchor_count": 3,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "snow",
+        "position": [
+          4,
+          0
+        ],
+        "label": "snow",
+        "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map"
+      },
+      {
+        "id": "jungle",
+        "position": [
+          4,
+          4
+        ],
+        "label": "jungle",
+        "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "case08_industrial_forest_salt": {
+    "case_id": "case08_industrial_forest_salt",
+    "anchor_count": 3,
+    "environment": "natural",
+    "anchors": [
+      {
+        "id": "industrial",
+        "position": [
+          0,
+          0
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          0,
+          4
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "salt",
+        "position": [
+          4,
+          4
+        ],
+        "label": "salt",
+        "prompt": "A white dry salt flat viewed straight down from above, smooth pale salt crust hugging the ground like a table, sparse salt-crust texture only, bright clear daylight, wide horizontal ground sheet, aerial satellite terrain map"
+      }
+    ]
+  },
+  "case09_oldtown_fields_alpine": {
+    "case_id": "case09_oldtown_fields_alpine",
+    "anchor_count": 3,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "oldtown",
+        "position": [
+          0,
+          0
+        ],
+        "label": "oldtown",
+        "prompt": "An old town of stone buildings with red tile roofs viewed from high above, dense masonry blocks, narrow streets and small squares, bright clear daylight, wide aerial historic town terrain map"
+      },
+      {
+        "id": "fields",
+        "position": [
+          0,
+          4
+        ],
+        "label": "fields",
+        "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "alpine",
+        "position": [
+          4,
+          4
+        ],
+        "label": "alpine",
+        "prompt": "A snow-covered rocky highland viewed straight down from above, white snow over exposed rock, moderate local relief, bright clear daylight, alpine terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "case10_city_snow_desert_jungle": {
+    "case_id": "case10_city_snow_desert_jungle",
+    "anchor_count": 4,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "city",
+        "position": [
+          0,
+          0
+        ],
+        "label": "city",
+        "prompt": "A dense modern city downtown in bright daytime viewed from high above, dense clusters of tall gray and white skyscrapers and high-rise towers, glass and concrete city blocks and streets, bright clear daylight, wide aerial urban terrain map"
+      },
+      {
+        "id": "snow",
+        "position": [
+          4,
+          0
+        ],
+        "label": "snow",
+        "prompt": "A perfectly flat white snow plain viewed straight down from above, smooth uniform snow surface hugging the ground like a table, a few small ice rocks only, cold white aerial terrain texture, wide horizontal ground sheet, aerial satellite terrain map"
+      },
+      {
+        "id": "desert",
+        "position": [
+          0,
+          4
+        ],
+        "label": "desert",
+        "prompt": "A perfectly flat and level sandy desert ground plane viewed straight down from above, smooth uniform rippled sand surface hugging the ground like a table, warm tan aerial terrain texture only, wide horizontal ground sheet, aerial satellite terrain map"
+      },
+      {
+        "id": "jungle",
+        "position": [
+          4,
+          4
+        ],
+        "label": "jungle",
+        "prompt": "A dense tropical jungle viewed straight down from above, thick green canopy, broadleaf trees and undergrowth covering the ground, bright clear daylight, lush rainforest terrain, wide aerial terrain map"
+      }
+    ]
+  },
+  "case11_industrial_canyon_forest_salt": {
+    "case_id": "case11_industrial_canyon_forest_salt",
+    "anchor_count": 4,
+    "environment": "natural",
+    "anchors": [
+      {
+        "id": "industrial",
+        "position": [
+          0,
+          0
+        ],
+        "label": "industrial",
+        "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+      },
+      {
+        "id": "canyon",
+        "position": [
+          4,
+          0
+        ],
+        "label": "canyon",
+        "prompt": "A red sandstone canyon terrain viewed straight down from above, layered red rock walls and canyon floor connected to the ground, moderate local relief, bright clear daylight, wide aerial canyon terrain map"
+      },
+      {
+        "id": "forest",
+        "position": [
+          0,
+          4
+        ],
+        "label": "forest",
+        "prompt": "A dense conifer forest landscape viewed straight down from above, tall evergreen pine and fir trees, dark green needle canopies, soft bright daylight, natural boreal woodland terrain, wide aerial terrain map"
+      },
+      {
+        "id": "salt",
+        "position": [
+          4,
+          4
+        ],
+        "label": "salt",
+        "prompt": "A white dry salt flat viewed straight down from above, smooth pale salt crust hugging the ground like a table, sparse salt-crust texture only, bright clear daylight, wide horizontal ground sheet, aerial satellite terrain map"
+      }
+    ]
+  },
+  "case12_ruins_dunes_swamp_ice": {
+    "case_id": "case12_ruins_dunes_swamp_ice",
+    "anchor_count": 4,
+    "environment": "mixed",
+    "anchors": [
+      {
+        "id": "ruins",
+        "position": [
+          0,
+          0
+        ],
+        "label": "ruins",
+        "prompt": "Pale stone ruins viewed from high above, broken walls, collapsed masonry and open stone plazas on the ground, bright clear daylight, wide aerial ruin terrain map"
+      },
+      {
+        "id": "dunes",
+        "position": [
+          4,
+          0
+        ],
+        "label": "dunes",
+        "prompt": "Orange sand dunes viewed straight down from above, warm orange dune ridges hugging the ground, bright clear daylight, arid dune terrain, wide aerial terrain map"
+      },
+      {
+        "id": "swamp",
+        "position": [
+          0,
+          4
+        ],
+        "label": "swamp",
+        "prompt": "A dark green swamp wetland viewed straight down from above, dense wetland vegetation and shallow water channels on the ground, no river network, bright clear daylight, wide aerial marsh terrain map"
+      },
+      {
+        "id": "ice",
+        "position": [
+          4,
+          4
+        ],
+        "label": "ice",
+        "prompt": "A pale blue ice and snow plain viewed straight down from above, smooth icy ground sheet hugging the ground like a table, bright clear daylight, wide horizontal frozen terrain, aerial satellite terrain map"
+      }
+    ]
+  }
+}

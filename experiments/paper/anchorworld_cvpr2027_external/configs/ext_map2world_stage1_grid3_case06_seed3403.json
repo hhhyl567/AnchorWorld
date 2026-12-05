@@ -1,0 +1,42 @@
+{
+  "name": "ext_map2world_stage1_grid3_case06_seed3403",
+  "case_id": "grid3_case06",
+  "seed": 3403,
+  "method": "map2world_stage1",
+  "chunks": [
+    3,
+    3,
+    1
+  ],
+  "anchors": [
+    {
+      "id": "fields",
+      "position": [
+        0,
+        0
+      ],
+      "label": "fields",
+      "prompt": "Bright green terraced fields viewed straight down from above, stepped crop terraces connected to the ground, bright clear daylight, layered farmland terrain, wide aerial terrain map"
+    },
+    {
+      "id": "industrial",
+      "position": [
+        2,
+        2
+      ],
+      "label": "industrial",
+      "prompt": "A gray industrial district viewed from high above, large factory halls, warehouses and paved roads, dense industrial blocks, bright clear daylight, wide aerial industrial terrain map"
+    }
+  ],
+  "conversion": {
+    "rule": "nearest anchor in 3x3 planar tile coordinates; ties use original anchor order",
+    "continuous_anchor_weights": false,
+    "segment_map": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_external/assets/segmaps/grid3_case06.png",
+    "prompt_grid": null,
+    "coordinate_system": "native right-handed Z-up; converted to Y-up only for unified rendering"
+  },
+  "run": {
+    "scale_level": 2,
+    "no_preset_noise": true
+  }
+}

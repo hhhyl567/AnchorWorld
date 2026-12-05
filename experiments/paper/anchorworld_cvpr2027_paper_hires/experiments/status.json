@@ -1,0 +1,1316 @@
+{
+  "runs": {
+    "aw_exp_case03_town_farmland_bb_seed2025": {
+      "status": "complete",
+      "start_unix": 1794800953.2039638,
+      "elapsed_s": 409.224433763884,
+      "peak_gpu_memory_used_mb_sampled": 6747.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case03_town_farmland_bb_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 513046273,
+          "compressed_bytes": 380871189,
+          "sha256": "57ba4efea176b47b4defd7bfe4520f12933dfa613d77067400c39206386cbed2",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 241433344,
+          "compressed_bytes": 211608918,
+          "sha256": "f9c583a344060886ce46c7eb41399668f141feaf8ae5d487cd5c82e4c73ce622",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case03_town_farmland_linear_b_seed2025": {
+      "status": "complete",
+      "start_unix": 1794801362.429373,
+      "elapsed_s": 394.23356499988586,
+      "peak_gpu_memory_used_mb_sampled": 5989.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case03_town_farmland_linear_b_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 501768609,
+          "compressed_bytes": 372684959,
+          "sha256": "32db81bcb506ad995f6d877b16e37ae1eed8679ac25d0c8dfbfb16b5c76f2364",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 236126208,
+          "compressed_bytes": 207007159,
+          "sha256": "9a5af3dcb276c63024b145c293641352df636d9a9553fad986539eed7794ce68",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case03_town_farmland_ob_seed2025": {
+      "status": "complete",
+      "start_unix": 1794801756.66404,
+      "elapsed_s": 378.5204111998901,
+      "peak_gpu_memory_used_mb_sampled": 6751.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case03_town_farmland_ob_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": true,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 529431145,
+          "compressed_bytes": 393079987,
+          "sha256": "a05ebdcdb5d8e090392fb4937ec58875ce3405bfcd0402b486a09c81e17c93f6",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 249143872,
+          "compressed_bytes": 218500370,
+          "sha256": "fdb91758ce04a2f94d7d9a93fca9452fdf71e9a94d427f97aa3ed0ddbca054af",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_v2_case02_city_jungle_bb_seed314": {
+      "status": "complete",
+      "start_unix": 1794802310.2771604,
+      "elapsed_s": 584.848675946705,
+      "peak_gpu_memory_used_mb_sampled": 6975.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_v2_case02_city_jungle_bb_seed314/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 1385247730,
+          "compressed_bytes": 1016052874,
+          "sha256": "a76c652e5f9e42c419f4feedc5a3e58a205508fae6a8bb0518b34f614ebe46a2",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 651881088,
+          "compressed_bytes": 566191815,
+          "sha256": "68e35ba55948403b745f225d30debad2a5633ec9948266d49a97b6848d5dfb90",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_v2_case02_city_jungle_linear_b_seed314": {
+      "status": "complete",
+      "start_unix": 1794802895.1275048,
+      "elapsed_s": 575.4334374219179,
+      "peak_gpu_memory_used_mb_sampled": 7063.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_v2_case02_city_jungle_linear_b_seed314/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 1444899778,
+          "compressed_bytes": 1059755366,
+          "sha256": "a37fedfaf913315e7c7790ae3644a2dfa4f5f35e0deb399635178f7548723ed6",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 679952640,
+          "compressed_bytes": 588240127,
+          "sha256": "fcce692fe96f2c0932b2ce4e4b948ec78386a5528fe5f2889cc50a7ae788a8c7",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_v2_case02_city_jungle_ob_seed314": {
+      "status": "complete",
+      "start_unix": 1794803470.5625355,
+      "elapsed_s": 546.9573298022151,
+      "peak_gpu_memory_used_mb_sampled": 7323.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_v2_case02_city_jungle_ob_seed314/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 1313955034,
+          "compressed_bytes": 964887438,
+          "sha256": "c0dfdc853c76c17779a4a8d743c81edb8a882c70892f2723c43f877342fbe8bc",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 618331584,
+          "compressed_bytes": 536617686,
+          "sha256": "d19933ecf82e62cbb6253bd5d7256eb25fe9e45e75c5f4304f6a486aed00b53e",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case07_city_snow_jungle_bb_seed2025": {
+      "status": "complete",
+      "start_unix": 1794804407.4096873,
+      "elapsed_s": 540.0992251560092,
+      "peak_gpu_memory_used_mb_sampled": 7319.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case07_city_snow_jungle_bb_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 867918622,
+          "compressed_bytes": 640680813,
+          "sha256": "2d11cf7fb08ffdcecdcc2cb7b8990c9fe7a37a9461378c51771e42ca86a74eb1",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 408432096,
+          "compressed_bytes": 357350338,
+          "sha256": "e05848c39a89ed6696ef9cbf9136e72fb3963efabc6be0a262b4a512508c0dca",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case07_city_snow_jungle_linear_b_seed2025": {
+      "status": "complete",
+      "start_unix": 1794804947.5111835,
+      "elapsed_s": 510.03738497942686,
+      "peak_gpu_memory_used_mb_sampled": 7183.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case07_city_snow_jungle_linear_b_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 836046886,
+          "compressed_bytes": 615792594,
+          "sha256": "ecb64e081f3cee5529bd9e1be1c5c6db9b6623a42c0a46b57dab54987a48be61",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 393433632,
+          "compressed_bytes": 344308641,
+          "sha256": "3e7f808d00cc779eee6692b5d79236d9c72a3893114f0aa1651c2804ec05abda",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case07_city_snow_jungle_ob_seed2025": {
+      "status": "complete",
+      "start_unix": 1794805457.5507536,
+      "elapsed_s": 486.6699254652485,
+      "peak_gpu_memory_used_mb_sampled": 7323.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case07_city_snow_jungle_ob_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 762148634,
+          "compressed_bytes": 562381953,
+          "sha256": "90754962fe684cb911ec6c4723cdaddda52be07206be3e1928fe414c05201f0d",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 358657984,
+          "compressed_bytes": 314599241,
+          "sha256": "9c02f70952a013a94b007df0324ac217ee031bdda631339ee642b8ad48932c87",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case10_city_snow_desert_jungle_bb_seed2025": {
+      "status": "complete",
+      "start_unix": 1794806174.2357965,
+      "elapsed_s": 543.51588654425,
+      "peak_gpu_memory_used_mb_sampled": 6579.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case10_city_snow_desert_jungle_bb_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 472444765,
+          "compressed_bytes": 349245861,
+          "sha256": "a5053641a60b7f347090b735cd18ce754a5d427681afd9bd2396731d51592bce",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 222326752,
+          "compressed_bytes": 194857661,
+          "sha256": "a83b675a5e2ac3d90fe2e35e3cd2f3b5edbcad2248f939bb43298ecc49af96e6",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case10_city_snow_desert_jungle_linear_b_seed2025": {
+      "status": "complete",
+      "start_unix": 1794806717.754192,
+      "elapsed_s": 500.80267331469804,
+      "peak_gpu_memory_used_mb_sampled": 7323.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case10_city_snow_desert_jungle_linear_b_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 597568165,
+          "compressed_bytes": 442461064,
+          "sha256": "c6e4556d165179caf9f2feb073a7ddca397971d53736fad3ced5148b27542073",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 281208352,
+          "compressed_bytes": 246880073,
+          "sha256": "d59dfc9ff930f5c5f441b26dd52d68696db3e08fdc90cffaffbb6428c98d7af0",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_case10_city_snow_desert_jungle_ob_seed2025": {
+      "status": "complete",
+      "start_unix": 1794807218.5593965,
+      "elapsed_s": 491.75539922807366,
+      "peak_gpu_memory_used_mb_sampled": 7323.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_case10_city_snow_desert_jungle_ob_seed2025/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 609360385,
+          "compressed_bytes": 451332984,
+          "sha256": "62c04dc51921c8624aa34d8d2384b438327492daf3d35960c6c4ecbabd26811c",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 286757632,
+          "compressed_bytes": 251686768,
+          "sha256": "137e65b754daabda3dcc2e7acebad3f5e96ab9cbe1f4cf50bae46bbd04b1685a",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case03_bb_seed2656": {
+      "status": "complete",
+      "start_unix": 1794807865.909718,
+      "elapsed_s": 268.84617692697793,
+      "peak_gpu_memory_used_mb_sampled": 6713.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case03_bb_seed2656/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 269001617,
+          "compressed_bytes": 199549461,
+          "sha256": "a23c90891f38895312be1db940a9f0514c4af057ac438e1c4ad9b4985df23952",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 126588800,
+          "compressed_bytes": 110662192,
+          "sha256": "032f9c28cbf65c0b3725351a60b3ae88899f08e19f700f4462cbeee048cfd137",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case03_linear_b_seed2656": {
+      "status": "complete",
+      "start_unix": 1794808134.7587688,
+      "elapsed_s": 263.23020717687905,
+      "peak_gpu_memory_used_mb_sampled": 6697.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case03_linear_b_seed2656/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 292775845,
+          "compressed_bytes": 217452558,
+          "sha256": "89c06f6160e04df491bf84bfef9d196bc664347f162481c986589a3080075211",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 137776672,
+          "compressed_bytes": 120375732,
+          "sha256": "9f7d1efa8d728d7a1c659dfbbdf9f2ddfbad6187909073e12b5a14bf906ca4d6",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case03_ob_seed2656": {
+      "status": "complete",
+      "start_unix": 1794808398.020876,
+      "elapsed_s": 252.71553143300116,
+      "peak_gpu_memory_used_mb_sampled": 6675.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case03_ob_seed2656/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 242584025,
+          "compressed_bytes": 180476579,
+          "sha256": "9dccabe8a642f153160b4b405c4e7c13df37e36e0d3d11dc207060ec5d4d4eeb",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 114156992,
+          "compressed_bytes": 99435517,
+          "sha256": "16f93c40816246597aca9c1b530d75d604ce9b550367c07dd11ff53883a0c1e0",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case06_bb_seed2656": {
+      "status": "complete",
+      "start_unix": 1794808728.4357352,
+      "elapsed_s": 250.89182083122432,
+      "peak_gpu_memory_used_mb_sampled": 6459.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case06_bb_seed2656/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 180436717,
+          "compressed_bytes": 134277290,
+          "sha256": "dce9a3b6431403af5b38fe04b3df517ae6daab994d1f9ec7fbcd4058efecaf69",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 84911200,
+          "compressed_bytes": 74197665,
+          "sha256": "d30c5d5c13abcf14e428d8ccaecc4b8fc505ae4856e91976b3114832c2ee5ddf",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case06_linear_b_seed2656": {
+      "status": "complete",
+      "start_unix": 1794808979.3311505,
+      "elapsed_s": 242.682620880194,
+      "peak_gpu_memory_used_mb_sampled": 6431.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case06_linear_b_seed2656/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 163037693,
+          "compressed_bytes": 121335071,
+          "sha256": "c5bea152e6ef02336bfb1bac7a265548655f27b544408e66fb124855703f0c23",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 76723424,
+          "compressed_bytes": 67138382,
+          "sha256": "b26e9c55e33304750e950407f2682df4862187dc4135f03eef666ee900afddb9",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case06_ob_seed2656": {
+      "status": "complete",
+      "start_unix": 1794809222.0169456,
+      "elapsed_s": 237.2242447687313,
+      "peak_gpu_memory_used_mb_sampled": 6411.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case06_ob_seed2656/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 160316673,
+          "compressed_bytes": 119286396,
+          "sha256": "2f0acd71c812211fe043059a80cef5fc0aa3a271db6a64c392b9e656b977324f",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 75442944,
+          "compressed_bytes": 66038032,
+          "sha256": "6594bf0045b2d82703bcc53523f316f3834030f54d40e65516d7b8da9cbfbb99",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case08_bb_seed3403": {
+      "status": "complete",
+      "start_unix": 1794809510.3282206,
+      "elapsed_s": 294.86347759794444,
+      "peak_gpu_memory_used_mb_sampled": 6697.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case08_bb_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 303346853,
+          "compressed_bytes": 224427788,
+          "sha256": "e09587f753b1c8492b64d4943e76298a4043390a2275fa34f25024e5bce44a1b",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 142751264,
+          "compressed_bytes": 123728137,
+          "sha256": "35321a729c9f2be34859e62c369c2a29b6c6c6dc61b467fbec25e46cd4b813cd",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case08_linear_b_seed3403": {
+      "status": "complete",
+      "start_unix": 1794809805.1962974,
+      "elapsed_s": 275.7767469631508,
+      "peak_gpu_memory_used_mb_sampled": 6699.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case08_linear_b_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 271699313,
+          "compressed_bytes": 201217473,
+          "sha256": "4d1d07e35a063f617fb643ca37c34dacc560b663dfc784735106d3e06e84b474",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 127858304,
+          "compressed_bytes": 111059745,
+          "sha256": "152eca48210de4df4a32833dec9a3b53326d9624a69d0e67d6ec9d0760fc76fa",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case08_ob_seed3403": {
+      "status": "complete",
+      "start_unix": 1794810080.9771464,
+      "elapsed_s": 273.100949075073,
+      "peak_gpu_memory_used_mb_sampled": 6681.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case08_ob_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 274882529,
+          "compressed_bytes": 203649853,
+          "sha256": "8f255c87e57207f4d97edc5b08e6bdf38fcf769bf5aafac97cab0f7b5d1970c8",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 129356288,
+          "compressed_bytes": 112346655,
+          "sha256": "83a6b423eb73c874a68f12c639d9911f8ad005ccba6315fc661bd16c5a9426fd",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case09_bb_seed3403": {
+      "status": "complete",
+      "start_unix": 1794810437.2452645,
+      "elapsed_s": 275.79093005135655,
+      "peak_gpu_memory_used_mb_sampled": 6513.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case09_bb_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 169009793,
+          "compressed_bytes": 126031964,
+          "sha256": "1c90acc31c9ae49e5df6541e65743a15d67dd3bc6bd38dc0908d5c085ed193fc",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 79533824,
+          "compressed_bytes": 69449228,
+          "sha256": "69086d6670cb4a19503d63fdf820f9bc25b2a29eee17859daae0aa674c0f5fd6",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case09_linear_b_seed3403": {
+      "status": "complete",
+      "start_unix": 1794810713.0402586,
+      "elapsed_s": 263.991003616713,
+      "peak_gpu_memory_used_mb_sampled": 6681.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case09_linear_b_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 191726689,
+          "compressed_bytes": 142960866,
+          "sha256": "02d12a0d7e9fc10c7c6a0e06aafe7cbef2032f32704695effd1d06a1eeb00d81",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 90224128,
+          "compressed_bytes": 78958077,
+          "sha256": "03200d1044451eccecf01ec1f12d8c97d35282f5b43548b2cd3b2d7ae8301f9b",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case09_ob_seed3403": {
+      "status": "complete",
+      "start_unix": 1794810977.03485,
+      "elapsed_s": 257.0177882872522,
+      "peak_gpu_memory_used_mb_sampled": 6681.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case09_ob_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 175515693,
+          "compressed_bytes": 130837940,
+          "sha256": "b1293805ddb14249ef4195700d563bd7c65423e49a67096afb1a8149ae45b76c",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 82595424,
+          "compressed_bytes": 72232761,
+          "sha256": "a3d10d8a1e54863113532ffe2ec0af0df89f25dfe29057fb82ff9ed6573ab9b9",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case10_bb_seed3403": {
+      "status": "complete",
+      "start_unix": 1794811287.4398158,
+      "elapsed_s": 318.9015055857599,
+      "peak_gpu_memory_used_mb_sampled": 6679.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case10_bb_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 273648193,
+          "compressed_bytes": 202634736,
+          "sha256": "2754b0d04e5b51cf6da2554c721954d9a5fbd2c95b806ac452bb0d9b8363ac20",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 128775424,
+          "compressed_bytes": 112011275,
+          "sha256": "3a045bcf284013477b11e9c03f0774bd2b3f53ec74ab6f70fa139fb5826483e3",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case10_linear_b_seed3403": {
+      "status": "complete",
+      "start_unix": 1794811606.3455718,
+      "elapsed_s": 281.84740089438856,
+      "peak_gpu_memory_used_mb_sampled": 6639.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case10_linear_b_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 243323253,
+          "compressed_bytes": 180519349,
+          "sha256": "c40f19e1b4d9e698b9f7bd1885077f1dc8dce645d4a76fa055221fa804b8917b",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 114504864,
+          "compressed_bytes": 99937831,
+          "sha256": "cd1e90b27fc2dc67a16dcdbd35a03aa334ce1f21d5e5a63cc80117bdce2962f4",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case10_ob_seed3403": {
+      "status": "complete",
+      "start_unix": 1794811888.1970901,
+      "elapsed_s": 280.0356811815873,
+      "peak_gpu_memory_used_mb_sampled": 6681.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case10_ob_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 218975445,
+          "compressed_bytes": 162714704,
+          "sha256": "60ea4a9c1980d813ee7bcb6f87f0b340b147f8af84b49f3df756c4ea6418bb73",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 103047072,
+          "compressed_bytes": 90010275,
+          "sha256": "3a1b5207ea2956f9e07d0a4e8664cfc9fc5a707691fbd6091c37e3e992c82d7a",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case11_bb_seed3403": {
+      "status": "complete",
+      "start_unix": 1794812240.858528,
+      "elapsed_s": 313.06184101849794,
+      "peak_gpu_memory_used_mb_sampled": 6681.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case11_bb_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 269118985,
+          "compressed_bytes": 199390664,
+          "sha256": "007728f70956c92e17596815adf6059570e818739840dd48f8550ca8b4e51566",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 126644032,
+          "compressed_bytes": 110201232,
+          "sha256": "eafee416f8929a83709c95ded7085ac221359df15248e7f81faac13bf7bce5f7",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case11_linear_b_seed3403": {
+      "status": "complete",
+      "start_unix": 1794812553.9245563,
+      "elapsed_s": 286.71860204823315,
+      "peak_gpu_memory_used_mb_sampled": 6639.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case11_linear_b_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 270106005,
+          "compressed_bytes": 200408476,
+          "sha256": "3e43ec2cc97d0dd354417e98652cc14c13378e70be163bf92dfc9e46cd045cbb",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 127108512,
+          "compressed_bytes": 110936900,
+          "sha256": "6bc20ba045e0430e833526661faff39f5c9fcda2596360dd33848dc412137617",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    },
+    "aw_exp_grid3_case11_ob_seed3403": {
+      "status": "complete",
+      "start_unix": 1794812840.6476479,
+      "elapsed_s": 284.94795584399253,
+      "peak_gpu_memory_used_mb_sampled": 6681.0,
+      "render_resolution": 2048,
+      "png_dpi": 600,
+      "preview": "/root/gpufree-data/AnchorWorldExperiment/anchorworld_cvpr2027_paper_hires/outputs/aw_exp_grid3_case11_ob_seed3403/previews_hires/gaussians_scene_top.png",
+      "transition_rendered": false,
+      "retained": {
+        "gaussians_scene.ply": {
+          "original_bytes": 228524753,
+          "compressed_bytes": 169923434,
+          "sha256": "adb1b6d03a072a8aad932d358ac031d807218a20e9d7f79d9acf7f9dd1f85b7f",
+          "compressed_file": "gaussians_scene.ply.gz"
+        },
+        "gaussians_scene.splat": {
+          "original_bytes": 107540864,
+          "compressed_bytes": 93945072,
+          "sha256": "528f8d0f42f4b566df3b659b0d365c9b4fc411132054008f166e691947c47406",
+          "compressed_file": "gaussians_scene.splat.gz"
+        }
+      }
+    }
+  },
+  "groups": {
+    "aw_exp_case03_town_farmland": {
+      "status": "complete",
+      "start_unix": 1794800953.2028356,
+      "shared_bbox_min": [
+        -0.5001153349876404,
+        -0.0629037544131279,
+        -2.499638080596924
+      ],
+      "shared_bbox_max": [
+        2.4999351501464844,
+        0.07173648476600647,
+        0.4990027844905853
+      ],
+      "end_unix": 1794802310.2756636,
+      "retained": {
+        "aw_exp_case03_town_farmland_bb_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 513046273,
+            "compressed_bytes": 380871189,
+            "sha256": "57ba4efea176b47b4defd7bfe4520f12933dfa613d77067400c39206386cbed2",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 241433344,
+            "compressed_bytes": 211608918,
+            "sha256": "f9c583a344060886ce46c7eb41399668f141feaf8ae5d487cd5c82e4c73ce622",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_case03_town_farmland_linear_b_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 501768609,
+            "compressed_bytes": 372684959,
+            "sha256": "32db81bcb506ad995f6d877b16e37ae1eed8679ac25d0c8dfbfb16b5c76f2364",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 236126208,
+            "compressed_bytes": 207007159,
+            "sha256": "9a5af3dcb276c63024b145c293641352df636d9a9553fad986539eed7794ce68",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_case03_town_farmland_ob_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 529431145,
+            "compressed_bytes": 393079987,
+            "sha256": "a05ebdcdb5d8e090392fb4937ec58875ce3405bfcd0402b486a09c81e17c93f6",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 249143872,
+            "compressed_bytes": 218500370,
+            "sha256": "fdb91758ce04a2f94d7d9a93fca9452fdf71e9a94d427f97aa3ed0ddbca054af",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "aw_exp_v2_case02_city_jungle": {
+      "status": "complete",
+      "start_unix": 1794802310.2764919,
+      "shared_bbox_min": [
+        -0.49943655729293823,
+        -0.23623542487621307,
+        -2.4992003440856934
+      ],
+      "shared_bbox_max": [
+        2.4989748001098633,
+        0.3741791248321533,
+        0.5000173449516296
+      ],
+      "end_unix": 1794804407.4076102,
+      "retained": {
+        "aw_exp_v2_case02_city_jungle_bb_seed314": {
+          "gaussians_scene.ply": {
+            "original_bytes": 1385247730,
+            "compressed_bytes": 1016052874,
+            "sha256": "a76c652e5f9e42c419f4feedc5a3e58a205508fae6a8bb0518b34f614ebe46a2",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 651881088,
+            "compressed_bytes": 566191815,
+            "sha256": "68e35ba55948403b745f225d30debad2a5633ec9948266d49a97b6848d5dfb90",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_v2_case02_city_jungle_linear_b_seed314": {
+          "gaussians_scene.ply": {
+            "original_bytes": 1444899778,
+            "compressed_bytes": 1059755366,
+            "sha256": "a37fedfaf913315e7c7790ae3644a2dfa4f5f35e0deb399635178f7548723ed6",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 679952640,
+            "compressed_bytes": 588240127,
+            "sha256": "fcce692fe96f2c0932b2ce4e4b948ec78386a5528fe5f2889cc50a7ae788a8c7",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_v2_case02_city_jungle_ob_seed314": {
+          "gaussians_scene.ply": {
+            "original_bytes": 1313955034,
+            "compressed_bytes": 964887438,
+            "sha256": "c0dfdc853c76c17779a4a8d743c81edb8a882c70892f2723c43f877342fbe8bc",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 618331584,
+            "compressed_bytes": 536617686,
+            "sha256": "d19933ecf82e62cbb6253bd5d7256eb25fe9e45e75c5f4304f6a486aed00b53e",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "aw_exp_case07_city_snow_jungle": {
+      "status": "complete",
+      "start_unix": 1794804407.4086068,
+      "shared_bbox_min": [
+        -0.500724732875824,
+        -0.18230511248111725,
+        -2.4951868057250977
+      ],
+      "shared_bbox_max": [
+        2.5002975463867188,
+        0.35302039980888367,
+        0.4970695376396179
+      ],
+      "end_unix": 1794806174.2334845,
+      "retained": {
+        "aw_exp_case07_city_snow_jungle_bb_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 867918622,
+            "compressed_bytes": 640680813,
+            "sha256": "2d11cf7fb08ffdcecdcc2cb7b8990c9fe7a37a9461378c51771e42ca86a74eb1",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 408432096,
+            "compressed_bytes": 357350338,
+            "sha256": "e05848c39a89ed6696ef9cbf9136e72fb3963efabc6be0a262b4a512508c0dca",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_case07_city_snow_jungle_linear_b_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 836046886,
+            "compressed_bytes": 615792594,
+            "sha256": "ecb64e081f3cee5529bd9e1be1c5c6db9b6623a42c0a46b57dab54987a48be61",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 393433632,
+            "compressed_bytes": 344308641,
+            "sha256": "3e7f808d00cc779eee6692b5d79236d9c72a3893114f0aa1651c2804ec05abda",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_case07_city_snow_jungle_ob_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 762148634,
+            "compressed_bytes": 562381953,
+            "sha256": "90754962fe684cb911ec6c4723cdaddda52be07206be3e1928fe414c05201f0d",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 358657984,
+            "compressed_bytes": 314599241,
+            "sha256": "9c02f70952a013a94b007df0324ac217ee031bdda631339ee642b8ad48932c87",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "aw_exp_case10_city_snow_desert_jungle": {
+      "status": "complete",
+      "start_unix": 1794806174.2346327,
+      "shared_bbox_min": [
+        -0.5021275877952576,
+        -0.480579674243927,
+        -2.5009713172912598
+      ],
+      "shared_bbox_max": [
+        2.499566078186035,
+        0.476611852645874,
+        0.4972054362297058
+      ],
+      "end_unix": 1794807865.9071078,
+      "retained": {
+        "aw_exp_case10_city_snow_desert_jungle_bb_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 472444765,
+            "compressed_bytes": 349245861,
+            "sha256": "a5053641a60b7f347090b735cd18ce754a5d427681afd9bd2396731d51592bce",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 222326752,
+            "compressed_bytes": 194857661,
+            "sha256": "a83b675a5e2ac3d90fe2e35e3cd2f3b5edbcad2248f939bb43298ecc49af96e6",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_case10_city_snow_desert_jungle_linear_b_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 597568165,
+            "compressed_bytes": 442461064,
+            "sha256": "c6e4556d165179caf9f2feb073a7ddca397971d53736fad3ced5148b27542073",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 281208352,
+            "compressed_bytes": 246880073,
+            "sha256": "d59dfc9ff930f5c5f441b26dd52d68696db3e08fdc90cffaffbb6428c98d7af0",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_case10_city_snow_desert_jungle_ob_seed2025": {
+          "gaussians_scene.ply": {
+            "original_bytes": 609360385,
+            "compressed_bytes": 451332984,
+            "sha256": "62c04dc51921c8624aa34d8d2384b438327492daf3d35960c6c4ecbabd26811c",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 286757632,
+            "compressed_bytes": 251686768,
+            "sha256": "137e65b754daabda3dcc2e7acebad3f5e96ab9cbe1f4cf50bae46bbd04b1685a",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "grid3_case03": {
+      "status": "complete",
+      "start_unix": 1794807865.9084487,
+      "shared_bbox_min": [
+        -0.5013249516487122,
+        -0.17820459604263306,
+        -1.4988534450531006
+      ],
+      "shared_bbox_max": [
+        1.499476671218872,
+        0.23702232539653778,
+        0.49734383821487427
+      ],
+      "end_unix": 1794808728.4328144,
+      "retained": {
+        "aw_exp_grid3_case03_bb_seed2656": {
+          "gaussians_scene.ply": {
+            "original_bytes": 269001617,
+            "compressed_bytes": 199549461,
+            "sha256": "a23c90891f38895312be1db940a9f0514c4af057ac438e1c4ad9b4985df23952",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 126588800,
+            "compressed_bytes": 110662192,
+            "sha256": "032f9c28cbf65c0b3725351a60b3ae88899f08e19f700f4462cbeee048cfd137",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case03_linear_b_seed2656": {
+          "gaussians_scene.ply": {
+            "original_bytes": 292775845,
+            "compressed_bytes": 217452558,
+            "sha256": "89c06f6160e04df491bf84bfef9d196bc664347f162481c986589a3080075211",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 137776672,
+            "compressed_bytes": 120375732,
+            "sha256": "9f7d1efa8d728d7a1c659dfbbdf9f2ddfbad6187909073e12b5a14bf906ca4d6",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case03_ob_seed2656": {
+          "gaussians_scene.ply": {
+            "original_bytes": 242584025,
+            "compressed_bytes": 180476579,
+            "sha256": "9dccabe8a642f153160b4b405c4e7c13df37e36e0d3d11dc207060ec5d4d4eeb",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 114156992,
+            "compressed_bytes": 99435517,
+            "sha256": "16f93c40816246597aca9c1b530d75d604ce9b550367c07dd11ff53883a0c1e0",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "grid3_case06": {
+      "status": "complete",
+      "start_unix": 1794808728.4343135,
+      "shared_bbox_min": [
+        -0.4994000196456909,
+        -0.06994831562042236,
+        -1.4991971254348755
+      ],
+      "shared_bbox_max": [
+        1.4984567165374756,
+        0.03216780722141266,
+        0.49947547912597656
+      ],
+      "end_unix": 1794809510.3249638,
+      "retained": {
+        "aw_exp_grid3_case06_bb_seed2656": {
+          "gaussians_scene.ply": {
+            "original_bytes": 180436717,
+            "compressed_bytes": 134277290,
+            "sha256": "dce9a3b6431403af5b38fe04b3df517ae6daab994d1f9ec7fbcd4058efecaf69",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 84911200,
+            "compressed_bytes": 74197665,
+            "sha256": "d30c5d5c13abcf14e428d8ccaecc4b8fc505ae4856e91976b3114832c2ee5ddf",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case06_linear_b_seed2656": {
+          "gaussians_scene.ply": {
+            "original_bytes": 163037693,
+            "compressed_bytes": 121335071,
+            "sha256": "c5bea152e6ef02336bfb1bac7a265548655f27b544408e66fb124855703f0c23",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 76723424,
+            "compressed_bytes": 67138382,
+            "sha256": "b26e9c55e33304750e950407f2682df4862187dc4135f03eef666ee900afddb9",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case06_ob_seed2656": {
+          "gaussians_scene.ply": {
+            "original_bytes": 160316673,
+            "compressed_bytes": 119286396,
+            "sha256": "2f0acd71c812211fe043059a80cef5fc0aa3a271db6a64c392b9e656b977324f",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 75442944,
+            "compressed_bytes": 66038032,
+            "sha256": "6594bf0045b2d82703bcc53523f316f3834030f54d40e65516d7b8da9cbfbb99",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "grid3_case08": {
+      "status": "complete",
+      "start_unix": 1794809510.326663,
+      "shared_bbox_min": [
+        -0.4993533790111542,
+        -0.1257789134979248,
+        -1.4980157613754272
+      ],
+      "shared_bbox_max": [
+        1.4999055862426758,
+        0.14597062766551971,
+        0.5010591745376587
+      ],
+      "end_unix": 1794810437.2418416,
+      "retained": {
+        "aw_exp_grid3_case08_bb_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 303346853,
+            "compressed_bytes": 224427788,
+            "sha256": "e09587f753b1c8492b64d4943e76298a4043390a2275fa34f25024e5bce44a1b",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 142751264,
+            "compressed_bytes": 123728137,
+            "sha256": "35321a729c9f2be34859e62c369c2a29b6c6c6dc61b467fbec25e46cd4b813cd",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case08_linear_b_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 271699313,
+            "compressed_bytes": 201217473,
+            "sha256": "4d1d07e35a063f617fb643ca37c34dacc560b663dfc784735106d3e06e84b474",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 127858304,
+            "compressed_bytes": 111059745,
+            "sha256": "152eca48210de4df4a32833dec9a3b53326d9624a69d0e67d6ec9d0760fc76fa",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case08_ob_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 274882529,
+            "compressed_bytes": 203649853,
+            "sha256": "8f255c87e57207f4d97edc5b08e6bdf38fcf769bf5aafac97cab0f7b5d1970c8",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 129356288,
+            "compressed_bytes": 112346655,
+            "sha256": "83a6b423eb73c874a68f12c639d9911f8ad005ccba6315fc661bd16c5a9426fd",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "grid3_case09": {
+      "status": "complete",
+      "start_unix": 1794810437.243606,
+      "shared_bbox_min": [
+        -0.5007076263427734,
+        -0.11744274944067001,
+        -1.4998960494995117
+      ],
+      "shared_bbox_max": [
+        1.5001522302627563,
+        0.13969269394874573,
+        0.5002169013023376
+      ],
+      "end_unix": 1794811287.43608,
+      "retained": {
+        "aw_exp_grid3_case09_bb_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 169009793,
+            "compressed_bytes": 126031964,
+            "sha256": "1c90acc31c9ae49e5df6541e65743a15d67dd3bc6bd38dc0908d5c085ed193fc",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 79533824,
+            "compressed_bytes": 69449228,
+            "sha256": "69086d6670cb4a19503d63fdf820f9bc25b2a29eee17859daae0aa674c0f5fd6",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case09_linear_b_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 191726689,
+            "compressed_bytes": 142960866,
+            "sha256": "02d12a0d7e9fc10c7c6a0e06aafe7cbef2032f32704695effd1d06a1eeb00d81",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 90224128,
+            "compressed_bytes": 78958077,
+            "sha256": "03200d1044451eccecf01ec1f12d8c97d35282f5b43548b2cd3b2d7ae8301f9b",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case09_ob_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 175515693,
+            "compressed_bytes": 130837940,
+            "sha256": "b1293805ddb14249ef4195700d563bd7c65423e49a67096afb1a8149ae45b76c",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 82595424,
+            "compressed_bytes": 72232761,
+            "sha256": "a3d10d8a1e54863113532ffe2ec0af0df89f25dfe29057fb82ff9ed6573ab9b9",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "grid3_case10": {
+      "status": "complete",
+      "start_unix": 1794811287.4379907,
+      "shared_bbox_min": [
+        -0.5010936260223389,
+        -0.1217271164059639,
+        -1.4975807666778564
+      ],
+      "shared_bbox_max": [
+        1.4998657703399658,
+        0.12126418203115463,
+        0.5009171366691589
+      ],
+      "end_unix": 1794812240.8548024,
+      "retained": {
+        "aw_exp_grid3_case10_bb_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 273648193,
+            "compressed_bytes": 202634736,
+            "sha256": "2754b0d04e5b51cf6da2554c721954d9a5fbd2c95b806ac452bb0d9b8363ac20",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 128775424,
+            "compressed_bytes": 112011275,
+            "sha256": "3a045bcf284013477b11e9c03f0774bd2b3f53ec74ab6f70fa139fb5826483e3",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case10_linear_b_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 243323253,
+            "compressed_bytes": 180519349,
+            "sha256": "c40f19e1b4d9e698b9f7bd1885077f1dc8dce645d4a76fa055221fa804b8917b",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 114504864,
+            "compressed_bytes": 99937831,
+            "sha256": "cd1e90b27fc2dc67a16dcdbd35a03aa334ce1f21d5e5a63cc80117bdce2962f4",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case10_ob_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 218975445,
+            "compressed_bytes": 162714704,
+            "sha256": "60ea4a9c1980d813ee7bcb6f87f0b340b147f8af84b49f3df756c4ea6418bb73",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 103047072,
+            "compressed_bytes": 90010275,
+            "sha256": "3a1b5207ea2956f9e07d0a4e8664cfc9fc5a707691fbd6091c37e3e992c82d7a",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    },
+    "grid3_case11": {
+      "status": "complete",
+      "start_unix": 1794812240.8568316,
+      "shared_bbox_min": [
+        -0.5026113390922546,
+        -0.12967370450496674,
+        -1.4990348815917969
+      ],
+      "shared_bbox_max": [
+        1.499788522720337,
+        0.14486382901668549,
+        0.5022716522216797
+      ],
+      "end_unix": 1794813200.6755047,
+      "retained": {
+        "aw_exp_grid3_case11_bb_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 269118985,
+            "compressed_bytes": 199390664,
+            "sha256": "007728f70956c92e17596815adf6059570e818739840dd48f8550ca8b4e51566",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 126644032,
+            "compressed_bytes": 110201232,
+            "sha256": "eafee416f8929a83709c95ded7085ac221359df15248e7f81faac13bf7bce5f7",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case11_linear_b_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 270106005,
+            "compressed_bytes": 200408476,
+            "sha256": "3e43ec2cc97d0dd354417e98652cc14c13378e70be163bf92dfc9e46cd045cbb",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 127108512,
+            "compressed_bytes": 110936900,
+            "sha256": "6bc20ba045e0430e833526661faff39f5c9fcda2596360dd33848dc412137617",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        },
+        "aw_exp_grid3_case11_ob_seed3403": {
+          "gaussians_scene.ply": {
+            "original_bytes": 228524753,
+            "compressed_bytes": 169923434,
+            "sha256": "adb1b6d03a072a8aad932d358ac031d807218a20e9d7f79d9acf7f9dd1f85b7f",
+            "compressed_file": "gaussians_scene.ply.gz"
+          },
+          "gaussians_scene.splat": {
+            "original_bytes": 107540864,
+            "compressed_bytes": 93945072,
+            "sha256": "528f8d0f42f4b566df3b659b0d365c9b4fc411132054008f166e691947c47406",
+            "compressed_file": "gaussians_scene.splat.gz"
+          }
+        }
+      }
+    }
+  }
+}
